@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 067c2d9c80f6b5d48ac0d36fa49dcaa5, type: 3}
+  m_Name: fake_admin
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.IncidentDefinition
+  id: fake_admin
+  category: 4
+  suspect: {fileID: 11400000, guid: 847ae374fb03c0042b1db6336bce09ad, type: 2}
+  difficulty: 3
+  timeLimit: 360
+  chaseTimeLimit: 100
+  reporterZone: 0
+  suspectZone: 8
+  minEvidence: 3
+  candidateCount: 4
+  evidence:
+  - id: admin_acc
+    type: 5
+    reveals: 1
+    relevant: 1
+    zone: 0
+  - id: admin_chat
+    type: 0
+    reveals: 2
+    relevant: 1
+    zone: 8
+  - id: admin_badge
+    type: 4
+    reveals: 0
+    relevant: 1
+    zone: 1
+  - id: admin_wit
+    type: 3
+    reveals: 3
+    relevant: 1
+    zone: 3
+  - id: x_ticket
+    type: 4
+    reveals: 0
+    relevant: 0
+    zone: 1
+  - id: x_selfie
+    type: 2
+    reveals: 0
+    relevant: 0
+    zone: 3
+  misleadingReport: 0
+  isTutorial: 0
+  unlockLevel: 2
+  rewardCoins: 160
+  rewardXp: 150
+  reputationGain: 6
+  reputationLoss: 8
+  excuseIds:
+  - friend_phone
+  - hacked
+  - no_idea
+  - whose_son

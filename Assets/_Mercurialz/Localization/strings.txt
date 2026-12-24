@@ -1,0 +1,518 @@
+game.title	หน่วย​กู้ภัย​ใจ​เกเร	COSPLAY RESCUE
+game.tagline	ใจ​เกเร​ได้ แต่​อย่า​เกเร​กับ​น้อง​คอส	Be a rebel. Never bother a cosplayer.
+ui.fiction	ตัว​ละคร บัญชี เหตุการณ์ และ​หลัก​ฐาน​ทั้งหมด​ใน​เกม​เป็น​เรื่อง​สมมติ	All characters, accounts, incidents and evidence in this game are fictional.
+ui.back	กลับ	Back
+ui.on	เปิด	On
+ui.off	ปิด	Off
+ui.achievement	ปลด​ล็อก​ความ​สำเร็จ: {0}	Achievement unlocked: {0}
+ui.enough	หลัก​ฐาน​ครบ​แล้ว! กด {0} เพื่อ​ระบุ​ตัวผู้​ต้อง​สงสัย	Enough evidence! Press {0} to name a suspect	หลัก​ฐาน​ครบ​แล้ว​ตะ! กด {0} ชี้ตัว​ได้​เลย
+ui.identified	ถูก​ตัว! ไป​หา​เขา​เลย	That's the one! Go get them	ถูก​ตัว​แล้ว​หวา! ไป​หา​มัน​เลย
+ui.wrong	ผิด​คน! ชื่อ​เสียง -{0}	Wrong person! Reputation -{0}	ผิด​คน​แล้ว​บ่าว! ชื่อ​เสียง -{0}
+ui.chase	หนี​แล้ว! ตาม​ไป!	THEY'RE RUNNING!	แลตะ! มัน​วิ่ง​ไป​นู่น​แล้ว!
+ui.intercepted	หยุด​ได้​แล้ว!	INTERCEPTED!	จับ​ได้​แล้ว​หวา!
+ui.modifier	สถานการณ์​พิเศษ: {0}	Special condition: {0}
+menu.play	เริ่ม​ออก​กู้ภัย	Start Rescue
+menu.tutorial	ฝึก​อบรม​อีก​รอบ	Replay Training
+menu.excuses	สารานุกรม​ข้อ​อ้าง​แห่ง​ชาติ	Encyclopedia of Excuses
+menu.settings	ตั้ง​ค่า	Settings
+menu.credits	ผู้​จัด​ทำ	Credits
+menu.quit	ออก​จาก​เกม	Quit
+menu.main	หน้า​หลัก	Main Menu
+char.title	เลือก​หน่วย​กู้ภัย	Choose Your Rescuer
+char.confirm	พร้อม​ลุย!	Ready!
+stat.speed	ความเร็ว	Speed
+stat.stamina	ความ​อึด	Stamina
+stat.dash	พุ่ง​ตัว	Dash
+chr.som.n	พี่​ส้ม	P'Som
+chr.som.d	หัวหน้า​หน่วย​ใจเย็น วิ่ง​ไป​บ่น​ไป​ได้​โดย​ไม่​เหนื่อย สมดุล​ทุก​ด้าน	A calm team leader who can run and complain at the same time. Balanced.
+chr.waen.n	น้า​แว่น	Uncle Waen
+chr.waen.d	อดีต​นัก​วิ่ง​มาราธอน​งาน​วัด ไม่​เร็ว​แต่​ไม่มี​วัน​หมด​แรง	A former temple-fair marathoner. Not the fastest, but never gets tired.
+chr.juk.n	น้อง​จุก	Nong Juk
+chr.juk.d	เด็ก​ฝึกงาน​พลัง​ชา​นม​ไข่มุก พุ่ง​แรง หมด​แรง​ไว	A bubble-tea powered intern. Dashes hard, tires quickly.
+hq.level	เลเวล {0}	Level {0}
+hq.coins	เหรียญ​กู้ภัย {0}	Rescue Coins {0}
+hq.rep	ชื่อ​เสียง {0} - {1}	Reputation {0} - {1}
+hq.next	รับ​เหตุ​ถัด​ไป	Next Incident
+hq.board	กระดาน​แจ้ง​เหตุ	Incident Board
+hq.daily	ภารกิจ​ประจำ​วัน (รางวัล x1.5)	Daily Challenge (x1.5 reward)
+hq.daily.best	ภารกิจ​ประจำ​วัน - ดี​ที่สุด {0}	Daily Challenge - best {0}
+hq.achievements	ความ​สำเร็จ	Achievements
+hq.costume	ห้อง​แต่ง​ตัว	Wardrobe
+hq.shop	ร้าน​อัป​เกรด	Upgrade Shop
+rep.0	หน่วย​ที่​ต้อง​ไป​อบรม​ใหม่	Needs Retraining
+rep.1	หน่วย​หน้า​ใหม่	Rookie Unit
+rep.2	หน่วย​ที่​พอ​พึ่ง​ได้	Dependable Unit
+rep.3	ขวัญใจ​ชาว​คอส	Cosplayers' Favourite
+rep.4	ตำนาน​แห่ง​งาน​คอน	Convention Legend
+board.boss	บอส:	Boss:
+board.locked	ปลด​ล็อก​ที่​เลเวล {0}	Unlocks at level {0}
+board.best	ดี​ที่สุด {0} คะแนน / เวลา {1} / ปิด​คดี {2} ครั้ง	Best {0} pts / time {1} / closed {2}x
+board.new	ยัง​ไม่​เคย​ปิด​คดี​นี้	Not closed yet
+board.go	รับ​เคส	Take Case
+shop.unlock	ซื้อ {0}	Buy {0}
+shop.upgrade	อัป​เกรด {0}	Upgrade {0}
+shop.level	ต้อง​เลเวล {0}	Needs Lv {0}
+shop.max	สูงสุด​แล้ว	Max
+shop.free	ฟรี	Free
+costume.character	เปลี่ยน​ตัว​ละคร	Change Character
+costume.note	ชุด​มี​ไว้​สวย​อย่าง​เดียว ไม่มี​ผล​ต่อ​ความ​เก่ง	Costumes are cosmetic only.
+costume.wear	ใส่	Wear
+costume.worn	ใส่​อยู่	Wearing
+cos.standard	ชุด​เครื่อง​แบบ	Standard Uniform
+cos.neko	กู้ภัย​หู​แมว	Cat-Ear Rescuer
+cos.hero	ผ้า​คลุม​ฮีโร่​ซอย​ข้าง​บ้าน	Neighbourhood Hero Cape
+cos.dj	ดี​เจ​รถ​แห่	Parade-Truck DJ
+cos.wizard	พ่อ​มด​ใบ​กะเพรา	Holy-Basil Wizard
+cos.idol	ไอ​ดอล​ฝึกหัด	Trainee Idol
+cos.gold	กู้ภัย​ทองคำ​ร้าน​ทอง	Gold-Shop Champion
+upg.Stamina.n	ปอด​เหล็ก	Iron Lungs
+upg.Stamina.d	เพิ่ม​พลัง​วิ่ง​สูงสุด 10%	+10% maximum stamina
+upg.Speed.n	รองเท้า​แตะ​นัก​วิ่ง	Racing Flip-Flops
+upg.Speed.d	เพิ่ม​ความเร็ว 2%	+2% movement speed
+upg.Dash.n	สปริง​ติด​ส้น	Spring Heels
+upg.Dash.d	พุ่ง​ตัว​ได้​ถี่​ขึ้น 8%	Dash recharges 8% faster
+abi.SprintBurst.n	วิ่ง​สับ​ตีน​แตก	Full-Tilt Sprint
+abi.SprintBurst.d	วิ่ง​เร็ว​ขึ้น​ชั่วคราว ไม่​เสีย​แรง​วิ่ง	Move faster for a moment without using stamina.
+abi.SprintBurst.s	สับ​ตีน​แตก!	Sprint!	วิ่ง​แรง​เหมือน​หนี​เจ้า​หนี้!
+abi.StopShout.n	ตะโกน​หยุด​เดี๋ยว​นี้	Stop Right There
+abi.StopShout.d	ผู้​ต้อง​สงสัย​ชะงัก​ถ้า​อยู่​ใกล้​พอ และ​เลิก​ใช้​ท่า​พิเศษ	A nearby suspect freezes and loses their special move.
+abi.StopShout.s	หยุด​เดี๋ยว​นี้!	STOP!	ไอ้​บ่าว หยุด​ก่อน​ตะ!
+abi.CallBackup.n	เรียก​พวก​มา​แล	Call The Crew
+abi.CallBackup.d	เพื่อน​ร่วม​ทีม​มา​ช่วย​ไล่​และ​ถ่วง​ผู้​ต้อง​สงสัย​ให้​ช้า​ลง	A teammate joins the chase and slows the suspect.
+abi.CallBackup.s	เรียก​พวก!	Backup!	พวก​เรา มา​แล​ตะ!
+abi.EvidenceSense.n	หลัก​ฐาน​คา​ตา	Evidence in Plain Sight
+abi.EvidenceSense.d	ชี้​หลัก​ฐาน​ที่​เกี่ยวข้อง และ​เปิดโปง​บอส​ที่​ซ่อน​ตัว	Highlights relevant evidence and exposes hidden bosses.
+abi.EvidenceSense.s	คาตา!	I see it!	แลตะ คา​ตา​เลย!
+abi.FirmGrip.n	ดิ้น​ไม่​หลุด	No Escape Grip
+abi.FirmGrip.d	ระยะ​คว้า​กว้าง​ขึ้น และ​นับ​เป็น​สอง​ครั้ง	Longer reach, and each catch counts twice.
+abi.FirmGrip.s	ไม่​หลุด!	Got you!
+abi.Lawyer.n	ทนาย​มา​เอง	The Lawyer Is Here
+abi.Lawyer.d	ตรวจ​ว่า​หลัก​ฐาน​ชิ้น​ไหน​เกี่ยวข้อง และ​ลด​โทษ​เมื่อ​ชี้​ผิด​ตัว​หนึ่ง​ครั้ง	Checks which evidence matters and softens one wrong accusation.
+abi.Lawyer.s	ทนาย!	Lawyer!
+abi.lawyer.on	ทนาย​ตรวจ​แฟ้ม​ให้​แล้ว เปิด​ดู​ใน​โทรศัพท์​ได้​เลย	The lawyer has reviewed your file. Check the phone.	ทนาย​แล​ให้​แล้ว อย่า​ทำ​เฒ่า ถ้า​หลัก​ฐาน​ยัง​ไม่​ครบ!
+abi.need.chase	ใช้ได้​ตอน​ไล่​ตาม	Only during a chase
+abi.need.closer	ต้อง​เข้า​ใกล้​กว่า​นี้	Get closer first
+abi.need.investigate	ใช้ได้​ตอน​สืบ	Only while investigating
+excuse.title	สารานุกรม​ข้อ​อ้าง​แห่ง​ชาติ	National Encyclopedia of Excuses
+excuse.locked	ปิด​คดี​เพื่อ​ปลด​ล็อก​ข้อ​อ้าง​นี้	Close cases to unlock this excuse
+excuse.level	ความ​มั่ว {0}	Nonsense {0}
+exc.wrong_chat.t	ส่ง​ผิด​แชต	Wrong chat
+exc.wrong_chat.n	ส่ง​ผิด​แชต 14 ห้อง​ติด​กัน ถือ​เป็น​สถิติ​ประเทศ	Wrong chat, fourteen times in a row. A national record.
+exc.friend_phone.t	เพื่อน​ยืม​โทรศัพท์	A friend borrowed my phone
+exc.friend_phone.n	เพื่อน​คน​นี้​ไม่มี​ชื่อ ไม่มี​หน้า และ​ไม่มี​อยู่​จริง	This friend has no name, no face, and no existence.
+exc.no_idea.t	ไม่รู้​ว่า​กด​ส่ง​ไป​ได้​ยัง​ไง	No idea how it got sent
+exc.no_idea.n	นิ้ว​โป้ง​ทำงาน​อิสระ ไม่​ขึ้น​กับ​สมอง	The thumb is apparently a freelance contractor.
+exc.just_kidding.t	แค่​หยอก​เล่น	Just teasing
+exc.just_kidding.n	มุก​ที่​ขำ​อยู่​คน​เดียว​เรียก​ว่า​คดี	A joke only you laugh at is called a case.
+exc.didnt_know.t	รู้​เท่า​ไม่​ถึง​การณ์	I didn't realise
+exc.didnt_know.n	ป้าย​ห้าม​สูง​สาม​เมตร​อยู่​ข้าง​หลัง​พอดี	Said in front of a three-metre warning sign.
+exc.whose_son.t	รู้​ไหม​ผม​ลูก​ใคร	Do you know whose son I am?
+exc.whose_son.n	โทร​ถาม​แม่​แล้ว แม่​บอก​ว่า​ไม่รู้​จัก	We called his mum. She denied everything.
+exc.cat.t	แมว​เดิน​เหยียบ​มือ​ถือ	My cat walked on the phone
+exc.cat.n	แมว​ตัว​นี้​พิมพ์​ถูก​หลัก​ภาษา​ไทย​ทุก​คำ	The cat's spelling was flawless.
+exc.art.t	ผม​ถ่าย​งาน​ศิลปะ​ครับ	It's fine art photography
+exc.art.n	ศิลปิน​ไม่​เคย​ขอ​ใคร และ​ไม่​เคย​มี​ใคร​ขอ	Nobody was asked, and nobody asked for it.
+exc.camera_fell.t	กล้อง​ตก​พอดี	The camera just fell
+exc.camera_fell.n	ตก​แล้ว​โฟกัส​ชัด​ทั้ง 47 รูป	It fell in perfect focus, forty-seven times.
+exc.testing_lens.t	กำลัง​ทดสอบ​อุปกรณ์	I was testing the gear
+exc.testing_lens.n	อุปกรณ์​ทำงาน​ปกติ คนใช้​ไม่​ปกติ	The gear works fine. The user does not.
+exc.just_fan.t	ผม​แค่​เป็น​แฟน​คลับ	I'm just a fan
+exc.just_fan.n	แฟน​คลับ​ตัว​จริง​หยุด​เมื่อ​เขา​บอก​ว่า​ไม่	Real fans stop when they hear no.
+exc.same_way.t	ทาง​กลับ​บ้าน​ทาง​เดียวกัน	We're just going the same way
+exc.same_way.n	บ้าน​อยู่​ใน​ห้อง​แต่ง​ตัว​นัก​คอส​เห​รอ​ครับ	So you live in the cosplayers' dressing room?
+exc.destiny.t	พรหม​ลิขิต​พา​เดิน​มา	Destiny brought me here
+exc.destiny.n	พรหม​ลิขิต​ฝาก​บอก​ว่า​ไม่​ได้​พา	Destiny asked us to say it did not.
+exc.culture.t	เมือง​นอก​เขา​ทำ​กัน	Everyone does it abroad
+exc.culture.n	ตรวจ​สอบ​แล้ว เมือง​นอก​ก็​ไม่​ทำ	We checked. They do not.
+exc.hacked.t	โดน​แฮ็ก​ครับ	I got hacked
+exc.hacked.n	แฮ็ก​เกอร์​ใช้​มือ​ถือ​เครื่อง​เดิม ที่​เดิม เวลา​เดิม	By a hacker using the same phone, seat and minute.
+exc.edited.t	รูป​ตัด​ต่อ​ทั้ง​นั้น	Those pictures are all edited
+exc.edited.n	ถูก​ต้อง และ​คน​ตัด​ต่อ​ก็​คือ​คุณ	Correct. And the editor was you.
+ach.first_case.n	คดี​แรก​ใน​ชีวิต	First Case
+ach.first_case.d	ปิด​คดี​ได้​หนึ่ง​คดี	Close one case
+ach.rank_s.n	กู้ภัย​ระดับ​ตำนาน	Legendary Rescuer
+ach.rank_s.d	ได้​แร​งก์ S	Earn an S rank
+ach.no_bump.n	พลิ้ว​เหมือน​สายลม	Smooth as the Wind
+ach.no_bump.d	ปิด​คดี​โดย​ไม่​ชน​ใคร​เลย	Close a case without bumping anyone
+ach.near_miss.n	หวิด​แล้ว​หวิด​อีก	So Close, So Often
+ach.near_miss.d	เฉียด​คนใน​งาน 5 ครั้ง​ใน​ภารกิจ​เดียว	Five near misses in one mission
+ach.daily.n	มา​ทุก​วัน​ไม่มี​ลา	Never Off Duty
+ach.daily.d	สำเร็จ​ภารกิจ​ประจำ​วัน	Clear a daily challenge
+ach.truth.n	ความ​จริง​มี​หนึ่ง​เดียว	Only One Truth
+ach.truth.d	ช่วย​คน​ถูก​ใส่​ร้าย​ให้​พ้น​ผิด	Clear someone who was falsely accused
+ach.bosses.n	ครบ​ทุก​บอส	Boss Collector
+ach.bosses.d	หยุด​บอส​ครบ​ทั้ง​สาม​แบบ	Stop all three boss types
+ach.ten_cases.n	กู้ภัย​เต็ม​เวลา	Full-Time Rescuer
+ach.ten_cases.d	ปิด​คดี​ครบ 10 คดี	Close ten cases
+ach.excuse_5.n	นัก​สะสม​ข้อ​อ้าง	Excuse Collector
+ach.excuse_5.d	สะสม​ข้อ​อ้าง 5 แบบ	Collect five excuses
+ach.excuse_all.n	ศาสตราจารย์​ด้าน​ข้อ​อ้าง	Professor of Excuses
+ach.excuse_all.d	สะสม​ข้อ​อ้าง​ครบ​ทุก​แบบ	Collect every excuse
+ach.fashion.n	แต่ง​ตัว​เก่ง​กว่า​คอส	Best Dressed
+ach.fashion.d	มี​ชุด 4 ชุด​ขึ้น​ไป	Own four costumes
+ach.famous.n	ขวัญใจ​งาน​คอน	Talk of the Convention
+ach.famous.d	ชื่อ​เสียง​ถึง 85	Reach 85 reputation
+credits.body	หน่วย​กู้ภัย​ใจ​เกเร\nCOSPLAY RESCUE: THE CREEPER HUNT\n\nพัฒนา​โดย Mercurialz Media & Game\n\nฟอนต์ Kanit โดย Cadson Demak (SIL Open Font License 1.1)\nภาพ โมเดล เพลง และ​เสียง​ทั้งหมด​สร้าง​ขึ้น​ใหม่​สำหรับ​เกม​นี้\n\nเหตุการณ์​ใน​เกม​เป็น​เรื่อง​สมมติ\nถ้า​เจอ​เรื่อง​แบบ​นี้​ใน​ชีวิต​จริง เก็บ​หลัก​ฐาน บอก​คน​ที่​ไว้ใจ\nและ​แจ้ง​เจ้า​หน้าที่​ของ​งาน​หรือ​ตำรวจ\n\nขอบคุณ​นัก​คอส​เพล​ย์​ทุก​คน	COSPLAY RESCUE: THE CREEPER HUNT\n\nDeveloped by Mercurialz Media & Game\n\nKanit typeface by Cadson Demak (SIL Open Font License 1.1)\nAll art, models, music and sound were created for this game\n\nEvents in this game are fictional.\nIf something like this happens to you, keep the evidence, tell someone you trust,\nand report it to event staff or the police.\n\nThank you to every cosplayer
+set.master	เสียง​รวม	Master
+set.music	เพลง	Music
+set.sfx	เอฟเฟกต์	Effects
+set.voice	เสียง​พูด	Voice
+set.ambient	เสียง​ฝูง​ชน	Crowd
+set.language	ภาษา	Language
+set.southern	สำเนียง​ใต้	Southern Thai
+set.quality	คุณภาพ​ภาพ	Graphics
+set.fullscreen	เต็ม​จอ	Fullscreen
+set.resolution	ความ​ละเอียด	Resolution
+set.shake	กล้อง​สั่น	Camera Shake
+set.controls	เดิน WASD / ลูก​ศร   วิ่ง Shift   พุ่ง Space   โต้ตอบ E\nใช้​ท่า Q   เลือก​ท่า 1-6   โทรศัพท์ R   แผนที่ Tab   หยุด Esc\nจอย: วิ่ง RT  พุ่ง B  โต้ตอบ A  ใช้​ท่า X  เปลี่ยน​ท่า RB  โทรศัพท์ Y	Move WASD / Arrows   Sprint Shift   Dash Space   Interact E\nAbility Q   Select 1-6   Phone R   Map Tab   Pause Esc\nGamepad: Sprint RT  Dash B  Interact A  Ability X  Cycle RB  Phone Y
+set.reset	ลบ​ความ​คืบ​หน้า	Reset Progress
+set.reset.sure	แน่ใจ? ลบ​ถาวร	Sure? Permanent
+quality.Low	ต่ำ	Low
+quality.Medium	กลาง	Medium
+quality.High	สูง	High
+pause.title	พัก​หายใจ​ก่อน	Catch Your Breath
+pause.resume	ลุย​ต่อ	Resume
+pause.restart	เริ่ม​เคส​นี้​ใหม่	Restart Case
+pause.quit	ออก​จาก​เคส	Leave Case
+hud.stamina	แรง​วิ่ง	Stamina
+hud.dash	พุ่ง​ตัว	Dash
+hud.escape	ใกล้​หลุด​มือ	Escaping
+hud.distance	ห่าง {0} เมตร	{0} m away
+hud.lost	หาย​ไป​ใน​ฝูง​ชน!	Lost in the crowd!
+hud.rep	ชื่อ​เสียง {0}	Reputation {0}
+hud.hints	{0} โทรศัพท์\n{1} แผนที่\n{2} หยุด	{0} Phone\n{1} Map\n{2} Pause
+phase.Setup	เตรียม​ตัว	Get Ready
+phase.Report	รับ​แจ้ง​เหตุ	Incident Report
+phase.Investigate	สืบสวน	Investigate
+phase.Confront	เผชิญ​หน้า	Confront
+phase.Chase	ไล่​ตาม!	Chase!
+phase.Submit	ส่ง​สำนวน	Submit Case
+phase.Finished	จบ​เคส	Case Over
+obj.report	ไป​หา​ผู้​แจ้ง​เหตุ​ที่{0}	Meet the reporter at {0}
+obj.investigate	เก็บ​หลัก​ฐาน​ที่​เกี่ยวข้อง​อย่าง​น้อย {0} ชิ้น	Collect at least {0} relevant pieces of evidence
+obj.identify	กด {0} เปิด​โทรศัพท์ เทียบ​รูป​พรรณ​แล้ว​ระบุ​ตัว	Press {0}, compare descriptions and name the suspect
+obj.confront	เข้าไป​หา​ผู้​ต้อง​สงสัย	Approach the suspect
+obj.chase	หยุด{0}ให้​ได้ อย่า​ชน​คนใน​งาน	Stop {0}. Don't hit bystanders
+obj.submit	คุย​กับ​เจ้า​หน้าที่​เพื่อ​ส่ง​สำนวน	Give the case file to the officer
+obj.done	เรียบร้อย	Done
+prompt.reporter	รับ​แจ้ง​เหตุ	Take the report
+prompt.evidence	เก็บ​หลัก​ฐาน	Collect evidence
+prompt.witness	ถาม​พยาน	Ask the witness
+prompt.talk	คุย​ด้วย	Talk
+prompt.intercept	คว้า​ตัว!	Intercept!
+prompt.officer	ส่ง​สำนวน	Submit the case
+prompt.door	ใช้​ทาง​ลัด​ส​ตาฟ	Use staff shortcut
+tut.alert	แจ้ง​เหตุ​ด่วน! น้อง​คอส​ได้​รับ​ข้อความ​ไม่​เหมาะ​สม	Alert! A cosplayer received an inappropriate message
+tut.move	เดิน​ด้วย WASD หรือ​อนาล็อก ตาม​ลูก​ศร​สี​ส้ม​ไป	Move with WASD or the stick. Follow the orange arrow
+tut.report	เข้า​ใกล้​แล้ว​กด {0} เพื่อ​รับ​แจ้ง​เหตุ	Get close and press {0} to take the report
+tut.evidence	เก็บ​หลัก​ฐาน​เรือง​แสง​ให้​ครบ 3 ชิ้น กด {0}	Collect 3 glowing pieces of evidence with {0}
+tut.identify	กด {0} แล้ว​เลือก​คน​ที่​ตรง​กับ​หลัก​ฐาน​ทุก​ข้อ	Press {0} and pick the person who matches every clue
+tut.confront	เดิน​ไป​หา​เขา เตรียม​วิ่ง!	Walk up to them. Get ready to run!
+tut.chase	กด Shift วิ่ง และ {0} พุ่ง​ตัว หลบ​คนใน​งาน​ด้วย	Hold Shift to sprint, {0} to dash. Avoid bystanders
+tut.intercept	ใกล้​แล้ว! กด {0} คว้า​ตัว!	Close enough! Press {0}!
+tut.submit	คุย​กับ​เจ้า​หน้าที่ กด {0} แล้ว​แนบ​หลัก​ฐาน	Talk to the officer with {0} and attach the evidence
+phone.title	โทรศัพท์​กู้ภัย	Rescue Phone
+phone.progress	หลัก​ฐาน {0}/{1}	Evidence {0}/{1}
+phone.tab.Report	แจ้ง​เหตุ	Report
+phone.tab.Evidence	หลัก​ฐาน	Evidence
+phone.tab.Statements	คำ​ให้การ	Statements
+phone.tab.Suspects	ผู้​ต้อง​สงสัย	Suspects
+phone.tab.Map	แผนที่	Map
+phone.difficulty	ความ​ยาก {0}	Difficulty {0}
+phone.censored	ภาพ​ถูก​เซ็นเซอร์	CENSORED
+phone.go	ลุย!	Let's go!	ไปตะ!
+phone.empty	ยัง​ไม่มี​อะไร​เลย ออก​ไป​หา​ก่อน	Nothing here yet. Go and look!
+phone.desc	รูป​พรรณ​จาก​หลัก​ฐาน	Description from evidence
+phone.identify	ระบุ​ตัว	Accuse
+phone.cleared	บริสุทธิ์	Innocent
+phone.careful	ชี้​ผิด​เสีย​ชื่อ​เสียง เหลือ​โอกาส {0} ครั้ง	A wrong accusation costs reputation. Chances left: {0}
+phone.need	ต้อง​มี​หลัก​ฐาน​ที่​เกี่ยวข้อง {0} ชิ้น​ก่อน​ระบุ​ตัว	You need {0} relevant pieces of evidence first	อย่า​ทำ​เฒ่า ถ้า​หลัก​ฐาน​ยัง​ไม่​ครบ! ต้อง​มี {0} ชิ้น
+phone.valid	เกี่ยวข้อง	Relevant
+phone.irrelevant	ไม่​เกี่ยว	Unrelated
+phone.legend	ลูก​ศร: คุณ   วง​ส้ม: เป้า​หมาย\nจุด​เหลือง: หลัก​ฐาน   จุด​เข้ม: ทาง​ลัด	Arrow: you   Orange ring: objective\nYellow: evidence   Dark: shortcut
+submit.title	ส่ง​สำนวน​ให้​เจ้า​หน้าที่	Submit Case File
+submit.hint	เลือก​เฉพาะ​หลัก​ฐาน​ที่​เกี่ยว​กับ​คดี ของ​ที่​ไม่​เกี่ยว​จะ​ทำให้​คะแนน​ความ​แม่นยำ​ลด​ลง	Attach only what relates to this case. Unrelated items lower your accuracy score.
+submit.in	แนบ​แล้ว	Attached
+submit.out	ไม่​แนบ	Attach
+submit.send	ส่ง​หลัก​ฐาน {0} ชิ้น	Submit {0} items
+submit.need	ต้อง​แนบ​อย่าง​น้อย {0} ชิ้น	Attach at least {0}
+res.closed	ปิด​คดี​เรียบร้อย!	CASE CLOSED!	ปิด​คดี​แล้ว​หวา!
+res.failed	คดี​ยัง​ไม่​จบ	CASE UNRESOLVED
+res.evidence	ความ​แม่นยำ​หลัก​ฐาน	Evidence
+res.intercept	การ​สกัด​ตัว	Interception
+res.time	เวลา	Time
+res.safety	ความ​ปลอดภัย​คนใน​งาน	Attendee Safety
+res.stats	ใช้​เวลา {0}   ชนคน {1}   หวิด​ชน {2}   ชี้​ผิด {3}	Time {0}   Bumps {1}   Near misses {2}   Wrong {3}
+res.excuse	ข้อ​อ้าง​ประจำ​คดี	Excuse of the case
+res.excuse.new	ข้อ​อ้าง​ใหม่​เข้า​สารานุกรม!	New excuse for the encyclopedia!
+res.tip	ใจเย็น ๆ แล้ว​ลอง​ใหม่​ได้​เสมอ	Take a breath. You can always try again.
+res.rewards	เหรียญ +{0}   XP +{1}   ชื่อ​เสียง {2}	Coins +{0}   XP +{1}   Reputation {2}
+res.levelup	เลเวล​อัป! ตอน​นี้​เลเวล {0}	LEVEL UP! Now level {0}
+res.best	สถิติ​ใหม่!	New record!
+res.retry	ลอง​อีก​ครั้ง	Try Again
+res.hq	กลับ​กอง​อำนวย​การ	Headquarters
+res.share	แชร์​ผล​งาน	Share
+res.shared	บันทึก​ภาพ​และ​คัด​ลอก​ข้อความ​แล้ว: {0}	Image saved, text copied: {0}
+res.sharetext	หน่วย​กู้ภัย​ใจ​เกเร: แร​งก์ {0} {1}/100 ใช้​เวลา {2} ข้อ​อ้าง​วัน​นี้: "{3}"	Cosplay Rescue: rank {0}, {1}/100 in {2}. Today's excuse: "{3}"
+rank.S	กู้ภัย​ระดับ​ตำนาน	Legendary Rescuer
+rank.A	กู้ภัย​มือ​อาชีพ	Professional Rescuer
+rank.B	กู้ภัย​ใจถึง	Gutsy Rescuer
+rank.C	กู้ภัย​ฝึกหัด	Trainee Rescuer
+rank.D	กลับ​ไป​อบรม​ใหม่	Back to Training
+fail.time	หมด​เวลา งาน​คอน​ปิด​พอดี	Out of time. The convention closed	หมด​เวลา​แล้ว​บ่าว
+fail.accuse	ชี้​ผิด​หลาย​ครั้ง​เกิน​ไป	Too many wrong accusations
+fail.chasetime	ไล่​ไม่ทัน เขา​หนี​ออก​จาก​งาน​ไป​แล้ว	Too slow. They left the building
+fail.escaped	หลุด​มือ​ไป​แล้ว	They got away
+fail.weakcase	หลัก​ฐาน​ใน​สำนวน​ไม่​พอ	The case file was too weak
+mod.RushHour	คน​แน่น​เหมือน​วัน​สิ้น​เดือน	Payday Rush: bigger crowd
+mod.WaxedFloor	แม่​บ้าน​เพิ่ง​ลง​แว็กซ์​พื้น	Freshly Waxed: slippery floor
+mod.CartFrenzy	รถ​เข็น​เร่ง​ส่ง​ของ	Cart Frenzy: faster carts
+mod.CaffeinatedSuspect	ผู้​ต้อง​สงสัย​กิน​กาแฟ​มา​สาม​แก้ว	Triple Espresso: faster suspect
+trait.hair	ผมสี{0}	{0} hair
+trait.top	เสื้อ​สี{0}	{0} top
+trait.accessory	มี{0}	Wears {0}
+trait.unknown.Hair	ผม: ?	Hair: ?
+trait.unknown.Top	เสื้อ: ?	Top: ?
+trait.unknown.Accessory	ของ​ติดตัว: ?	Accessory: ?
+color.Red	แดง	Red
+color.Orange	ส้ม	Orange
+color.Yellow	เหลือง	Yellow
+color.Green	เขียว	Green
+color.Blue	น้ำเงิน	Blue
+color.Purple	ม่วง	Purple
+color.Pink	ชมพู	Pink
+color.White	ขาว	White
+color.Black	ดำ	Black
+acc.None	ไม่มี​ของ​ติดตัว	nothing
+acc.CatEars	หู​แมว	cat ears
+acc.WizardHat	หมวก​พ่อ​มด	a wizard hat
+acc.Headphones	หู​ฟัง	headphones
+acc.Glasses	แว่นตา	glasses
+acc.Backpack	เป้​สะพาย​หลัง	a backpack
+acc.Scarf	ผ้า​พัน​คอ	a scarf
+acc.Cape	ผ้า​คลุม	a cape
+acc.Camera	กล้อง​ถ่าย​รูป	a camera
+zone.Registration	จุด​ลง​ทะเบียน	Registration
+zone.Parking	ลาน​จอด​รถ	Parking
+zone.Security	กอง​อำนวย​การ	Security HQ
+zone.Merch	โซน​ขาย​ของ	Merch Booths
+zone.ArtistAlley	ซอย​ศิลปิน	Artist Alley
+zone.FoodCourt	ศูนย์​อาหาร	Food Court
+zone.Photo	โซน​ถ่าย​รูป	Photo Zone
+zone.Stage	เวที​คอส​เพล​ย์	Cosplay Stage
+zone.Gaming	โซน​แข่ง​เกม	Gaming Zone
+zone.hall	ทาง​เดิน	the hallway
+cat.UnsolicitedMessages	ข้อความ​ไม่​พึง​ประสงค์	Unsolicited Messages
+cat.UnauthorizedPhotography	ถ่าย​ภาพ​โดย​ไม่​ขอ​อนุญาต	Unauthorized Photography
+cat.Stalking	สะกด​รอย​ตาม	Stalking
+cat.InappropriateContact	แตะ​เนื้อ​ต้อง​ตัว	Inappropriate Contact
+cat.FakeAccounts	บัญชี​ปลอม	Fake Accounts
+cat.FalseAccusation	ใส่​ร้าย​ผู้​อื่น	False Accusation
+cat.ConventionDisruption	ก่อกวน​งาน	Disruption
+evt.ChatLog	บัน​ทึก​แชต	Chat Log
+evt.CensoredImage	ภาพ​เซ็นเซอร์	Censored Image
+evt.CctvStill	ภาพ​วงจรปิด	CCTV Still
+evt.WitnessStatement	คำ​ให้การ​พยาน	Witness
+evt.DroppedItem	ของ​ตกหล่น	Dropped Item
+evt.AccountRecord	ข้อมูล​บัญชี	Account Record
+sign.entrance	ทาง​เข้า​งาน	ENTRANCE
+sign.register	ลง​ทะเบียน	REGISTER
+sign.info	ประชาสัมพันธ์	INFO
+sign.hq	กอง​อำนวย​การ​กู้ภัย	RESCUE HQ
+sign.help	แจ้ง​เหตุ​ที่​นี่	REPORT HERE
+sign.merch1	ป้า​เจี๊ยบ​ฟิก​เกอร์	Figures
+sign.merch2	โปสเตอร์​ลด​หนัก	Posters
+sign.merch3	พวง​กุญแจ 3 ร้อย	Keychains
+sign.merch4	ตุ๊กตา​ไม่​กัด	Plushies
+sign.merch5	วิก​ผม​สู้​ลม	Wigs
+sign.merch6	กล่อง​สุ่ม​ไม่​โกง	Lucky Boxes
+sign.artist	ซอย​ศิลปิน	ARTIST ALLEY
+sign.food1	กะเพรา​ไม่​ใส่​ถั่ว	Basil Rice
+sign.food2	ชา​นม​หวาน​ร้อย	Milk Tea
+sign.food3	ลูก​ชิ้น​หมุน​ได้	Meatballs
+sign.stage	ประกวด​คอส​เพล​ย์	COSPLAY CONTEST
+sign.photo1	ขอ​ก่อน​ถ่าย	ASK FIRST
+sign.photo2	มุม​นี้​สวย	NICE SPOT
+sign.photo3	ฉาก​พัน​บาท	BACKDROP
+sign.photo4	ยิ้ม​หน่อย	SMILE
+sign.gaming	ศึก​ชิง​แชมป์​ปุ่ม​พัง	BUTTON MASH CUP
+sign.staff	สตาฟ	STAFF
+handle.1	ข้าวมันไก่_พิเศษ	chicken_rice_xl
+handle.2	นอนน้อยแต่นอนนะ	barely_sleeping
+handle.3	ลุงข้างบ้าน99	next_door99
+handle.4	หมูกระทะเดลิเวอรี	bbq_delivery
+handle.5	คนดีศรีซอย7	good_guy_soi7
+handle.6	แมวส้มตัวที่สาม	third_orange_cat
+handle.7	ชานมไม่หวาน	unsweet_tea
+handle.8	พัดลมเบอร์สาม	fan_speed_3
+handle.9	ปลาทูหน้างอ	grumpy_mackerel
+handle.10	รถไฟขบวนสุดท้าย	last_train
+handle.11	มะม่วงไม่จิ้มเกลือ	plain_mango
+handle.12	จารย์บอลไม่ใช่ครู	not_a_teacher
+alias.1	บัญชีหลุม01	burner_01
+alias.2	ไม่ใช่ผมนะ	not_me_ok
+alias.3	คนละคนกัน	different_guy
+alias.4	เพิ่งสมัครวันนี้	joined_today
+alias.5	บอทจริงๆนะ	totally_a_bot
+npc.alibi1	หนู​ต่อ​แถว​ซื้อ​ชาน​มอ​ยู่​ค่ะ สอง​ชั่วโมง​แล้ว	I've been in the milk tea queue. For two hours.
+npc.alibi2	ผม​มาตา​มหา​แฟน เอ๊ย แฟน​พันธุ์​แท้	I'm looking for my group. They left without me.
+npc.alibi3	ชุด​นี้​นั่ง​ไม่​ได้ เลย​เดิน​มา​ทั้ง​วัน	I can't sit in this costume, so I just walk.
+npc.alibi4	เห็น​คน​พิมพ์​มือ​ถือ​ยิก ๆ แถว​นี้​นะ	I saw someone typing furiously around here.
+npc.witness	เห็น​กับ​ตา​เลย​ค่ะ เล่า​ให้​ฟัง​นะ	I saw it myself. Let me tell you.	เห็น​กับ​ตา​เลย​พี่​บ่าว แลตะ
+npc.innocent	ไม่ใช่​หนู​นะ​คะ! ใบ​เสร็จ​ชา​นม​ก็​มี!	It wasn't me! I have a milk tea receipt!
+npc.officer	เจ้า​หน้าที่​มา​แล้ว​ครับ ขอ​ดู​สำนวน​หน่อย	Officer here. May I see the case file?
+npc.backup	มา​แล้ว​พี่! เมื่อ​กี้​กิน​ข้าว​อยู่!	I'm here! I was having lunch!	มา​แล้ว​พี่​บ่าว! หวา​ง​เดียว​กิน​ข้าว​อยู่!
+npc.bump1	วิก​ฉัน!	My wig!
+npc.bump2	ชา​นม​หก​หมด!	My milk tea!
+npc.bump3	ชุด​ทำ​มา​สาม​เดือน!	This took three months to make!
+npc.bump4	โอ๊ย ปีกหัก!	Ow, my wing!
+npc.bump5	เดิน​ดี ๆ หน่อย​พี่!	Watch where you're going!	เดิน​แล​ทาง​มั่ง​ตะ!
+pop.near1	หวิด!	CLOSE!	หวิด​แล้ว​ตะ!
+pop.near2	พลิ้ว!	SMOOTH!
+pop.near3	เกือบ​ไป!	PHEW!
+pop.bump	โครม!	CRASH!
+pop.cart	รถ​เข็น​มา!	CART!
+pop.flash	แสบ​ตา!	MY EYES!
+pop.decoy	บัญชี​ปลอม!	FAKE!
+pop.grab	เกือบ​ได้​แล้ว!	ALMOST!
+pop.gotcha	จับ​ได้​แล้ว!	GOTCHA!	ได้​ตัว​แล้ว​หวา!
+boss.switch	เดี๋ยว​นะ ขอ​สลับ​บัญชี​แป๊บ	Hold on, switching accounts
+boss.switch.hint	เปลี่ยน​ชุด​แล้ว! ตัว​จริง​ยัง​มี{0}	New outfit! The real one still has {0}
+boss.flash	ยิ้ม​หน่อย​ครับ!	Say cheese!
+boss.camo.hint	ปน​อยู่​กับ​กลุ่ม​ตา​กล้อง มอง​หา​แฟลช​ที่​ยิง​ไม่​หยุด	Hiding among photographers. Find the camera that keeps flashing
+boss.door	ผม​รู้​ทาง​ลัด​ครับ!	I know a shortcut!
+boss.door.hint	กำลัง​ไป​ทาง​ลัด! โผล่​ที่{0} ประตู​นี้​คุณ​ก็​ใช้ได้	Shortcut to {0}! You can use the door too
+sus.rookie.n	มือ​ใหม่​หัด​ส่ง	Clumsy Sender
+sus.rookie.l1	ผม​ส่ง​ผิด​แชต​ครับ!	Wrong chat, I swear!
+sus.rookie.l2	ขอโทษ​ครับ แต่​ขอ​วิ่ง​ก่อน!	Sorry! But running first!
+sus.rookie.l3	เข่า​ไม่​ดี​ด้วย!	My knees are bad too!
+sus.runner.n	นัก​วิ่ง​ข้อ​อ้าง	Excuse Runner
+sus.runner.l1	แค่​หยอก​เล่น​เอง​พี่!	I was only teasing!	หยอก​เล่น​หิด​เดียว​เอง​พี่​บ่าว!
+sus.runner.l2	รู้​ไหม​ผม​ลูก​ใคร!	Do you know whose son I am?
+sus.runner.l3	รองเท้า​หลุด​แล้ว ขอ​เวลา​นอก!	My shoe came off! Time out!
+sus.runner.l4	ผม​มี​นัด​กิน​หมู​กระทะ!	I have a barbecue booking!
+sus.clip.n	บอส​จอม​ส่ง​คลิป	The Clip Spammer
+sus.clip.l1	ผม​ส่ง​ผิด​แชต​ครับ!	I sent it to the wrong chat!	ส่ง​ผิด​แชต​พี่​บ่าว!
+sus.clip.l2	บัญชี​นี้​ไม่ใช่​ของ​ผม!	That account isn't mine!
+sus.clip.l3	เพื่อน​ยืม​โทรศัพท์​ไป!	A friend borrowed my phone!
+sus.clip.l4	เน็ต​มัน​ส่ง​เอง!	The internet sent it by itself!
+sus.lowcam.n	บอส​ตาก​ล้อ​งมุม​ต่ำ	The Low-Angle Lensman
+sus.lowcam.l1	ผม​ถ่าย​งาน​ศิลปะ​ครับ!	It's fine art photography!
+sus.lowcam.l2	กล้อง​มัน​ตก​พอดี!	The camera just fell!
+sus.lowcam.l3	ระวัง​เลนส์​ผม ผ่อน​ยัง​ไม่​หมด!	Careful, I'm still paying for this lens!
+sus.lowcam.l4	มุม​นี้​แสง​มัน​สวย!	The light is good from here!
+sus.shadow.n	บอส​แฟน​คลับ​สาย​ตาม​ติด	The Clingy Superfan
+sus.shadow.l1	ผม​แค่​เป็น​แฟน​คลับ​ครับ!	I'm just a fan!
+sus.shadow.l2	ทาง​เดียวกัน​พอดี!	We're just going the same way!
+sus.shadow.l3	พรหม​ลิขิต​ต่าง​หาก!	It's destiny!
+sus.shadow.l4	ผม​รู้จัก​งาน​นี้​ทุก​ซอก​เลย​นะ!	I know every corner of this place!
+inc.first_dm.t	ดี​เอ็ม​แรก​ของ​วัน	First DM of the Day
+inc.first_dm.s	น้อง​คอส​ได้​รับ​ข้อความ​และ​รูป​ที่​ไม่​ได้​ขอ​จาก​คน​แปลก​หน้า ช่วย​หา​ตัว​คน​ส่ง​ที	A cosplayer got a message and a picture she never asked for. Find the sender.
+inc.first_dm.r	พี่​กู้ภัย​คะ! มี​คน​ส่ง​รูป​แปลก ๆ มา​ให้​หนู​ค่ะ!	Rescue team! Someone sent me a weird picture!
+inc.first_dm.c	<สวัสดี​ครับ คอส​สวย​มาก​เลย\n<[IMG]\n>ไม่​ได้​ขอ​นะ​คะ หยุด​ส่ง​ค่ะ\n<อุ๊ย ส่ง​ผิด​แชต​ครับ	<Hi, great cosplay\n<[IMG]\n>I didn't ask for that. Stop.\n<Oops, wrong chat
+inc.clip_spree.t	คลิป​ปริศนา​บุก​แชต	Attack of the Mystery Clips
+inc.clip_spree.s	นัก​คอส 14 คน​ได้​คลิป​เดียวกัน​ภายใน 5 นาที คน​ส่ง​อ้าง​ว่า​ส่ง​ผิด​แชต​ทุก​ครั้ง	Fourteen cosplayers got the same clip in five minutes. Each time it was "the wrong chat".
+inc.clip_spree.r	ส่ง​มาร​อบ​ที่​สิบ​สี่​แล้ว​ค่ะ​พี่ ผิด​แช​ตอะ​ไร​ขนาด​นั้น!	That's the fourteenth time! How wrong can one chat be?
+inc.clip_spree.c	<ดู​คลิป​นี้​ยัง​ครับ\n<[IMG]\n>บล็อก​แล้ว​นะ​คะ\n<นี่​บัญชี​ใหม่​ครับ ส่ง​ผิด​แช​ตอีก​แล้ว	<Seen this clip yet?\n<[IMG]\n>I'm blocking you.\n<New account here. Wrong chat again
+inc.low_angle.t	มุม​กล้อง​ใต้ดิน	The Underground Angle
+inc.low_angle.s	มี​ตา​กล้อง​แอบ​ถ่าย​มุม​ต่ำ​โดย​ไม่​ขอ​อนุญาต แล้ว​บอก​ว่า​เป็น​งาน​ศิลปะ	Someone is taking low-angle photos without consent and calling it art.
+inc.low_angle.r	เขา​นอน​กับ​พื้น​มา​ครึ่ง​ชั่วโมง​แล้ว​ค่ะ บอก​ว่า​หา​แสง	He's been lying on the floor for half an hour "finding the light".
+inc.low_angle.c	>ลบ​รูป​ด้วย​ค่ะ ไม่​ได้​อนุญาต\n<นี่​งาน​ศิลปะ​นะ​ครับ\n<[IMG]\n>ป้าย​ขอ​ก่อน​ถ่าย​อยู่​ข้าง​หลัง​คุณ​เลย​ค่ะ	>Delete those. I didn't agree.\n<This is art\n<[IMG]\n>The ASK FIRST sign is right behind you.
+inc.shadow_fan.t	เงา​ตาม​คอส	The Cosplayer's Shadow
+inc.shadow_fan.s	แฟน​คลับ​คน​หนึ่ง​โผล่​ทุก​ที่​ที่​นัก​คอส​ไป แม้แต่​หน้า​ห้อง​แต่ง​ตัว	One "fan" turns up everywhere a cosplayer goes, even at the dressing room.
+inc.shadow_fan.r	หนู​เปลี่ยน​โซน​ห้า​รอบ​แล้ว เขา​ก็​ยัง​เจอ​หนู​ทุกร​อบ​ค่ะ	I've changed zones five times. He finds me every time.
+inc.shadow_fan.c	<เห็น​น้อง​อยู่​หน้า​เวที​นะ\n>คุณ​เป็น​ใคร​คะ\n<ตอน​นี้​อยู่​ศูนย์​อาหาร​ใช่​ไหม\n>เลิก​ตาม​ได้​แล้ว​ค่ะ	<I see you by the stage\n>Who is this?\n<You're at the food court now, right?\n>Stop following me.
+inc.free_hugs.t	กอด​ฟรี​ที่​ไม่มี​ใคร​ขอ	Free Hugs Nobody Asked For
+inc.free_hugs.s	มี​คน​ถือ​ป้าย​กอด​ฟรี​แล้ว​เดิน​เข้าไป​กอด​คน​อื่น​โดย​ไม่​รอ​คำ​ตอบ	Someone with a "free hugs" sign is not waiting for an answer.
+inc.free_hugs.r	บอก​ว่า​ไม่​ก็​ยัง​จะ​เข้า​มาก​อด​อีก​ค่ะ!	I said no, and he still tried to hug me!
+inc.free_hugs.c	>มี​คน​กอด​ไม่​ถาม​ที่​ศูนย์​อาหาร\n>เพื่อน​หนู​โดน​ด้วย\n<แค่​หยอก​เล่น​เอง\n>ไม่​ตลก​ค่ะ	>Someone's hugging without asking at the food court\n>My friend too\n<Just teasing\n>It isn't funny.
+inc.fake_admin.t	แอด​มิ​นงาน​ตัว​ปลอม	The Fake Admin
+inc.fake_admin.s	บัญชี​ปลอม​อ้าง​เป็น​แอด​มิ​นงาน หลอก​ขอ​รูป​ส่วน​ตัว​แลก​บัตร​วี​ไอ​พี	A fake account posing as staff asks for private photos in exchange for VIP passes.
+inc.fake_admin.r	แอด​มิ​นงาน​จริง​เขา​ไม่​ขอ​รูป​แบบ​นี้​ใช่​ไหม​คะ	Real staff wouldn't ask for photos like that, would they?
+inc.fake_admin.c	<แอด​มิ​นงา​นครั​บ อยาก​ได้​บัตร​วี​ไอ​พี​ไหม\n<ส่ง​รูป​ส่วน​ตัว​มา​ยืนยัน​ตัว​ตน​นะ\n>แอ​ดมิน​จริง​มี​บัตร​ค่ะ ขอ​ดู​หน่อย\n<ขอ​สลับ​บัญชี​แป๊บ	<Event admin here. Want a VIP pass?\n<Send a private photo to verify\n>Real staff have badges. Show me.\n<One second, switching accounts
+inc.wrong_guy.t	แค​ป​ปลอม จับ​แพะ	The Forged Screenshot
+inc.wrong_guy.s	ทุก​คน​รุม​ว่า​ชาย​คน​หนึ่ง​จาก​ภาพ​แคป​แชต แต่​ภาพ​นั้น​อาจ​ถูก​ตัด​ต่อ อย่า​เชื่อ​คำ​บอก​เล่า ดู​หลัก​ฐาน	Everyone blames one man over a screenshot, but it may be forged. Trust evidence, not rumours.
+inc.wrong_guy.r	เขา​ว่า​กัน​ว่า​เป็น​คน​นั้น​แน่ ๆ ค่ะ แต่​หนู​ก็​ไม่​เห็น​เอง​นะ	Everyone says it's him. I didn't actually see it, though.
+inc.wrong_guy.c	<แชร์​ด่วน คน​นี้​แหละ​ตัวการ\n<[IMG]\n>ฟอนต์​ใน​ภาพ​ไม่​เหมือน​แอป​จริง​เลย\n<เชื่อ​เถอะ เพื่อน​ของ​เพื่อน​บอก​มา	<Share this! He's the one\n<[IMG]\n>That font isn't even from the app.\n<Trust me, a friend of a friend said so
+inc.mic_hijack.t	ยึด​ไมค์​กลาง​เวที	The Mic Hijack
+inc.mic_hijack.s	มี​คน​ขึ้น​ไป​แย่ง​ไมค์​กลาง​รอบ​ชิง ขอ​เบอร์​ผู้​เข้า​ประกวด​ออก​ลำโพง	Someone grabbed the mic mid-final and demanded contestants' phone numbers over the speakers.
+inc.mic_hijack.r	เขา​แย่ง​ไมค์​แล้ว​ร้อง​เพลง​ผิด​คีย์​ด้วย​ค่ะ​พี่!	He stole the mic, and then he sang off-key!
+inc.mic_hijack.c	>ใคร​อนุญาต​ให้​ขึ้น​เวที​คะ\n<พรหม​ลิขิต​ครับ\n>ลง​มา​ค่ะ รอบ​ชิง​ยัง​ไม่​จบ\n<ขอ​อีก​เพลง​เดียว	>Who let you on stage?\n<Destiny\n>Get down. The final isn't over.\n<One more song
+ev.t_chat.t	แชต​ที่​ผู้​เสีย​หาย​บันทึก​ไว้	Saved chat
+ev.t_chat.d	รูป​โปรไฟล์​คน​ส่ง​เห็น​ชัด​ว่า{0}	The sender's profile picture shows {0}.
+ev.t_image.t	รูป​ที่​ถูก​เซ็นเซอร์	Censored picture
+ev.t_image.d	เงา​สะท้อน​ใน​กระจก​เห็น​คน​ถ่าย {0}	A mirror reflection shows the sender: {0}.
+ev.t_cctv.t	กล้อง​วงจรปิด​หน้า​บูธ	Booth CCTV
+ev.t_cctv.d	คน​พิมพ์​มือ​ถือ​ยิก ๆ ตรง​เวลา​ที่​ส่ง {0}	Someone typing at the exact time: {0}.
+ev.clip_chat.t	แชต 14 ห้อง​ที่​เหมือน​กัน	Fourteen identical chats
+ev.clip_chat.d	รูป​โปรไฟล์​ทุก​บัญชี​เป็น​คน​เดียวกัน {0}	Every profile picture is the same person: {0}.
+ev.clip_image.t	ภาพ​ปก​คลิป​เซ็นเซอร์	Censored clip thumbnail
+ev.clip_image.d	มุม​จอ​ติด​แขน​เสื้อ​คน​ถ่าย​มา​ด้วย {0}	A sleeve is visible in the corner: {0}.
+ev.clip_wit.t	พ่อค้า​ลูก​ชิ้น	The meatball seller
+ev.clip_wit.d	"กด​ส่ง​แล้ว​หัวเราะ​อยู่​คน​เดียว จำ​ได้​เลย {0}"	"He kept pressing send and laughing. I remember: {0}."
+ev.clip_acc.t	ประวัติ​เปลี่ยน​ชื่อ​บัญชี	Username history
+ev.clip_acc.d	เปลี่ยน​ชื่อ 9 ครั้ง​ใน​วัน​เดียว เครื่อง​เดิม​ทุก​ครั้ง	Nine name changes in one day, always the same device.
+ev.low_cctv.t	กล้อง​วงจรปิด​โซน​ถ่าย​รูป	Photo zone CCTV
+ev.low_cctv.d	เห็น​คน​นอน​ราบ​กับ​พื้น​หลัง​เสา​ไฟ {0}	Someone lying flat behind a light stand: {0}.
+ev.low_wit.t	ช่างไฟ​เวที	The stage electrician
+ev.low_wit.d	"สะดุด​เขา​มาส​อง​รอบ​แล้ว {0}"	"I've tripped over him twice: {0}."
+ev.low_card.t	การ์ด​ความ​จำ​ที่​ทำ​ตก	Dropped memory card
+ev.low_card.d	โฟลเดอร์​ชื่อ "งาน​ศิลปะ_ห้าม​เปิด" มี 312 ไฟล์	A folder called "ART_DO_NOT_OPEN" with 312 files.
+ev.low_image.t	ภาพ​ตัวอย่าง​เซ็นเซอร์	Censored sample
+ev.low_image.d	เห็น​เงา​คน​ถ่าย​บน​พื้น​มัน​วาว {0}	The photographer's reflection on the shiny floor: {0}.
+ev.shadow_cctv.t	กล้อง​หน้า​เวที 5 ช่วง​เวลา	Stage CCTV, five times
+ev.shadow_cctv.d	คน​เดิม​ยืน​หลัง​เสา​เดิม​ทุก​ภาพ {0}	The same person behind the same pillar: {0}.
+ev.shadow_chat.t	แช​ตบ​อก​ตำ​แหน่​ง​แบบ​เรี​ยล​ไทม์	Live-location chat
+ev.shadow_chat.d	เผลอ​ส่ง​เซล​ฟี​ตัว​เอง​มา​ด้วย {0}	He accidentally sent a selfie: {0}.
+ev.shadow_wit.t	ป้า​ขาย​น้ำ	The drinks lady
+ev.shadow_wit.d	"ซื้อ​น้ำ​เปล่า​แก้ว​เดียว นั่ง​จ้อง​สาม​ชั่วโมง {0}"	"One water, three hours of staring: {0}."
+ev.shadow_note.t	สมุด​จด​ตาราง​นัก​คอส	A cosplayer's schedule notebook
+ev.shadow_note.d	จด​เวลา​เข้า​ห้องน้ำ​ไว้​ด้วย น่า​กลัว​กว่า​ที่​คิด	It even lists bathroom breaks. Creepier than expected.
+ev.hug_wit.t	คน​ต่อ​แถว​กะเพรา	Person in the basil rice queue
+ev.hug_wit.d	"พุ่ง​เข้า​มาก​อด​จน​ไข่​ดาว​หล่น {0}"	"He lunged in and my fried egg fell: {0}."
+ev.hug_cctv.t	กล้อง​ข้าง​เวที	Side-stage CCTV
+ev.hug_cctv.d	เห็น​คน​ถือ​ป้าย​ไล่​ตาม​คน​ที่​ส่าย​หัว {0}	Someone with a sign chasing people shaking their heads: {0}.
+ev.hug_sign.t	ป้าย​กอด​ฟรี​ที่​ถูก​ทิ้ง	Abandoned "free hugs" sign
+ev.hug_sign.d	มี​เส้นผม​ติด​เทป​กาว​อยู่ {0}	Hair stuck to the tape: {0}.
+ev.hug_chat.t	กลุ่ม​แชต​เตือน​ภัย	Warning group chat
+ev.hug_chat.d	มี​คน​แจ้ง​เหตุ​เดียวกัน 6 คนใน​ชั่วโมง​เดียว	Six people reported the same thing in one hour.
+ev.admin_acc.t	บัญชี "แอด​มิ​นงาน​แท้100%"	"100% REAL ADMIN" account
+ev.admin_acc.d	สมัคร​เมื่อ​เช้า​นี้ รูป​โปรไฟล์​เก่า​คือ {0}	Created this morning. Old profile picture: {0}.
+ev.admin_chat.t	แช​ตนัด​รับ​บัตร​วี​ไอ​พี	VIP pass meeting chat
+ev.admin_chat.d	"มา​หา​พี่​ได้​เลย จำ​ง่าย {0}"	"Come find me, easy to spot: {0}."
+ev.admin_badge.t	บัตร​ส​ตาฟ​ทำ​เอง	Home-made staff badge
+ev.admin_badge.d	สะกด​คำ​ว่า "สตาฟ" ผิด​สอง​ที่	"Staff" is misspelled. Twice.
+ev.admin_wit.t	แม่ค้า​ฟิก​เกอร์	The figure seller
+ev.admin_wit.d	"มา​ขอยืม​สาย​คล้อง​บัตร {0}"	"He asked to borrow a lanyard: {0}."
+ev.guy_image.t	ไฟล์​ภาพ​แค​ป​ต้นฉบับ	Original screenshot file
+ev.guy_image.d	ภาพ​ถูก​ตัด​ต่อ และ​ติด​เงา​คน​ตัด​ต่อ​ใน​จอ {0}	It was edited, and the editor's reflection is on the screen: {0}.
+ev.guy_acc.t	บัญชี​แรก​ที่​โพสต์​ภาพ	First account to post it
+ev.guy_acc.d	โพสต์​ก่อน​เหตุ​เกิด​สิบ​นาที เจ้าของ​บัญชี {0}	Posted ten minutes before the incident. Owner: {0}.
+ev.guy_cctv.t	กล้อง​หน้า​ร้าน​วิก	Wig shop CCTV
+ev.guy_cctv.d	คน​ที่​ถูก​กล่าว​หา​ซื้อ​วิก​อยู่ ส่วน​คน​โพสต์​ยืน​ข้าง ๆ {0}	The accused was buying a wig. The poster stood nearby: {0}.
+ev.guy_wit.t	เพื่อน​ของ​ผู้​ถูก​กล่าว​หา	The accused man's friend
+ev.guy_wit.d	"เรา​อยู่​ด้วย​กัน​ทั้ง​วัน เขา​ถ่าย​รูป​กับ​แมว​อยู่"	"We were together all day. He was photographing a cat."
+ev.mic_wit.t	พิธีกร​ที่​โดน​แย่ง​ไมค์	The host who lost the mic
+ev.mic_wit.d	"พูด​ยัง​ไม่ทัน​จบ มือ​ก็​มา​แล้ว {0}"	"I hadn't finished my sentence: {0}."
+ev.mic_cctv.t	ภาพถ่าย​ทอด​สด​บน​เวที	Live stage footage
+ev.mic_cctv.d	เห็น​ด้าน​หลัง​ตอน​กระโดด​ลง​จาก​เวที {0}	Seen from behind, jumping off stage: {0}.
+ev.mic_item.t	ไมค์​ที่​ทิ้ง​ไว้	The abandoned microphone
+ev.mic_item.d	พนักงาน​จำ​คน​เอา​มา​วาง​ได้ {0}	Staff remember who dropped it: {0}.
+ev.mic_chat.t	แชต​ชวน​คน​มา​ดู	Chat inviting an audience
+ev.mic_chat.d	"เดี๋ยว​พี่​ขึ้น​เวที เตรียม​ปรบ​มือ​นะ" ส่ง​ก่อน​เกิด​เหตุ	"I'm going on stage, get ready to clap." Sent beforehand.
+ev.x_receipt.t	ใบ​เสร็จ​ชา​นม​ไข่มุก	Bubble tea receipt
+ev.x_receipt.d	หวาน​ร้อย​เปอร์เซ็นต์ เพิ่ม​ไข่มุก​สาม​รอบ	100% sugar, triple pearls.
+ev.x_ticket.t	บัตร​จอด​รถ	Parking ticket
+ev.x_ticket.d	จอด​ซ้อน​คัน​แต่​ปลด​เบรก​มือ​แล้ว ถือว่า​มี​มารยาท	Double-parked, but politely left in neutral.
+ev.x_poster.t	โปสเตอร์​ประกวด​ร้อง​เพลง	Singing contest poster
+ev.x_poster.d	จัด​เมื่อ​ปี​ที่​แล้ว	From last year.
+ev.x_selfie.t	ภาพ​เซล​ฟี​กลุ่ม	Group selfie
+ev.x_selfie.d	ทุก​คน​หลับตา ยกเว้น​มาส​คอต	Everyone blinked except the mascot.
+ev.x_map.t	แผนที่​งาน​พับ​เป็น​นก	Convention map origami
+ev.x_map.d	พับ​สวย​มาก แต่​อ่าน​ไม่​ได้​แล้ว	Beautifully folded. No longer readable.
+ev.x_fanart.t	แฟน​อาร์ต​แมว​ส้ม	Orange cat fan art
+ev.x_fanart.d	น่า​รัก แต่​แมว​ไม่​เกี่ยว​กับ​คดี​นี้	Adorable, but the cat is not involved.
+ev.x_balloon.t	ลูกโป่ง​แฟบ	Deflated balloon
+ev.x_balloon.d	เหนื่อย​เหมือน​คน​จัด​งาน	As tired as the organisers.
+ev.x_rumor.t	ข่าว​ลือ​ใน​กลุ่ม​แชต	Group chat rumour
+ev.x_rumor.d	"เพื่อน​ของ​เพื่อน​บอก​มา" ไม่มี​ใคร​เห็น​เอง	"A friend of a friend said." Nobody saw anything.

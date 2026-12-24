@@ -1,0 +1,519 @@
+# key | Thai | English | optional Southern Thai
+game.title|หน่วยกู้ภัยใจเกเร|COSPLAY RESCUE
+game.tagline|ใจเกเรได้ แต่อย่าเกเรกับน้องคอส|Be a rebel. Never bother a cosplayer.
+ui.fiction|ตัวละคร บัญชี เหตุการณ์ และหลักฐานทั้งหมดในเกมเป็นเรื่องสมมติ|All characters, accounts, incidents and evidence in this game are fictional.
+ui.back|กลับ|Back
+ui.on|เปิด|On
+ui.off|ปิด|Off
+ui.achievement|ปลดล็อกความสำเร็จ: {0}|Achievement unlocked: {0}
+ui.enough|หลักฐานครบแล้ว! กด {0} เพื่อระบุตัวผู้ต้องสงสัย|Enough evidence! Press {0} to name a suspect|หลักฐานครบแล้วตะ! กด {0} ชี้ตัวได้เลย
+ui.identified|ถูกตัว! ไปหาเขาเลย|That's the one! Go get them|ถูกตัวแล้วหวา! ไปหามันเลย
+ui.wrong|ผิดคน! ชื่อเสียง -{0}|Wrong person! Reputation -{0}|ผิดคนแล้วบ่าว! ชื่อเสียง -{0}
+ui.chase|หนีแล้ว! ตามไป!|THEY'RE RUNNING!|แลตะ! มันวิ่งไปนู่นแล้ว!
+ui.intercepted|หยุดได้แล้ว!|INTERCEPTED!|จับได้แล้วหวา!
+ui.modifier|สถานการณ์พิเศษ: {0}|Special condition: {0}
+menu.play|เริ่มออกกู้ภัย|Start Rescue
+menu.tutorial|ฝึกอบรมอีกรอบ|Replay Training
+menu.excuses|สารานุกรมข้ออ้างแห่งชาติ|Encyclopedia of Excuses
+menu.settings|ตั้งค่า|Settings
+menu.credits|ผู้จัดทำ|Credits
+menu.quit|ออกจากเกม|Quit
+menu.main|หน้าหลัก|Main Menu
+char.title|เลือกหน่วยกู้ภัย|Choose Your Rescuer
+char.confirm|พร้อมลุย!|Ready!
+stat.speed|ความเร็ว|Speed
+stat.stamina|ความอึด|Stamina
+stat.dash|พุ่งตัว|Dash
+chr.som.n|พี่ส้ม|P'Som
+chr.som.d|หัวหน้าหน่วยใจเย็น วิ่งไปบ่นไปได้โดยไม่เหนื่อย สมดุลทุกด้าน|A calm team leader who can run and complain at the same time. Balanced.
+chr.waen.n|น้าแว่น|Uncle Waen
+chr.waen.d|อดีตนักวิ่งมาราธอนงานวัด ไม่เร็วแต่ไม่มีวันหมดแรง|A former temple-fair marathoner. Not the fastest, but never gets tired.
+chr.juk.n|น้องจุก|Nong Juk
+chr.juk.d|เด็กฝึกงานพลังชานมไข่มุก พุ่งแรง หมดแรงไว|A bubble-tea powered intern. Dashes hard, tires quickly.
+hq.level|เลเวล {0}|Level {0}
+hq.coins|เหรียญกู้ภัย {0}|Rescue Coins {0}
+hq.rep|ชื่อเสียง {0} - {1}|Reputation {0} - {1}
+hq.next|รับเหตุถัดไป|Next Incident
+hq.board|กระดานแจ้งเหตุ|Incident Board
+hq.daily|ภารกิจประจำวัน (รางวัล x1.5)|Daily Challenge (x1.5 reward)
+hq.daily.best|ภารกิจประจำวัน - ดีที่สุด {0}|Daily Challenge - best {0}
+hq.achievements|ความสำเร็จ|Achievements
+hq.costume|ห้องแต่งตัว|Wardrobe
+hq.shop|ร้านอัปเกรด|Upgrade Shop
+rep.0|หน่วยที่ต้องไปอบรมใหม่|Needs Retraining
+rep.1|หน่วยหน้าใหม่|Rookie Unit
+rep.2|หน่วยที่พอพึ่งได้|Dependable Unit
+rep.3|ขวัญใจชาวคอส|Cosplayers' Favourite
+rep.4|ตำนานแห่งงานคอน|Convention Legend
+board.boss|บอส:|Boss:
+board.locked|ปลดล็อกที่เลเวล {0}|Unlocks at level {0}
+board.best|ดีที่สุด {0} คะแนน / เวลา {1} / ปิดคดี {2} ครั้ง|Best {0} pts / time {1} / closed {2}x
+board.new|ยังไม่เคยปิดคดีนี้|Not closed yet
+board.go|รับเคส|Take Case
+shop.unlock|ซื้อ {0}|Buy {0}
+shop.upgrade|อัปเกรด {0}|Upgrade {0}
+shop.level|ต้องเลเวล {0}|Needs Lv {0}
+shop.max|สูงสุดแล้ว|Max
+shop.free|ฟรี|Free
+costume.character|เปลี่ยนตัวละคร|Change Character
+costume.note|ชุดมีไว้สวยอย่างเดียว ไม่มีผลต่อความเก่ง|Costumes are cosmetic only.
+costume.wear|ใส่|Wear
+costume.worn|ใส่อยู่|Wearing
+cos.standard|ชุดเครื่องแบบ|Standard Uniform
+cos.neko|กู้ภัยหูแมว|Cat-Ear Rescuer
+cos.hero|ผ้าคลุมฮีโร่ซอยข้างบ้าน|Neighbourhood Hero Cape
+cos.dj|ดีเจรถแห่|Parade-Truck DJ
+cos.wizard|พ่อมดใบกะเพรา|Holy-Basil Wizard
+cos.idol|ไอดอลฝึกหัด|Trainee Idol
+cos.gold|กู้ภัยทองคำร้านทอง|Gold-Shop Champion
+upg.Stamina.n|ปอดเหล็ก|Iron Lungs
+upg.Stamina.d|เพิ่มพลังวิ่งสูงสุด 10%|+10% maximum stamina
+upg.Speed.n|รองเท้าแตะนักวิ่ง|Racing Flip-Flops
+upg.Speed.d|เพิ่มความเร็ว 2%|+2% movement speed
+upg.Dash.n|สปริงติดส้น|Spring Heels
+upg.Dash.d|พุ่งตัวได้ถี่ขึ้น 8%|Dash recharges 8% faster
+abi.SprintBurst.n|วิ่งสับตีนแตก|Full-Tilt Sprint
+abi.SprintBurst.d|วิ่งเร็วขึ้นชั่วคราว ไม่เสียแรงวิ่ง|Move faster for a moment without using stamina.
+abi.SprintBurst.s|สับตีนแตก!|Sprint!|วิ่งแรงเหมือนหนีเจ้าหนี้!
+abi.StopShout.n|ตะโกนหยุดเดี๋ยวนี้|Stop Right There
+abi.StopShout.d|ผู้ต้องสงสัยชะงักถ้าอยู่ใกล้พอ และเลิกใช้ท่าพิเศษ|A nearby suspect freezes and loses their special move.
+abi.StopShout.s|หยุดเดี๋ยวนี้!|STOP!|ไอ้บ่าว หยุดก่อนตะ!
+abi.CallBackup.n|เรียกพวกมาแล|Call The Crew
+abi.CallBackup.d|เพื่อนร่วมทีมมาช่วยไล่และถ่วงผู้ต้องสงสัยให้ช้าลง|A teammate joins the chase and slows the suspect.
+abi.CallBackup.s|เรียกพวก!|Backup!|พวกเรา มาแลตะ!
+abi.EvidenceSense.n|หลักฐานคาตา|Evidence in Plain Sight
+abi.EvidenceSense.d|ชี้หลักฐานที่เกี่ยวข้อง และเปิดโปงบอสที่ซ่อนตัว|Highlights relevant evidence and exposes hidden bosses.
+abi.EvidenceSense.s|คาตา!|I see it!|แลตะ คาตาเลย!
+abi.FirmGrip.n|ดิ้นไม่หลุด|No Escape Grip
+abi.FirmGrip.d|ระยะคว้ากว้างขึ้น และนับเป็นสองครั้ง|Longer reach, and each catch counts twice.
+abi.FirmGrip.s|ไม่หลุด!|Got you!
+abi.Lawyer.n|ทนายมาเอง|The Lawyer Is Here
+abi.Lawyer.d|ตรวจว่าหลักฐานชิ้นไหนเกี่ยวข้อง และลดโทษเมื่อชี้ผิดตัวหนึ่งครั้ง|Checks which evidence matters and softens one wrong accusation.
+abi.Lawyer.s|ทนาย!|Lawyer!
+abi.lawyer.on|ทนายตรวจแฟ้มให้แล้ว เปิดดูในโทรศัพท์ได้เลย|The lawyer has reviewed your file. Check the phone.|ทนายแลให้แล้ว อย่าทำเฒ่า ถ้าหลักฐานยังไม่ครบ!
+abi.need.chase|ใช้ได้ตอนไล่ตาม|Only during a chase
+abi.need.closer|ต้องเข้าใกล้กว่านี้|Get closer first
+abi.need.investigate|ใช้ได้ตอนสืบ|Only while investigating
+excuse.title|สารานุกรมข้ออ้างแห่งชาติ|National Encyclopedia of Excuses
+excuse.locked|ปิดคดีเพื่อปลดล็อกข้ออ้างนี้|Close cases to unlock this excuse
+excuse.level|ความมั่ว {0}|Nonsense {0}
+exc.wrong_chat.t|ส่งผิดแชต|Wrong chat
+exc.wrong_chat.n|ส่งผิดแชต 14 ห้องติดกัน ถือเป็นสถิติประเทศ|Wrong chat, fourteen times in a row. A national record.
+exc.friend_phone.t|เพื่อนยืมโทรศัพท์|A friend borrowed my phone
+exc.friend_phone.n|เพื่อนคนนี้ไม่มีชื่อ ไม่มีหน้า และไม่มีอยู่จริง|This friend has no name, no face, and no existence.
+exc.no_idea.t|ไม่รู้ว่ากดส่งไปได้ยังไง|No idea how it got sent
+exc.no_idea.n|นิ้วโป้งทำงานอิสระ ไม่ขึ้นกับสมอง|The thumb is apparently a freelance contractor.
+exc.just_kidding.t|แค่หยอกเล่น|Just teasing
+exc.just_kidding.n|มุกที่ขำอยู่คนเดียวเรียกว่าคดี|A joke only you laugh at is called a case.
+exc.didnt_know.t|รู้เท่าไม่ถึงการณ์|I didn't realise
+exc.didnt_know.n|ป้ายห้ามสูงสามเมตรอยู่ข้างหลังพอดี|Said in front of a three-metre warning sign.
+exc.whose_son.t|รู้ไหมผมลูกใคร|Do you know whose son I am?
+exc.whose_son.n|โทรถามแม่แล้ว แม่บอกว่าไม่รู้จัก|We called his mum. She denied everything.
+exc.cat.t|แมวเดินเหยียบมือถือ|My cat walked on the phone
+exc.cat.n|แมวตัวนี้พิมพ์ถูกหลักภาษาไทยทุกคำ|The cat's spelling was flawless.
+exc.art.t|ผมถ่ายงานศิลปะครับ|It's fine art photography
+exc.art.n|ศิลปินไม่เคยขอใคร และไม่เคยมีใครขอ|Nobody was asked, and nobody asked for it.
+exc.camera_fell.t|กล้องตกพอดี|The camera just fell
+exc.camera_fell.n|ตกแล้วโฟกัสชัดทั้ง 47 รูป|It fell in perfect focus, forty-seven times.
+exc.testing_lens.t|กำลังทดสอบอุปกรณ์|I was testing the gear
+exc.testing_lens.n|อุปกรณ์ทำงานปกติ คนใช้ไม่ปกติ|The gear works fine. The user does not.
+exc.just_fan.t|ผมแค่เป็นแฟนคลับ|I'm just a fan
+exc.just_fan.n|แฟนคลับตัวจริงหยุดเมื่อเขาบอกว่าไม่|Real fans stop when they hear no.
+exc.same_way.t|ทางกลับบ้านทางเดียวกัน|We're just going the same way
+exc.same_way.n|บ้านอยู่ในห้องแต่งตัวนักคอสเหรอครับ|So you live in the cosplayers' dressing room?
+exc.destiny.t|พรหมลิขิตพาเดินมา|Destiny brought me here
+exc.destiny.n|พรหมลิขิตฝากบอกว่าไม่ได้พา|Destiny asked us to say it did not.
+exc.culture.t|เมืองนอกเขาทำกัน|Everyone does it abroad
+exc.culture.n|ตรวจสอบแล้ว เมืองนอกก็ไม่ทำ|We checked. They do not.
+exc.hacked.t|โดนแฮ็กครับ|I got hacked
+exc.hacked.n|แฮ็กเกอร์ใช้มือถือเครื่องเดิม ที่เดิม เวลาเดิม|By a hacker using the same phone, seat and minute.
+exc.edited.t|รูปตัดต่อทั้งนั้น|Those pictures are all edited
+exc.edited.n|ถูกต้อง และคนตัดต่อก็คือคุณ|Correct. And the editor was you.
+ach.first_case.n|คดีแรกในชีวิต|First Case
+ach.first_case.d|ปิดคดีได้หนึ่งคดี|Close one case
+ach.rank_s.n|กู้ภัยระดับตำนาน|Legendary Rescuer
+ach.rank_s.d|ได้แรงก์ S|Earn an S rank
+ach.no_bump.n|พลิ้วเหมือนสายลม|Smooth as the Wind
+ach.no_bump.d|ปิดคดีโดยไม่ชนใครเลย|Close a case without bumping anyone
+ach.near_miss.n|หวิดแล้วหวิดอีก|So Close, So Often
+ach.near_miss.d|เฉียดคนในงาน 5 ครั้งในภารกิจเดียว|Five near misses in one mission
+ach.daily.n|มาทุกวันไม่มีลา|Never Off Duty
+ach.daily.d|สำเร็จภารกิจประจำวัน|Clear a daily challenge
+ach.truth.n|ความจริงมีหนึ่งเดียว|Only One Truth
+ach.truth.d|ช่วยคนถูกใส่ร้ายให้พ้นผิด|Clear someone who was falsely accused
+ach.bosses.n|ครบทุกบอส|Boss Collector
+ach.bosses.d|หยุดบอสครบทั้งสามแบบ|Stop all three boss types
+ach.ten_cases.n|กู้ภัยเต็มเวลา|Full-Time Rescuer
+ach.ten_cases.d|ปิดคดีครบ 10 คดี|Close ten cases
+ach.excuse_5.n|นักสะสมข้ออ้าง|Excuse Collector
+ach.excuse_5.d|สะสมข้ออ้าง 5 แบบ|Collect five excuses
+ach.excuse_all.n|ศาสตราจารย์ด้านข้ออ้าง|Professor of Excuses
+ach.excuse_all.d|สะสมข้ออ้างครบทุกแบบ|Collect every excuse
+ach.fashion.n|แต่งตัวเก่งกว่าคอส|Best Dressed
+ach.fashion.d|มีชุด 4 ชุดขึ้นไป|Own four costumes
+ach.famous.n|ขวัญใจงานคอน|Talk of the Convention
+ach.famous.d|ชื่อเสียงถึง 85|Reach 85 reputation
+credits.body|หน่วยกู้ภัยใจเกเร\nCOSPLAY RESCUE: THE CREEPER HUNT\n\nพัฒนาโดย Mercurialz Media & Game\n\nฟอนต์ Kanit โดย Cadson Demak (SIL Open Font License 1.1)\nภาพ โมเดล เพลง และเสียงทั้งหมดสร้างขึ้นใหม่สำหรับเกมนี้\n\nเหตุการณ์ในเกมเป็นเรื่องสมมติ\nถ้าเจอเรื่องแบบนี้ในชีวิตจริง เก็บหลักฐาน บอกคนที่ไว้ใจ\nและแจ้งเจ้าหน้าที่ของงานหรือตำรวจ\n\nขอบคุณนักคอสเพลย์ทุกคน|COSPLAY RESCUE: THE CREEPER HUNT\n\nDeveloped by Mercurialz Media & Game\n\nKanit typeface by Cadson Demak (SIL Open Font License 1.1)\nAll art, models, music and sound were created for this game\n\nEvents in this game are fictional.\nIf something like this happens to you, keep the evidence, tell someone you trust,\nand report it to event staff or the police.\n\nThank you to every cosplayer
+set.master|เสียงรวม|Master
+set.music|เพลง|Music
+set.sfx|เอฟเฟกต์|Effects
+set.voice|เสียงพูด|Voice
+set.ambient|เสียงฝูงชน|Crowd
+set.language|ภาษา|Language
+set.southern|สำเนียงใต้|Southern Thai
+set.quality|คุณภาพภาพ|Graphics
+set.fullscreen|เต็มจอ|Fullscreen
+set.resolution|ความละเอียด|Resolution
+set.shake|กล้องสั่น|Camera Shake
+set.controls|เดิน WASD / ลูกศร   วิ่ง Shift   พุ่ง Space   โต้ตอบ E\nใช้ท่า Q   เลือกท่า 1-6   โทรศัพท์ R   แผนที่ Tab   หยุด Esc\nจอย: วิ่ง RT  พุ่ง B  โต้ตอบ A  ใช้ท่า X  เปลี่ยนท่า RB  โทรศัพท์ Y|Move WASD / Arrows   Sprint Shift   Dash Space   Interact E\nAbility Q   Select 1-6   Phone R   Map Tab   Pause Esc\nGamepad: Sprint RT  Dash B  Interact A  Ability X  Cycle RB  Phone Y
+set.reset|ลบความคืบหน้า|Reset Progress
+set.reset.sure|แน่ใจ? ลบถาวร|Sure? Permanent
+quality.Low|ต่ำ|Low
+quality.Medium|กลาง|Medium
+quality.High|สูง|High
+pause.title|พักหายใจก่อน|Catch Your Breath
+pause.resume|ลุยต่อ|Resume
+pause.restart|เริ่มเคสนี้ใหม่|Restart Case
+pause.quit|ออกจากเคส|Leave Case
+hud.stamina|แรงวิ่ง|Stamina
+hud.dash|พุ่งตัว|Dash
+hud.escape|ใกล้หลุดมือ|Escaping
+hud.distance|ห่าง {0} เมตร|{0} m away
+hud.lost|หายไปในฝูงชน!|Lost in the crowd!
+hud.rep|ชื่อเสียง {0}|Reputation {0}
+hud.hints|{0} โทรศัพท์\n{1} แผนที่\n{2} หยุด|{0} Phone\n{1} Map\n{2} Pause
+phase.Setup|เตรียมตัว|Get Ready
+phase.Report|รับแจ้งเหตุ|Incident Report
+phase.Investigate|สืบสวน|Investigate
+phase.Confront|เผชิญหน้า|Confront
+phase.Chase|ไล่ตาม!|Chase!
+phase.Submit|ส่งสำนวน|Submit Case
+phase.Finished|จบเคส|Case Over
+obj.report|ไปหาผู้แจ้งเหตุที่{0}|Meet the reporter at {0}
+obj.investigate|เก็บหลักฐานที่เกี่ยวข้องอย่างน้อย {0} ชิ้น|Collect at least {0} relevant pieces of evidence
+obj.identify|กด {0} เปิดโทรศัพท์ เทียบรูปพรรณแล้วระบุตัว|Press {0}, compare descriptions and name the suspect
+obj.confront|เข้าไปหาผู้ต้องสงสัย|Approach the suspect
+obj.chase|หยุด{0}ให้ได้ อย่าชนคนในงาน|Stop {0}. Don't hit bystanders
+obj.submit|คุยกับเจ้าหน้าที่เพื่อส่งสำนวน|Give the case file to the officer
+obj.done|เรียบร้อย|Done
+prompt.reporter|รับแจ้งเหตุ|Take the report
+prompt.evidence|เก็บหลักฐาน|Collect evidence
+prompt.witness|ถามพยาน|Ask the witness
+prompt.talk|คุยด้วย|Talk
+prompt.intercept|คว้าตัว!|Intercept!
+prompt.officer|ส่งสำนวน|Submit the case
+prompt.door|ใช้ทางลัดสตาฟ|Use staff shortcut
+tut.alert|แจ้งเหตุด่วน! น้องคอสได้รับข้อความไม่เหมาะสม|Alert! A cosplayer received an inappropriate message
+tut.move|เดินด้วย WASD หรืออนาล็อก ตามลูกศรสีส้มไป|Move with WASD or the stick. Follow the orange arrow
+tut.report|เข้าใกล้แล้วกด {0} เพื่อรับแจ้งเหตุ|Get close and press {0} to take the report
+tut.evidence|เก็บหลักฐานเรืองแสงให้ครบ 3 ชิ้น กด {0}|Collect 3 glowing pieces of evidence with {0}
+tut.identify|กด {0} แล้วเลือกคนที่ตรงกับหลักฐานทุกข้อ|Press {0} and pick the person who matches every clue
+tut.confront|เดินไปหาเขา เตรียมวิ่ง!|Walk up to them. Get ready to run!
+tut.chase|กด Shift วิ่ง และ {0} พุ่งตัว หลบคนในงานด้วย|Hold Shift to sprint, {0} to dash. Avoid bystanders
+tut.intercept|ใกล้แล้ว! กด {0} คว้าตัว!|Close enough! Press {0}!
+tut.submit|คุยกับเจ้าหน้าที่ กด {0} แล้วแนบหลักฐาน|Talk to the officer with {0} and attach the evidence
+phone.title|โทรศัพท์กู้ภัย|Rescue Phone
+phone.progress|หลักฐาน {0}/{1}|Evidence {0}/{1}
+phone.tab.Report|แจ้งเหตุ|Report
+phone.tab.Evidence|หลักฐาน|Evidence
+phone.tab.Statements|คำให้การ|Statements
+phone.tab.Suspects|ผู้ต้องสงสัย|Suspects
+phone.tab.Map|แผนที่|Map
+phone.difficulty|ความยาก {0}|Difficulty {0}
+phone.censored|ภาพถูกเซ็นเซอร์|CENSORED
+phone.go|ลุย!|Let's go!|ไปตะ!
+phone.empty|ยังไม่มีอะไรเลย ออกไปหาก่อน|Nothing here yet. Go and look!
+phone.desc|รูปพรรณจากหลักฐาน|Description from evidence
+phone.identify|ระบุตัว|Accuse
+phone.cleared|บริสุทธิ์|Innocent
+phone.careful|ชี้ผิดเสียชื่อเสียง เหลือโอกาส {0} ครั้ง|A wrong accusation costs reputation. Chances left: {0}
+phone.need|ต้องมีหลักฐานที่เกี่ยวข้อง {0} ชิ้นก่อนระบุตัว|You need {0} relevant pieces of evidence first|อย่าทำเฒ่า ถ้าหลักฐานยังไม่ครบ! ต้องมี {0} ชิ้น
+phone.valid|เกี่ยวข้อง|Relevant
+phone.irrelevant|ไม่เกี่ยว|Unrelated
+phone.legend|ลูกศร: คุณ   วงส้ม: เป้าหมาย\nจุดเหลือง: หลักฐาน   จุดเข้ม: ทางลัด|Arrow: you   Orange ring: objective\nYellow: evidence   Dark: shortcut
+submit.title|ส่งสำนวนให้เจ้าหน้าที่|Submit Case File
+submit.hint|เลือกเฉพาะหลักฐานที่เกี่ยวกับคดี ของที่ไม่เกี่ยวจะทำให้คะแนนความแม่นยำลดลง|Attach only what relates to this case. Unrelated items lower your accuracy score.
+submit.in|แนบแล้ว|Attached
+submit.out|ไม่แนบ|Attach
+submit.send|ส่งหลักฐาน {0} ชิ้น|Submit {0} items
+submit.need|ต้องแนบอย่างน้อย {0} ชิ้น|Attach at least {0}
+res.closed|ปิดคดีเรียบร้อย!|CASE CLOSED!|ปิดคดีแล้วหวา!
+res.failed|คดียังไม่จบ|CASE UNRESOLVED
+res.evidence|ความแม่นยำหลักฐาน|Evidence
+res.intercept|การสกัดตัว|Interception
+res.time|เวลา|Time
+res.safety|ความปลอดภัยคนในงาน|Attendee Safety
+res.stats|ใช้เวลา {0}   ชนคน {1}   หวิดชน {2}   ชี้ผิด {3}|Time {0}   Bumps {1}   Near misses {2}   Wrong {3}
+res.excuse|ข้ออ้างประจำคดี|Excuse of the case
+res.excuse.new|ข้ออ้างใหม่เข้าสารานุกรม!|New excuse for the encyclopedia!
+res.tip|ใจเย็น ๆ แล้วลองใหม่ได้เสมอ|Take a breath. You can always try again.
+res.rewards|เหรียญ +{0}   XP +{1}   ชื่อเสียง {2}|Coins +{0}   XP +{1}   Reputation {2}
+res.levelup|เลเวลอัป! ตอนนี้เลเวล {0}|LEVEL UP! Now level {0}
+res.best|สถิติใหม่!|New record!
+res.retry|ลองอีกครั้ง|Try Again
+res.hq|กลับกองอำนวยการ|Headquarters
+res.share|แชร์ผลงาน|Share
+res.shared|บันทึกภาพและคัดลอกข้อความแล้ว: {0}|Image saved, text copied: {0}
+res.sharetext|หน่วยกู้ภัยใจเกเร: แรงก์ {0} {1}/100 ใช้เวลา {2} ข้ออ้างวันนี้: "{3}"|Cosplay Rescue: rank {0}, {1}/100 in {2}. Today's excuse: "{3}"
+rank.S|กู้ภัยระดับตำนาน|Legendary Rescuer
+rank.A|กู้ภัยมืออาชีพ|Professional Rescuer
+rank.B|กู้ภัยใจถึง|Gutsy Rescuer
+rank.C|กู้ภัยฝึกหัด|Trainee Rescuer
+rank.D|กลับไปอบรมใหม่|Back to Training
+fail.time|หมดเวลา งานคอนปิดพอดี|Out of time. The convention closed|หมดเวลาแล้วบ่าว
+fail.accuse|ชี้ผิดหลายครั้งเกินไป|Too many wrong accusations
+fail.chasetime|ไล่ไม่ทัน เขาหนีออกจากงานไปแล้ว|Too slow. They left the building
+fail.escaped|หลุดมือไปแล้ว|They got away
+fail.weakcase|หลักฐานในสำนวนไม่พอ|The case file was too weak
+mod.RushHour|คนแน่นเหมือนวันสิ้นเดือน|Payday Rush: bigger crowd
+mod.WaxedFloor|แม่บ้านเพิ่งลงแว็กซ์พื้น|Freshly Waxed: slippery floor
+mod.CartFrenzy|รถเข็นเร่งส่งของ|Cart Frenzy: faster carts
+mod.CaffeinatedSuspect|ผู้ต้องสงสัยกินกาแฟมาสามแก้ว|Triple Espresso: faster suspect
+trait.hair|ผมสี{0}|{0} hair
+trait.top|เสื้อสี{0}|{0} top
+trait.accessory|มี{0}|Wears {0}
+trait.unknown.Hair|ผม: ?|Hair: ?
+trait.unknown.Top|เสื้อ: ?|Top: ?
+trait.unknown.Accessory|ของติดตัว: ?|Accessory: ?
+color.Red|แดง|Red
+color.Orange|ส้ม|Orange
+color.Yellow|เหลือง|Yellow
+color.Green|เขียว|Green
+color.Blue|น้ำเงิน|Blue
+color.Purple|ม่วง|Purple
+color.Pink|ชมพู|Pink
+color.White|ขาว|White
+color.Black|ดำ|Black
+acc.None|ไม่มีของติดตัว|nothing
+acc.CatEars|หูแมว|cat ears
+acc.WizardHat|หมวกพ่อมด|a wizard hat
+acc.Headphones|หูฟัง|headphones
+acc.Glasses|แว่นตา|glasses
+acc.Backpack|เป้สะพายหลัง|a backpack
+acc.Scarf|ผ้าพันคอ|a scarf
+acc.Cape|ผ้าคลุม|a cape
+acc.Camera|กล้องถ่ายรูป|a camera
+zone.Registration|จุดลงทะเบียน|Registration
+zone.Parking|ลานจอดรถ|Parking
+zone.Security|กองอำนวยการ|Security HQ
+zone.Merch|โซนขายของ|Merch Booths
+zone.ArtistAlley|ซอยศิลปิน|Artist Alley
+zone.FoodCourt|ศูนย์อาหาร|Food Court
+zone.Photo|โซนถ่ายรูป|Photo Zone
+zone.Stage|เวทีคอสเพลย์|Cosplay Stage
+zone.Gaming|โซนแข่งเกม|Gaming Zone
+zone.hall|ทางเดิน|the hallway
+cat.UnsolicitedMessages|ข้อความไม่พึงประสงค์|Unsolicited Messages
+cat.UnauthorizedPhotography|ถ่ายภาพโดยไม่ขออนุญาต|Unauthorized Photography
+cat.Stalking|สะกดรอยตาม|Stalking
+cat.InappropriateContact|แตะเนื้อต้องตัว|Inappropriate Contact
+cat.FakeAccounts|บัญชีปลอม|Fake Accounts
+cat.FalseAccusation|ใส่ร้ายผู้อื่น|False Accusation
+cat.ConventionDisruption|ก่อกวนงาน|Disruption
+evt.ChatLog|บันทึกแชต|Chat Log
+evt.CensoredImage|ภาพเซ็นเซอร์|Censored Image
+evt.CctvStill|ภาพวงจรปิด|CCTV Still
+evt.WitnessStatement|คำให้การพยาน|Witness
+evt.DroppedItem|ของตกหล่น|Dropped Item
+evt.AccountRecord|ข้อมูลบัญชี|Account Record
+sign.entrance|ทางเข้างาน|ENTRANCE
+sign.register|ลงทะเบียน|REGISTER
+sign.info|ประชาสัมพันธ์|INFO
+sign.hq|กองอำนวยการกู้ภัย|RESCUE HQ
+sign.help|แจ้งเหตุที่นี่|REPORT HERE
+sign.merch1|ป้าเจี๊ยบฟิกเกอร์|Figures
+sign.merch2|โปสเตอร์ลดหนัก|Posters
+sign.merch3|พวงกุญแจ 3 ร้อย|Keychains
+sign.merch4|ตุ๊กตาไม่กัด|Plushies
+sign.merch5|วิกผมสู้ลม|Wigs
+sign.merch6|กล่องสุ่มไม่โกง|Lucky Boxes
+sign.artist|ซอยศิลปิน|ARTIST ALLEY
+sign.food1|กะเพราไม่ใส่ถั่ว|Basil Rice
+sign.food2|ชานมหวานร้อย|Milk Tea
+sign.food3|ลูกชิ้นหมุนได้|Meatballs
+sign.stage|ประกวดคอสเพลย์|COSPLAY CONTEST
+sign.photo1|ขอก่อนถ่าย|ASK FIRST
+sign.photo2|มุมนี้สวย|NICE SPOT
+sign.photo3|ฉากพันบาท|BACKDROP
+sign.photo4|ยิ้มหน่อย|SMILE
+sign.gaming|ศึกชิงแชมป์ปุ่มพัง|BUTTON MASH CUP
+sign.staff|สตาฟ|STAFF
+handle.1|ข้าวมันไก่_พิเศษ|chicken_rice_xl
+handle.2|นอนน้อยแต่นอนนะ|barely_sleeping
+handle.3|ลุงข้างบ้าน99|next_door99
+handle.4|หมูกระทะเดลิเวอรี|bbq_delivery
+handle.5|คนดีศรีซอย7|good_guy_soi7
+handle.6|แมวส้มตัวที่สาม|third_orange_cat
+handle.7|ชานมไม่หวาน|unsweet_tea
+handle.8|พัดลมเบอร์สาม|fan_speed_3
+handle.9|ปลาทูหน้างอ|grumpy_mackerel
+handle.10|รถไฟขบวนสุดท้าย|last_train
+handle.11|มะม่วงไม่จิ้มเกลือ|plain_mango
+handle.12|จารย์บอลไม่ใช่ครู|not_a_teacher
+alias.1|บัญชีหลุม01|burner_01
+alias.2|ไม่ใช่ผมนะ|not_me_ok
+alias.3|คนละคนกัน|different_guy
+alias.4|เพิ่งสมัครวันนี้|joined_today
+alias.5|บอทจริงๆนะ|totally_a_bot
+npc.alibi1|หนูต่อแถวซื้อชานมอยู่ค่ะ สองชั่วโมงแล้ว|I've been in the milk tea queue. For two hours.
+npc.alibi2|ผมมาตามหาแฟน เอ๊ย แฟนพันธุ์แท้|I'm looking for my group. They left without me.
+npc.alibi3|ชุดนี้นั่งไม่ได้ เลยเดินมาทั้งวัน|I can't sit in this costume, so I just walk.
+npc.alibi4|เห็นคนพิมพ์มือถือยิก ๆ แถวนี้นะ|I saw someone typing furiously around here.
+npc.witness|เห็นกับตาเลยค่ะ เล่าให้ฟังนะ|I saw it myself. Let me tell you.|เห็นกับตาเลยพี่บ่าว แลตะ
+npc.innocent|ไม่ใช่หนูนะคะ! ใบเสร็จชานมก็มี!|It wasn't me! I have a milk tea receipt!
+npc.officer|เจ้าหน้าที่มาแล้วครับ ขอดูสำนวนหน่อย|Officer here. May I see the case file?
+npc.backup|มาแล้วพี่! เมื่อกี้กินข้าวอยู่!|I'm here! I was having lunch!|มาแล้วพี่บ่าว! หวางเดียวกินข้าวอยู่!
+npc.bump1|วิกฉัน!|My wig!
+npc.bump2|ชานมหกหมด!|My milk tea!
+npc.bump3|ชุดทำมาสามเดือน!|This took three months to make!
+npc.bump4|โอ๊ย ปีกหัก!|Ow, my wing!
+npc.bump5|เดินดี ๆ หน่อยพี่!|Watch where you're going!|เดินแลทางมั่งตะ!
+pop.near1|หวิด!|CLOSE!|หวิดแล้วตะ!
+pop.near2|พลิ้ว!|SMOOTH!
+pop.near3|เกือบไป!|PHEW!
+pop.bump|โครม!|CRASH!
+pop.cart|รถเข็นมา!|CART!
+pop.flash|แสบตา!|MY EYES!
+pop.decoy|บัญชีปลอม!|FAKE!
+pop.grab|เกือบได้แล้ว!|ALMOST!
+pop.gotcha|จับได้แล้ว!|GOTCHA!|ได้ตัวแล้วหวา!
+boss.switch|เดี๋ยวนะ ขอสลับบัญชีแป๊บ|Hold on, switching accounts
+boss.switch.hint|เปลี่ยนชุดแล้ว! ตัวจริงยังมี{0}|New outfit! The real one still has {0}
+boss.flash|ยิ้มหน่อยครับ!|Say cheese!
+boss.camo.hint|ปนอยู่กับกลุ่มตากล้อง มองหาแฟลชที่ยิงไม่หยุด|Hiding among photographers. Find the camera that keeps flashing
+boss.door|ผมรู้ทางลัดครับ!|I know a shortcut!
+boss.door.hint|กำลังไปทางลัด! โผล่ที่{0} ประตูนี้คุณก็ใช้ได้|Shortcut to {0}! You can use the door too
+sus.rookie.n|มือใหม่หัดส่ง|Clumsy Sender
+sus.rookie.l1|ผมส่งผิดแชตครับ!|Wrong chat, I swear!
+sus.rookie.l2|ขอโทษครับ แต่ขอวิ่งก่อน!|Sorry! But running first!
+sus.rookie.l3|เข่าไม่ดีด้วย!|My knees are bad too!
+sus.runner.n|นักวิ่งข้ออ้าง|Excuse Runner
+sus.runner.l1|แค่หยอกเล่นเองพี่!|I was only teasing!|หยอกเล่นหิดเดียวเองพี่บ่าว!
+sus.runner.l2|รู้ไหมผมลูกใคร!|Do you know whose son I am?
+sus.runner.l3|รองเท้าหลุดแล้ว ขอเวลานอก!|My shoe came off! Time out!
+sus.runner.l4|ผมมีนัดกินหมูกระทะ!|I have a barbecue booking!
+sus.clip.n|บอสจอมส่งคลิป|The Clip Spammer
+sus.clip.l1|ผมส่งผิดแชตครับ!|I sent it to the wrong chat!|ส่งผิดแชตพี่บ่าว!
+sus.clip.l2|บัญชีนี้ไม่ใช่ของผม!|That account isn't mine!
+sus.clip.l3|เพื่อนยืมโทรศัพท์ไป!|A friend borrowed my phone!
+sus.clip.l4|เน็ตมันส่งเอง!|The internet sent it by itself!
+sus.lowcam.n|บอสตากล้องมุมต่ำ|The Low-Angle Lensman
+sus.lowcam.l1|ผมถ่ายงานศิลปะครับ!|It's fine art photography!
+sus.lowcam.l2|กล้องมันตกพอดี!|The camera just fell!
+sus.lowcam.l3|ระวังเลนส์ผม ผ่อนยังไม่หมด!|Careful, I'm still paying for this lens!
+sus.lowcam.l4|มุมนี้แสงมันสวย!|The light is good from here!
+sus.shadow.n|บอสแฟนคลับสายตามติด|The Clingy Superfan
+sus.shadow.l1|ผมแค่เป็นแฟนคลับครับ!|I'm just a fan!
+sus.shadow.l2|ทางเดียวกันพอดี!|We're just going the same way!
+sus.shadow.l3|พรหมลิขิตต่างหาก!|It's destiny!
+sus.shadow.l4|ผมรู้จักงานนี้ทุกซอกเลยนะ!|I know every corner of this place!
+inc.first_dm.t|ดีเอ็มแรกของวัน|First DM of the Day
+inc.first_dm.s|น้องคอสได้รับข้อความและรูปที่ไม่ได้ขอจากคนแปลกหน้า ช่วยหาตัวคนส่งที|A cosplayer got a message and a picture she never asked for. Find the sender.
+inc.first_dm.r|พี่กู้ภัยคะ! มีคนส่งรูปแปลก ๆ มาให้หนูค่ะ!|Rescue team! Someone sent me a weird picture!
+inc.first_dm.c|<สวัสดีครับ คอสสวยมากเลย\n<[IMG]\n>ไม่ได้ขอนะคะ หยุดส่งค่ะ\n<อุ๊ย ส่งผิดแชตครับ|<Hi, great cosplay\n<[IMG]\n>I didn't ask for that. Stop.\n<Oops, wrong chat
+inc.clip_spree.t|คลิปปริศนาบุกแชต|Attack of the Mystery Clips
+inc.clip_spree.s|นักคอส 14 คนได้คลิปเดียวกันภายใน 5 นาที คนส่งอ้างว่าส่งผิดแชตทุกครั้ง|Fourteen cosplayers got the same clip in five minutes. Each time it was "the wrong chat".
+inc.clip_spree.r|ส่งมารอบที่สิบสี่แล้วค่ะพี่ ผิดแชตอะไรขนาดนั้น!|That's the fourteenth time! How wrong can one chat be?
+inc.clip_spree.c|<ดูคลิปนี้ยังครับ\n<[IMG]\n>บล็อกแล้วนะคะ\n<นี่บัญชีใหม่ครับ ส่งผิดแชตอีกแล้ว|<Seen this clip yet?\n<[IMG]\n>I'm blocking you.\n<New account here. Wrong chat again
+inc.low_angle.t|มุมกล้องใต้ดิน|The Underground Angle
+inc.low_angle.s|มีตากล้องแอบถ่ายมุมต่ำโดยไม่ขออนุญาต แล้วบอกว่าเป็นงานศิลปะ|Someone is taking low-angle photos without consent and calling it art.
+inc.low_angle.r|เขานอนกับพื้นมาครึ่งชั่วโมงแล้วค่ะ บอกว่าหาแสง|He's been lying on the floor for half an hour "finding the light".
+inc.low_angle.c|>ลบรูปด้วยค่ะ ไม่ได้อนุญาต\n<นี่งานศิลปะนะครับ\n<[IMG]\n>ป้ายขอก่อนถ่ายอยู่ข้างหลังคุณเลยค่ะ|>Delete those. I didn't agree.\n<This is art\n<[IMG]\n>The ASK FIRST sign is right behind you.
+inc.shadow_fan.t|เงาตามคอส|The Cosplayer's Shadow
+inc.shadow_fan.s|แฟนคลับคนหนึ่งโผล่ทุกที่ที่นักคอสไป แม้แต่หน้าห้องแต่งตัว|One "fan" turns up everywhere a cosplayer goes, even at the dressing room.
+inc.shadow_fan.r|หนูเปลี่ยนโซนห้ารอบแล้ว เขาก็ยังเจอหนูทุกรอบค่ะ|I've changed zones five times. He finds me every time.
+inc.shadow_fan.c|<เห็นน้องอยู่หน้าเวทีนะ\n>คุณเป็นใครคะ\n<ตอนนี้อยู่ศูนย์อาหารใช่ไหม\n>เลิกตามได้แล้วค่ะ|<I see you by the stage\n>Who is this?\n<You're at the food court now, right?\n>Stop following me.
+inc.free_hugs.t|กอดฟรีที่ไม่มีใครขอ|Free Hugs Nobody Asked For
+inc.free_hugs.s|มีคนถือป้ายกอดฟรีแล้วเดินเข้าไปกอดคนอื่นโดยไม่รอคำตอบ|Someone with a "free hugs" sign is not waiting for an answer.
+inc.free_hugs.r|บอกว่าไม่ก็ยังจะเข้ามากอดอีกค่ะ!|I said no, and he still tried to hug me!
+inc.free_hugs.c|>มีคนกอดไม่ถามที่ศูนย์อาหาร\n>เพื่อนหนูโดนด้วย\n<แค่หยอกเล่นเอง\n>ไม่ตลกค่ะ|>Someone's hugging without asking at the food court\n>My friend too\n<Just teasing\n>It isn't funny.
+inc.fake_admin.t|แอดมินงานตัวปลอม|The Fake Admin
+inc.fake_admin.s|บัญชีปลอมอ้างเป็นแอดมินงาน หลอกขอรูปส่วนตัวแลกบัตรวีไอพี|A fake account posing as staff asks for private photos in exchange for VIP passes.
+inc.fake_admin.r|แอดมินงานจริงเขาไม่ขอรูปแบบนี้ใช่ไหมคะ|Real staff wouldn't ask for photos like that, would they?
+inc.fake_admin.c|<แอดมินงานครับ อยากได้บัตรวีไอพีไหม\n<ส่งรูปส่วนตัวมายืนยันตัวตนนะ\n>แอดมินจริงมีบัตรค่ะ ขอดูหน่อย\n<ขอสลับบัญชีแป๊บ|<Event admin here. Want a VIP pass?\n<Send a private photo to verify\n>Real staff have badges. Show me.\n<One second, switching accounts
+inc.wrong_guy.t|แคปปลอม จับแพะ|The Forged Screenshot
+inc.wrong_guy.s|ทุกคนรุมว่าชายคนหนึ่งจากภาพแคปแชต แต่ภาพนั้นอาจถูกตัดต่อ อย่าเชื่อคำบอกเล่า ดูหลักฐาน|Everyone blames one man over a screenshot, but it may be forged. Trust evidence, not rumours.
+inc.wrong_guy.r|เขาว่ากันว่าเป็นคนนั้นแน่ ๆ ค่ะ แต่หนูก็ไม่เห็นเองนะ|Everyone says it's him. I didn't actually see it, though.
+inc.wrong_guy.c|<แชร์ด่วน คนนี้แหละตัวการ\n<[IMG]\n>ฟอนต์ในภาพไม่เหมือนแอปจริงเลย\n<เชื่อเถอะ เพื่อนของเพื่อนบอกมา|<Share this! He's the one\n<[IMG]\n>That font isn't even from the app.\n<Trust me, a friend of a friend said so
+inc.mic_hijack.t|ยึดไมค์กลางเวที|The Mic Hijack
+inc.mic_hijack.s|มีคนขึ้นไปแย่งไมค์กลางรอบชิง ขอเบอร์ผู้เข้าประกวดออกลำโพง|Someone grabbed the mic mid-final and demanded contestants' phone numbers over the speakers.
+inc.mic_hijack.r|เขาแย่งไมค์แล้วร้องเพลงผิดคีย์ด้วยค่ะพี่!|He stole the mic, and then he sang off-key!
+inc.mic_hijack.c|>ใครอนุญาตให้ขึ้นเวทีคะ\n<พรหมลิขิตครับ\n>ลงมาค่ะ รอบชิงยังไม่จบ\n<ขออีกเพลงเดียว|>Who let you on stage?\n<Destiny\n>Get down. The final isn't over.\n<One more song
+ev.t_chat.t|แชตที่ผู้เสียหายบันทึกไว้|Saved chat
+ev.t_chat.d|รูปโปรไฟล์คนส่งเห็นชัดว่า{0}|The sender's profile picture shows {0}.
+ev.t_image.t|รูปที่ถูกเซ็นเซอร์|Censored picture
+ev.t_image.d|เงาสะท้อนในกระจกเห็นคนถ่าย {0}|A mirror reflection shows the sender: {0}.
+ev.t_cctv.t|กล้องวงจรปิดหน้าบูธ|Booth CCTV
+ev.t_cctv.d|คนพิมพ์มือถือยิก ๆ ตรงเวลาที่ส่ง {0}|Someone typing at the exact time: {0}.
+ev.clip_chat.t|แชต 14 ห้องที่เหมือนกัน|Fourteen identical chats
+ev.clip_chat.d|รูปโปรไฟล์ทุกบัญชีเป็นคนเดียวกัน {0}|Every profile picture is the same person: {0}.
+ev.clip_image.t|ภาพปกคลิปเซ็นเซอร์|Censored clip thumbnail
+ev.clip_image.d|มุมจอติดแขนเสื้อคนถ่ายมาด้วย {0}|A sleeve is visible in the corner: {0}.
+ev.clip_wit.t|พ่อค้าลูกชิ้น|The meatball seller
+ev.clip_wit.d|"กดส่งแล้วหัวเราะอยู่คนเดียว จำได้เลย {0}"|"He kept pressing send and laughing. I remember: {0}."
+ev.clip_acc.t|ประวัติเปลี่ยนชื่อบัญชี|Username history
+ev.clip_acc.d|เปลี่ยนชื่อ 9 ครั้งในวันเดียว เครื่องเดิมทุกครั้ง|Nine name changes in one day, always the same device.
+ev.low_cctv.t|กล้องวงจรปิดโซนถ่ายรูป|Photo zone CCTV
+ev.low_cctv.d|เห็นคนนอนราบกับพื้นหลังเสาไฟ {0}|Someone lying flat behind a light stand: {0}.
+ev.low_wit.t|ช่างไฟเวที|The stage electrician
+ev.low_wit.d|"สะดุดเขามาสองรอบแล้ว {0}"|"I've tripped over him twice: {0}."
+ev.low_card.t|การ์ดความจำที่ทำตก|Dropped memory card
+ev.low_card.d|โฟลเดอร์ชื่อ "งานศิลปะ_ห้ามเปิด" มี 312 ไฟล์|A folder called "ART_DO_NOT_OPEN" with 312 files.
+ev.low_image.t|ภาพตัวอย่างเซ็นเซอร์|Censored sample
+ev.low_image.d|เห็นเงาคนถ่ายบนพื้นมันวาว {0}|The photographer's reflection on the shiny floor: {0}.
+ev.shadow_cctv.t|กล้องหน้าเวที 5 ช่วงเวลา|Stage CCTV, five times
+ev.shadow_cctv.d|คนเดิมยืนหลังเสาเดิมทุกภาพ {0}|The same person behind the same pillar: {0}.
+ev.shadow_chat.t|แชตบอกตำแหน่งแบบเรียลไทม์|Live-location chat
+ev.shadow_chat.d|เผลอส่งเซลฟีตัวเองมาด้วย {0}|He accidentally sent a selfie: {0}.
+ev.shadow_wit.t|ป้าขายน้ำ|The drinks lady
+ev.shadow_wit.d|"ซื้อน้ำเปล่าแก้วเดียว นั่งจ้องสามชั่วโมง {0}"|"One water, three hours of staring: {0}."
+ev.shadow_note.t|สมุดจดตารางนักคอส|A cosplayer's schedule notebook
+ev.shadow_note.d|จดเวลาเข้าห้องน้ำไว้ด้วย น่ากลัวกว่าที่คิด|It even lists bathroom breaks. Creepier than expected.
+ev.hug_wit.t|คนต่อแถวกะเพรา|Person in the basil rice queue
+ev.hug_wit.d|"พุ่งเข้ามากอดจนไข่ดาวหล่น {0}"|"He lunged in and my fried egg fell: {0}."
+ev.hug_cctv.t|กล้องข้างเวที|Side-stage CCTV
+ev.hug_cctv.d|เห็นคนถือป้ายไล่ตามคนที่ส่ายหัว {0}|Someone with a sign chasing people shaking their heads: {0}.
+ev.hug_sign.t|ป้ายกอดฟรีที่ถูกทิ้ง|Abandoned "free hugs" sign
+ev.hug_sign.d|มีเส้นผมติดเทปกาวอยู่ {0}|Hair stuck to the tape: {0}.
+ev.hug_chat.t|กลุ่มแชตเตือนภัย|Warning group chat
+ev.hug_chat.d|มีคนแจ้งเหตุเดียวกัน 6 คนในชั่วโมงเดียว|Six people reported the same thing in one hour.
+ev.admin_acc.t|บัญชี "แอดมินงานแท้100%"|"100% REAL ADMIN" account
+ev.admin_acc.d|สมัครเมื่อเช้านี้ รูปโปรไฟล์เก่าคือ {0}|Created this morning. Old profile picture: {0}.
+ev.admin_chat.t|แชตนัดรับบัตรวีไอพี|VIP pass meeting chat
+ev.admin_chat.d|"มาหาพี่ได้เลย จำง่าย {0}"|"Come find me, easy to spot: {0}."
+ev.admin_badge.t|บัตรสตาฟทำเอง|Home-made staff badge
+ev.admin_badge.d|สะกดคำว่า "สตาฟ" ผิดสองที่|"Staff" is misspelled. Twice.
+ev.admin_wit.t|แม่ค้าฟิกเกอร์|The figure seller
+ev.admin_wit.d|"มาขอยืมสายคล้องบัตร {0}"|"He asked to borrow a lanyard: {0}."
+ev.guy_image.t|ไฟล์ภาพแคปต้นฉบับ|Original screenshot file
+ev.guy_image.d|ภาพถูกตัดต่อ และติดเงาคนตัดต่อในจอ {0}|It was edited, and the editor's reflection is on the screen: {0}.
+ev.guy_acc.t|บัญชีแรกที่โพสต์ภาพ|First account to post it
+ev.guy_acc.d|โพสต์ก่อนเหตุเกิดสิบนาที เจ้าของบัญชี {0}|Posted ten minutes before the incident. Owner: {0}.
+ev.guy_cctv.t|กล้องหน้าร้านวิก|Wig shop CCTV
+ev.guy_cctv.d|คนที่ถูกกล่าวหาซื้อวิกอยู่ ส่วนคนโพสต์ยืนข้าง ๆ {0}|The accused was buying a wig. The poster stood nearby: {0}.
+ev.guy_wit.t|เพื่อนของผู้ถูกกล่าวหา|The accused man's friend
+ev.guy_wit.d|"เราอยู่ด้วยกันทั้งวัน เขาถ่ายรูปกับแมวอยู่"|"We were together all day. He was photographing a cat."
+ev.mic_wit.t|พิธีกรที่โดนแย่งไมค์|The host who lost the mic
+ev.mic_wit.d|"พูดยังไม่ทันจบ มือก็มาแล้ว {0}"|"I hadn't finished my sentence: {0}."
+ev.mic_cctv.t|ภาพถ่ายทอดสดบนเวที|Live stage footage
+ev.mic_cctv.d|เห็นด้านหลังตอนกระโดดลงจากเวที {0}|Seen from behind, jumping off stage: {0}.
+ev.mic_item.t|ไมค์ที่ทิ้งไว้|The abandoned microphone
+ev.mic_item.d|พนักงานจำคนเอามาวางได้ {0}|Staff remember who dropped it: {0}.
+ev.mic_chat.t|แชตชวนคนมาดู|Chat inviting an audience
+ev.mic_chat.d|"เดี๋ยวพี่ขึ้นเวที เตรียมปรบมือนะ" ส่งก่อนเกิดเหตุ|"I'm going on stage, get ready to clap." Sent beforehand.
+ev.x_receipt.t|ใบเสร็จชานมไข่มุก|Bubble tea receipt
+ev.x_receipt.d|หวานร้อยเปอร์เซ็นต์ เพิ่มไข่มุกสามรอบ|100% sugar, triple pearls.
+ev.x_ticket.t|บัตรจอดรถ|Parking ticket
+ev.x_ticket.d|จอดซ้อนคันแต่ปลดเบรกมือแล้ว ถือว่ามีมารยาท|Double-parked, but politely left in neutral.
+ev.x_poster.t|โปสเตอร์ประกวดร้องเพลง|Singing contest poster
+ev.x_poster.d|จัดเมื่อปีที่แล้ว|From last year.
+ev.x_selfie.t|ภาพเซลฟีกลุ่ม|Group selfie
+ev.x_selfie.d|ทุกคนหลับตา ยกเว้นมาสคอต|Everyone blinked except the mascot.
+ev.x_map.t|แผนที่งานพับเป็นนก|Convention map origami
+ev.x_map.d|พับสวยมาก แต่อ่านไม่ได้แล้ว|Beautifully folded. No longer readable.
+ev.x_fanart.t|แฟนอาร์ตแมวส้ม|Orange cat fan art
+ev.x_fanart.d|น่ารัก แต่แมวไม่เกี่ยวกับคดีนี้|Adorable, but the cat is not involved.
+ev.x_balloon.t|ลูกโป่งแฟบ|Deflated balloon
+ev.x_balloon.d|เหนื่อยเหมือนคนจัดงาน|As tired as the organisers.
+ev.x_rumor.t|ข่าวลือในกลุ่มแชต|Group chat rumour
+ev.x_rumor.d|"เพื่อนของเพื่อนบอกมา" ไม่มีใครเห็นเอง|"A friend of a friend said." Nobody saw anything.

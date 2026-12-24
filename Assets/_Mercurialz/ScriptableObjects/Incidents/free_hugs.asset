@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 067c2d9c80f6b5d48ac0d36fa49dcaa5, type: 3}
+  m_Name: free_hugs
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.IncidentDefinition
+  id: free_hugs
+  category: 3
+  suspect: {fileID: 11400000, guid: f491e87dfb8ae814ba68ac49daaf1b79, type: 2}
+  difficulty: 2
+  timeLimit: 340
+  chaseTimeLimit: 100
+  reporterZone: 5
+  suspectZone: 7
+  minEvidence: 3
+  candidateCount: 4
+  evidence:
+  - id: hug_wit
+    type: 3
+    reveals: 2
+    relevant: 1
+    zone: 5
+  - id: hug_cctv
+    type: 2
+    reveals: 3
+    relevant: 1
+    zone: 7
+  - id: hug_sign
+    type: 4
+    reveals: 1
+    relevant: 1
+    zone: 3
+  - id: hug_chat
+    type: 0
+    reveals: 0
+    relevant: 1
+    zone: 6
+  - id: x_receipt
+    type: 4
+    reveals: 0
+    relevant: 0
+    zone: 5
+  - id: x_balloon
+    type: 4
+    reveals: 0
+    relevant: 0
+    zone: 7
+  misleadingReport: 0
+  isTutorial: 0
+  unlockLevel: 2
+  rewardCoins: 130
+  rewardXp: 130
+  reputationGain: 6
+  reputationLoss: 8
+  excuseIds:
+  - just_kidding
+  - whose_son
+  - culture

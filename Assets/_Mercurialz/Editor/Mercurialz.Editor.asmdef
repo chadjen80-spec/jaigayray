@@ -1,0 +1,7 @@
+{
+  "name": "Mercurialz.Editor",
+  "rootNamespace": "Mercurialz.EditorTools",
+  "references": ["Mercurialz.Game", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem", "Unity.AI.Navigation", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Universal.Editor", "Unity.RenderPipelines.Core.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

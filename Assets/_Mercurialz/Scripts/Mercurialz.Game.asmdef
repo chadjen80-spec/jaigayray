@@ -1,0 +1,6 @@
+{
+  "name": "Mercurialz.Game",
+  "rootNamespace": "Mercurialz",
+  "references": ["Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem", "Unity.AI.Navigation", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"],
+  "autoReferenced": true
+}

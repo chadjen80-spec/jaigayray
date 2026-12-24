@@ -1,0 +1,181 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a271ce88ebce6e242953844e38b66f13, type: 3}
+  m_Name: ContentDatabase
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.ContentDatabase
+  tutorial: {fileID: 11400000, guid: 5461971e39f54fd4e9ea15f11d2d97e9, type: 2}
+  incidents:
+  - {fileID: 11400000, guid: cc5a3503711060346a5bff66fc58980e, type: 2}
+  - {fileID: 11400000, guid: 0c5808fe4ed863343bbdd8efc2bf8aa0, type: 2}
+  - {fileID: 11400000, guid: 4153b9f43e81e4748844db7978a8cd76, type: 2}
+  - {fileID: 11400000, guid: 7035343376ecabf4580bd1f1d28e811e, type: 2}
+  - {fileID: 11400000, guid: 10e7e2900792a514f9ba39ef52e396bc, type: 2}
+  - {fileID: 11400000, guid: 0224893d9bdf4fd4d84a11048eec9f18, type: 2}
+  - {fileID: 11400000, guid: 8d38ee16555eeaa469e19d9e2c8ae6c5, type: 2}
+  abilities:
+  - {fileID: 11400000, guid: 13108883205f83c418d72813f78bc262, type: 2}
+  - {fileID: 11400000, guid: bafb5ae367ccfc74983cf00bb3354966, type: 2}
+  - {fileID: 11400000, guid: 9e6b115d4d9f25945966e69d6550333a, type: 2}
+  - {fileID: 11400000, guid: da0262354852e96449b9e83bc0f1bd51, type: 2}
+  - {fileID: 11400000, guid: 47311a54ac114fd48b05d7f70925ce7d, type: 2}
+  - {fileID: 11400000, guid: eaf34b983e34f2d44b190ecb7ca70fc6, type: 2}
+  characters:
+  - id: som
+    look:
+      skin: 1
+      hairStyle: 1
+      hair: 1
+      top: 1
+      bottom: 8
+      accessory: 0
+      outfit: 4
+    speed: 1
+    stamina: 1
+    dash: 1
+  - id: waen
+    look:
+      skin: 0
+      hairStyle: 0
+      hair: 8
+      top: 1
+      bottom: 8
+      accessory: 0
+      outfit: 4
+    speed: 0.97
+    stamina: 1.3
+    dash: 0.95
+  - id: juk
+    look:
+      skin: 2
+      hairStyle: 4
+      hair: 6
+      top: 1
+      bottom: 8
+      accessory: 0
+      outfit: 4
+    speed: 1.04
+    stamina: 0.85
+    dash: 1.2
+  costumes:
+  - id: standard
+    cost: 0
+    accessory: 0
+    hair: 8
+    overrideHair: 0
+  - id: neko
+    cost: 150
+    accessory: 1
+    hair: 8
+    overrideHair: 0
+  - id: hero
+    cost: 200
+    accessory: 7
+    hair: 8
+    overrideHair: 0
+  - id: dj
+    cost: 220
+    accessory: 3
+    hair: 4
+    overrideHair: 1
+  - id: wizard
+    cost: 260
+    accessory: 2
+    hair: 5
+    overrideHair: 1
+  - id: idol
+    cost: 300
+    accessory: 6
+    hair: 6
+    overrideHair: 1
+  - id: gold
+    cost: 500
+    accessory: 7
+    hair: 2
+    overrideHair: 1
+  achievements:
+  - id: first_case
+    coins: 50
+  - id: rank_s
+    coins: 100
+  - id: no_bump
+    coins: 80
+  - id: near_miss
+    coins: 80
+  - id: daily
+    coins: 60
+  - id: truth
+    coins: 100
+  - id: bosses
+    coins: 200
+  - id: ten_cases
+    coins: 200
+  - id: excuse_5
+    coins: 80
+  - id: excuse_all
+    coins: 300
+  - id: fashion
+    coins: 100
+  - id: famous
+    coins: 150
+  excuses:
+  - id: wrong_chat
+    absurdity: 1
+  - id: friend_phone
+    absurdity: 2
+  - id: no_idea
+    absurdity: 2
+  - id: just_kidding
+    absurdity: 1
+  - id: didnt_know
+    absurdity: 2
+  - id: whose_son
+    absurdity: 4
+  - id: cat
+    absurdity: 5
+  - id: art
+    absurdity: 3
+  - id: camera_fell
+    absurdity: 4
+  - id: testing_lens
+    absurdity: 3
+  - id: just_fan
+    absurdity: 1
+  - id: same_way
+    absurdity: 2
+  - id: destiny
+    absurdity: 5
+  - id: culture
+    absurdity: 4
+  - id: hacked
+    absurdity: 3
+  - id: edited
+    absurdity: 3
+  player: {fileID: 914190202629263360, guid: 81578ead26dd52c45ae5f0e28be3b5ea, type: 3}
+  npc: {fileID: 7899253144343952484, guid: 1c45abdaf3a2c2d4181e3568eb0a8dc7, type: 3}
+  evidence: {fileID: 6817421302950009094, guid: 9de3754605daf2e4b91521d255a76a93, type: 3}
+  cart: {fileID: 6144243404894004789, guid: 04e1aa489274a3441bafa64de95f87eb, type: 3}
+  barrier: {fileID: 2329055093061687310, guid: d454596f82a81374d9c13b139fe0986d, type: 3}
+  puff: {fileID: 8525951349493603725, guid: ac1bab776a11bb8409361d7718cf5d96, type: 3}
+  stars: {fileID: 5357476229275284208, guid: 6ab48f5752ac7ff4c9fdb003c374bb7f, type: 3}
+  dust: {fileID: 1302979312377083131, guid: 103c551ebf99ee0479d852610415b53e, type: 3}
+  confetti: {fileID: 13108108447295433, guid: c81cb49748448a94fbc19afe340db96b, type: 3}
+  font: {fileID: 11400000, guid: 13367ec61c73c8643b3dd717a9cdec39, type: 2}
+  fontBold: {fileID: 11400000, guid: b043e5aa6bae7ce4bb52c7903c84e6fb, type: 2}
+  toonMaterial: {fileID: 2100000, guid: ef4a1c87ea555684892cefec31db47b0, type: 2}
+  roundedSprite: {fileID: 21300000, guid: 8284aed96f399fd429d1fcc9c758225a, type: 3}
+  circleSprite: {fileID: 21300000, guid: 1617ecd35d5f50d4097228dfd83d78cb, type: 3}
+  arrowSprite: {fileID: 21300000, guid: d928d4fc253a8c74681e4c0c3ebeec05, type: 3}
+  haloSprite: {fileID: 21300000, guid: bbe8707d743138f40ba56c6bedea8038, type: 3}
+  ringSprite: {fileID: 21300000, guid: 4255e7531ae4e214990a6617cb744b53, type: 3}
+  logoSprite: {fileID: 21300000, guid: 2b11eec97a4391b43af833c27ec1cbb0, type: 3}
+  strings: {fileID: 4900000, guid: ab45029f3e916a6419788311f12e4862, type: 3}
+  audio: {fileID: 11400000, guid: c679be70aab286c4da9f3ce81826ec54, type: 2}

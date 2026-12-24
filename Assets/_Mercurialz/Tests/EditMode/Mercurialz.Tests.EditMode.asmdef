@@ -1,0 +1,10 @@
+{
+  "name": "Mercurialz.Tests.EditMode",
+  "rootNamespace": "Mercurialz.Tests",
+  "references": ["Mercurialz.Game", "Mercurialz.Editor", "Unity.TextMeshPro", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "includePlatforms": ["Editor"],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

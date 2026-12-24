@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3414344293749316033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7546006665795231133}
+  - component: {fileID: 4407009250312884389}
+  - component: {fileID: 8663851519676058914}
+  - component: {fileID: 2480029588524052117}
+  - component: {fileID: 8769108610407944155}
+  - component: {fileID: 8980028013431088486}
+  - component: {fileID: 957547868265784147}
+  - component: {fileID: 8704696253221517237}
+  - component: {fileID: 3521534572305173754}
+  - component: {fileID: 902665539068963644}
+  - component: {fileID: 4552782546367698585}
+  - component: {fileID: 1488809378675945823}
+  m_Layer: 0
+  m_Name: GameServices
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7546006665795231133
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4407009250312884389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5fb098590b800064facf7003ce694bff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.GameManager
+  content: {fileID: 11400000, guid: 39676230b61978e459adaa51c5bf0966, type: 2}
+--- !u!114 &8663851519676058914
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4f62b2199ebaaa4483516a85b6d0c01, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.GameStateManager
+--- !u!114 &2480029588524052117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9cadef37bbf28b34d9536db681fb44b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.SaveManager
+--- !u!114 &8769108610407944155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 45ba9fe8ab19cc940abd9d50feba5248, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.AudioManager
+--- !u!114 &8980028013431088486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a2e2a64e98bb4c42ba7cd97aaf9e648, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.LocalizationManager
+--- !u!114 &957547868265784147
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc36e4d90eca6f84595b26c286bbc144, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.InputManager
+--- !u!114 &8704696253221517237
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5905136087b5bf469c284fd0708453a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.UIManager
+--- !u!114 &3521534572305173754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c2aa5b3efc6dfd4c850f2e01f395c51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.PlatformManager
+--- !u!114 &902665539068963644
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 417219f099d92684ca9cf6208d613638, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.ObjectPoolManager
+--- !u!114 &4552782546367698585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4998d4f29517bba4db29171d4e859578, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.ProgressionManager
+--- !u!114 &1488809378675945823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3414344293749316033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc89ba999e427a54a9a57844a6306e39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Mercurialz.Game::Mercurialz.ReputationManager
