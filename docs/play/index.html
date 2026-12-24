@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cosplay Rescue | หน่วยกู้ภัยใจเกเร</title>
+  <link rel="icon" type="image/png" href="TemplateData/logo.png">
+  <link rel="stylesheet" href="TemplateData/style.css">
+</head>
+<body>
+  <div id="game">
+    <canvas id="unity-canvas" tabindex="-1" aria-label="Cosplay Rescue"></canvas>
+    <div id="loading">
+      <img src="TemplateData/logo.png" alt="" width="140" height="140">
+      <h1>หน่วยกู้ภัยใจเกเร</h1>
+      <p>ใจเกเรได้ แต่อย่าเกเรกับน้องคอส</p>
+      <div id="track" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div>
+      <div id="percent">0%</div>
+      <small>Mercurialz Media &amp; Game</small>
+    </div>
+    <div id="message" role="alert" hidden></div>
+    <button id="fullscreen" type="button" aria-label="Fullscreen" title="Fullscreen" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+    </button>
+  </div>
+  <script>
+    var canvas = document.getElementById('unity-canvas');
+    var message = document.getElementById('message');
+    function showMessage(text, type) {
+      if (type !== 'error') { console.warn(text); return; }
+      message.textContent = text;
+      message.hidden = false;
+    }
+    var config = {
+      dataUrl: 'Build/WebGL.data.unityweb',
+      frameworkUrl: 'Build/WebGL.framework.js.unityweb',
+      codeUrl: 'Build/WebGL.wasm.unityweb',
+      streamingAssetsUrl: 'StreamingAssets',
+      companyName: "Mercurialz Media _ Game",
+      productName: "Cosplay Rescue",
+      productVersion: "0.1.0",
+      devicePixelRatio: Math.min(window.devicePixelRatio || 1, 1.5),
+      autoSyncPersistentDataPath: true,
+      showBanner: showMessage
+    };
+    var script = document.createElement('script');
+    script.src = 'Build/WebGL.loader.js';
+    script.onerror = function () { showMessage('โหลดเกมไม่สำเร็จ / Could not load the game files.', 'error'); };
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (p) {
+        var v = Math.round(p * 100);
+        document.getElementById('fill').style.width = v + '%';
+        document.getElementById('percent').textContent = v + '%';
+        document.getElementById('track').setAttribute('aria-valuenow', v);
+      }).then(function (unity) {
+        window.unityInstance = unity;
+        document.getElementById('loading').classList.add('done');
+        var fs = document.getElementById('fullscreen');
+        fs.hidden = false;
+        fs.onclick = function () { unity.SetFullscreen(1); canvas.focus(); };
+        canvas.focus();
+      }).catch(function (e) { showMessage(String(e), 'error'); });
+    };
+    document.body.appendChild(script);
+    // Tab, space and arrows belong to the game, not to page scrolling.
+    window.addEventListener('keydown', function (e) {
+      if (['Tab', ' ', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].indexOf(e.key) >= 0 && document.activeElement === canvas) e.preventDefault();
+    });
+  </script>
+</body>
+</html>

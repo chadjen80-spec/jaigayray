@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน่วยกู้ภัยใจเกเร | Cosplay Rescue</title>
+<meta name="description" content="เกมสืบสวนไล่จับสุดป่วนกลางงานคอสเพลย์ 7 คดี 3 บอส เล่นฟรีบนเว็บและ Windows">
+<meta property="og:type" content="website">
+<meta property="og:title" content="หน่วยกู้ภัยใจเกเร | Cosplay Rescue">
+<meta property="og:description" content="สืบให้ชัวร์ แล้ววิ่งให้ทัน! เกมไล่จับกลางงานคอสเพลย์ 7 คดี 3 บอส">
+<meta property="og:url" content="https://chadjen80-spec.github.io/jaigayray/">
+<meta property="og:image" content="https://chadjen80-spec.github.io/jaigayray/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="play/TemplateData/logo.png">
+<style>
+@font-face{font-family:Kanit;src:url(fonts/Kanit-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Kanit;src:url(fonts/Kanit-Bold.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:light;--ink:#172238;--orange:#ff7a00;--yellow:#ffd60a;--cream:#fff3e8;--green:#2ecc78;--purple:#8a4bc9}
+*{box-sizing:border-box}
+body{margin:0;font-family:Kanit,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--cream)}
+h1,h2,h3,p{margin:0}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.hero{background:var(--purple);padding:56px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+.hero .wrap>*{min-width:0}
+h1{display:inline-block;background:var(--orange);color:#fff;font-size:clamp(38px,5vw,60px);line-height:1.35;white-space:nowrap;padding:14px 28px 18px;border:6px solid var(--ink);border-radius:24px;box-shadow:0 9px 0 var(--ink);text-shadow:3px 4px 0 var(--ink);transform:rotate(-2deg)}
+.tagline{display:table;position:relative;margin:-2px 0 0 20px;background:var(--yellow);font-weight:700;font-size:clamp(17px,2vw,22px);padding:6px 20px 8px;border:5px solid var(--ink);border-radius:16px;box-shadow:0 6px 0 var(--ink);transform:rotate(-2deg)}
+.lead{color:#fff;font-size:21px;margin:34px 0 26px;max-width:30em}
+.lead strong{display:block;font-size:32px;line-height:1.4}
+.actions{display:flex;flex-wrap:wrap;gap:16px}
+.btn{display:inline-block;font-weight:700;font-size:21px;color:var(--ink);background:#fff;text-decoration:none;padding:12px 26px;border:5px solid var(--ink);border-radius:18px;box-shadow:0 7px 0 var(--ink)}
+.btn.main{background:var(--yellow);font-size:25px}
+.btn:hover{transform:translateY(2px);box-shadow:0 5px 0 var(--ink)}
+.btn:active{transform:translateY(6px);box-shadow:0 1px 0 var(--ink)}
+a:focus-visible{outline:4px solid #fff;outline-offset:4px;box-shadow:0 0 0 5px var(--ink)}
+.note{color:#fff;font-size:16px;margin-top:22px}
+#local{background:#fff;color:var(--ink);border:4px solid var(--ink);border-radius:14px;padding:12px 16px;margin-top:20px}
+code{overflow-wrap:anywhere;font-size:15px}
+.scene{position:relative;border:6px solid var(--ink);border-radius:28px;box-shadow:0 10px 0 var(--ink)}
+.scene img{border-radius:21px}
+.sticker{position:absolute;left:67%;top:3%;width:31%;height:13%;display:grid;place-items:center;background:var(--green);border:5px solid var(--ink);border-radius:16px;font-weight:700;font-size:clamp(16px,2vw,25px);white-space:nowrap}
+section{padding:72px 0}
+h2{font-size:clamp(32px,4.4vw,46px);line-height:1.35;margin-bottom:28px;text-wrap:balance}
+.how{background:var(--yellow)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.steps li{background:#fff;border:5px solid var(--ink);border-radius:24px;overflow:hidden}
+.steps img{border-bottom:5px solid var(--ink)}
+.txt{padding:16px 22px 22px}
+h3{font-size:26px;line-height:1.5}
+h3 span{color:#c04f00;margin-right:6px}
+kbd{font:700 .86em/1.5 Kanit,sans-serif;background:var(--ink);color:#fff;border-radius:8px;padding:2px 10px;white-space:nowrap}
+.steps li.keys{background:var(--ink);color:#fff;padding:20px 26px}
+.keys h3{color:var(--yellow)}
+.keys dl{margin:6px 0 0}
+.keys div{display:flex;justify-content:space-between;gap:16px;padding:3px 0}
+.keys dd{margin:0;text-align:right}.keys kbd{background:#fff;color:var(--ink)}
+.get p{max-width:38em}
+.get .actions{margin:26px 0}
+.get ul{margin:0;padding-left:1.2em;max-width:42em}
+.get li{margin:6px 0}
+footer{background:var(--ink);color:#d5ddec;padding:32px 0;font-size:16px}
+footer a{color:var(--yellow)}
+@media(max-width:860px){.hero{padding:36px 0 48px}.hero .wrap{grid-template-columns:1fr;gap:36px}.steps{grid-template-columns:1fr}section{padding:52px 0}}
+@media(max-width:460px){.wrap{padding:0 16px}h1{font-size:9.6vw;padding:10px 16px 14px}.tagline{margin-left:8px;font-size:4.3vw;padding:5px 12px 7px}.btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <div>
+    <h1>หน่วยกู้ภัยใจเกเร</h1>
+    <p class="tagline">ใจเกเรได้ แต่อย่าเกเรกับน้องคอส</p>
+    <p class="lead"><strong>สืบให้ชัวร์ แล้ววิ่งให้ทัน!</strong>มีคนก่อเรื่องกลางงานคอสเพลย์ เก็บหลักฐาน ชี้ตัวให้ถูกคน แล้วไล่จับส่งเจ้าหน้าที่</p>
+    <div class="actions">
+      <a class="btn main" id="play" href="play/index.html">เล่นบนเว็บเลย</a>
+      <a class="btn" href="https://github.com/chadjen80-spec/jaigayray/releases/download/v0.1.0/CosplayRescue-Windows-x64.zip">โหลดสำหรับ Windows</a>
+    </div>
+    <p class="note">เล่นฟรี มีภาษาไทยและอังกฤษ ต้องใช้คอมพิวเตอร์ที่มีคีย์บอร์ด</p>
+    <p id="local" role="status" hidden>หน้านี้เปิดจากไฟล์ในเครื่อง เบราว์เซอร์จึงโหลดตัวเกมไม่ได้ ให้รัน <code>node Tools/serve-webgl.mjs 8080 docs</code> แล้วเปิด http://localhost:8080</p>
+  </div>
+  <div class="scene"><img src="img/hero.webp" width="1110" height="1090" alt="พี่ส้ม หัวหน้าหน่วยกู้ภัยในชุดสีส้ม ยืนหน้าเหล่าน้องคอสในงาน"><div class="sticker">7 คดี 3 บอส</div></div>
+</div></header>
+
+<main>
+<section class="how"><div class="wrap">
+  <h2>วิธีเล่น ปิดคดีใน 5 ขั้น</h2>
+  <ol class="steps">
+    <li><img src="img/step1.webp" width="900" height="386" loading="lazy" alt="ตัวเอกยืนข้างผู้แจ้งเหตุที่ทางเข้างาน"><div class="txt"><h3><span>1</span>รับแจ้งเหตุ</h3><p>เดินตามลูกศรสีส้มไปหาผู้แจ้ง แล้วกด <kbd>E</kbd></p></div></li>
+    <li><img src="img/step2.webp" width="900" height="386" loading="lazy" alt="พยานบอกว่า เห็นกับตาเลยค่ะ เล่าให้ฟังนะ"><div class="txt"><h3><span>2</span>เก็บหลักฐาน</h3><p>คุยกับพยาน เก็บของกลาง หาสีผม สีเสื้อ และของที่พกติดตัว</p></div></li>
+    <li><img src="img/step3.webp" width="900" height="386" loading="lazy" alt="โทรศัพท์แสดงผู้ต้องสงสัยสี่คนที่หน้าตาคล้ายกัน"><div class="txt"><h3><span>3</span>ชี้ตัวให้ถูกคน</h3><p>กด <kbd>R</kbd> เลือกคนที่ตรงกับหลักฐานทุกข้อ ชี้ผิดเสียชื่อเสียงนะ!</p></div></li>
+    <li><img src="img/step4.webp" width="900" height="386" loading="lazy" alt="ฉากไล่จับในโซนร้านอาหาร ขึ้นข้อความ เกือบได้แล้ว"><div class="txt"><h3><span>4</span>ไล่จับ!</h3><p>วิ่ง <kbd>Shift</kbd> พุ่ง <kbd>Space</kbd> คว้าตัว <kbd>E</kbd> ระวังอย่าชนคนในงาน</p></div></li>
+    <li><img src="img/step5.webp" width="900" height="386" loading="lazy" alt="หน้าสรุปคะแนน 98 เต็ม 100 ได้แรงก์ S"><div class="txt"><h3><span>5</span>ส่งสำนวน</h3><p>เลือกหลักฐานที่เกี่ยวข้องส่งเจ้าหน้าที่ แล้วลุ้นแรงก์ S</p></div></li>
+    <li class="keys"><h3>ปุ่มควบคุม</h3><dl>
+      <div><dt>เดิน</dt><dd><kbd>W A S D</kbd></dd></div>
+      <div><dt>วิ่ง / พุ่งตัว</dt><dd><kbd>Shift</kbd> <kbd>Space</kbd></dd></div>
+      <div><dt>คุย เก็บของ คว้าตัว</dt><dd><kbd>E</kbd></dd></div>
+      <div><dt>ใช้สกิล</dt><dd><kbd>Q</kbd></dd></div>
+      <div><dt>โทรศัพท์ / แผนที่</dt><dd><kbd>R</kbd> <kbd>Tab</kbd></dd></div>
+      <div><dt>หยุดพัก</dt><dd><kbd>Esc</kbd></dd></div></dl></li>
+  </ol>
+</div></section>
+
+<section class="get"><div class="wrap">
+  <h2>พร้อมออกกู้ภัยหรือยัง</h2>
+  <p>เล่นบนเว็บได้โดยไม่ต้องติดตั้ง หรือโหลดเวอร์ชัน Windows ไปเล่นแบบเต็มจอ</p>
+  <div class="actions">
+    <a class="btn main" href="play/index.html">เล่นบนเว็บเลย</a>
+    <a class="btn" href="https://github.com/chadjen80-spec/jaigayray/releases/download/v0.1.0/CosplayRescue-Windows-x64.zip">โหลดสำหรับ Windows (33 MB)</a>
+  </div>
+  <ul>
+    <li><strong>เล่นบนเว็บ:</strong> ครั้งแรกโหลดประมาณ 16 MB เกมบันทึกความคืบหน้าไว้ในเบราว์เซอร์ที่ใช้เล่น</li>
+    <li><strong>เล่นบน Windows:</strong> แตกไฟล์ zip ทั้งหมดก่อน แล้วเปิด CosplayRescue.exe ไฟล์ยังไม่ได้เซ็นรับรอง Windows จึงอาจขึ้นคำเตือน</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>© 2026 Mercurialz Media &amp; Game | <a href="https://github.com/chadjen80-spec/jaigayray/releases">ทุกเวอร์ชันบน GitHub</a></p>
+  <p>ตัวละคร บัญชี และเหตุการณ์ทั้งหมดในเกมเป็นเรื่องสมมติ</p>
+</div></footer>
+<script>
+// The game cannot load from file://, so explain that instead of opening a page that never finishes loading.
+if (location.protocol === 'file:') document.querySelectorAll('a[href^="play/"]').forEach(function (a) {
+  a.addEventListener('click', function (e) { e.preventDefault(); var m = document.getElementById('local'); m.hidden = false; m.scrollIntoView({ block: 'center' }); });
+});
+</script>
+</body>
+</html>
