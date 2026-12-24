@@ -43,7 +43,7 @@ rep.0	หน่วย​ที่​ต้อง​ไป​อบรม​ใ�
 rep.1	หน่วย​หน้า​ใหม่	Rookie Unit
 rep.2	หน่วย​ที่​พอ​พึ่ง​ได้	Dependable Unit
 rep.3	ขวัญใจ​ชาว​คอส	Cosplayers' Favourite
-rep.4	ตำนาน​แห่ง​งาน​คอน	Convention Legend
+rep.4	ตำนาน​งาน​เกม​และ​คอส​เพล​ย์	Game & Cosplay Fair Legend
 board.boss	บอส:	Boss:
 board.locked	ปลด​ล็อก​ที่​เลเวล {0}	Unlocks at level {0}
 board.best	ดี​ที่สุด {0} คะแนน / เวลา {1} / ปิด​คดี {2} ครั้ง	Best {0} pts / time {1} / closed {2}x
@@ -150,7 +150,7 @@ ach.excuse_all.n	ศาสตราจารย์​ด้าน​ข้อ​
 ach.excuse_all.d	สะสม​ข้อ​อ้าง​ครบ​ทุก​แบบ	Collect every excuse
 ach.fashion.n	แต่ง​ตัว​เก่ง​กว่า​คอส	Best Dressed
 ach.fashion.d	มี​ชุด 4 ชุด​ขึ้น​ไป	Own four costumes
-ach.famous.n	ขวัญใจ​งาน​คอน	Talk of the Convention
+ach.famous.n	ขวัญใจ​งาน​เกม​และ​คอส​เพล​ย์	Talk of the Fair
 ach.famous.d	ชื่อ​เสียง​ถึง 85	Reach 85 reputation
 credits.body	หน่วย​กู้ภัย​ใจ​เกเร\nCOSPLAY RESCUE: THE CREEPER HUNT\n\nพัฒนา​โดย Mercurialz Media & Game\n\nฟอนต์ Kanit โดย Cadson Demak (SIL Open Font License 1.1)\nภาพ โมเดล เพลง และ​เสียง​ทั้งหมด​สร้าง​ขึ้น​ใหม่​สำหรับ​เกม​นี้\n\nเหตุการณ์​ใน​เกม​เป็น​เรื่อง​สมมติ\nถ้า​เจอ​เรื่อง​แบบ​นี้​ใน​ชีวิต​จริง เก็บ​หลัก​ฐาน บอก​คน​ที่​ไว้ใจ\nและ​แจ้ง​เจ้า​หน้าที่​ของ​งาน​หรือ​ตำรวจ\n\nขอบคุณ​นัก​คอส​เพล​ย์​ทุก​คน	COSPLAY RESCUE: THE CREEPER HUNT\n\nDeveloped by Mercurialz Media & Game\n\nKanit typeface by Cadson Demak (SIL Open Font License 1.1)\nAll art, models, music and sound were created for this game\n\nEvents in this game are fictional.\nIf something like this happens to you, keep the evidence, tell someone you trust,\nand report it to event staff or the police.\n\nThank you to every cosplayer
 set.master	เสียง​รวม	Master
@@ -268,7 +268,7 @@ rank.A	กู้ภัย​มือ​อาชีพ	Professional Rescuer
 rank.B	กู้ภัย​ใจถึง	Gutsy Rescuer
 rank.C	กู้ภัย​ฝึกหัด	Trainee Rescuer
 rank.D	กลับ​ไป​อบรม​ใหม่	Back to Training
-fail.time	หมด​เวลา งาน​คอน​ปิด​พอดี	Out of time. The convention closed	หมด​เวลา​แล้ว​บ่าว
+fail.time	หมด​เวลา งาน​เกม​และ​คอส​เพล​ย์​ปิด​พอดี	Out of time. The Game & Cosplay Fair closed	หมด​เวลา​แล้ว​บ่าว
 fail.accuse	ชี้​ผิด​หลาย​ครั้ง​เกิน​ไป	Too many wrong accusations
 fail.chasetime	ไล่​ไม่ทัน เขา​หนี​ออก​จาก​งาน​ไป​แล้ว	Too slow. They left the building
 fail.escaped	หลุด​มือ​ไป​แล้ว	They got away
@@ -339,7 +339,7 @@ sign.artist	ซอย​ศิลปิน	ARTIST ALLEY
 sign.food1	กะเพรา​ไม่​ใส่​ถั่ว	Basil Rice
 sign.food2	ชา​นม​หวาน​ร้อย	Milk Tea
 sign.food3	ลูก​ชิ้น​หมุน​ได้	Meatballs
-sign.stage	ประกวด​คอส​เพล​ย์	COSPLAY CONTEST
+sign.stage	งาน​เกม​และ​คอส​เพล​ย์	GAME & COSPLAY FAIR
 sign.photo1	ขอ​ก่อน​ถ่าย	ASK FIRST
 sign.photo2	มุม​นี้​สวย	NICE SPOT
 sign.photo3	ฉาก​พัน​บาท	BACKDROP

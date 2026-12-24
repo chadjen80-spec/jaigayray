@@ -44,7 +44,7 @@ rep.0|หน่วยที่ต้องไปอบรมใหม่|Needs R
 rep.1|หน่วยหน้าใหม่|Rookie Unit
 rep.2|หน่วยที่พอพึ่งได้|Dependable Unit
 rep.3|ขวัญใจชาวคอส|Cosplayers' Favourite
-rep.4|ตำนานแห่งงานคอน|Convention Legend
+rep.4|ตำนานงานเกมและคอสเพลย์|Game & Cosplay Fair Legend
 board.boss|บอส:|Boss:
 board.locked|ปลดล็อกที่เลเวล {0}|Unlocks at level {0}
 board.best|ดีที่สุด {0} คะแนน / เวลา {1} / ปิดคดี {2} ครั้ง|Best {0} pts / time {1} / closed {2}x
@@ -151,7 +151,7 @@ ach.excuse_all.n|ศาสตราจารย์ด้านข้ออ้า
 ach.excuse_all.d|สะสมข้ออ้างครบทุกแบบ|Collect every excuse
 ach.fashion.n|แต่งตัวเก่งกว่าคอส|Best Dressed
 ach.fashion.d|มีชุด 4 ชุดขึ้นไป|Own four costumes
-ach.famous.n|ขวัญใจงานคอน|Talk of the Convention
+ach.famous.n|ขวัญใจงานเกมและคอสเพลย์|Talk of the Fair
 ach.famous.d|ชื่อเสียงถึง 85|Reach 85 reputation
 credits.body|หน่วยกู้ภัยใจเกเร\nCOSPLAY RESCUE: THE CREEPER HUNT\n\nพัฒนาโดย Mercurialz Media & Game\n\nฟอนต์ Kanit โดย Cadson Demak (SIL Open Font License 1.1)\nภาพ โมเดล เพลง และเสียงทั้งหมดสร้างขึ้นใหม่สำหรับเกมนี้\n\nเหตุการณ์ในเกมเป็นเรื่องสมมติ\nถ้าเจอเรื่องแบบนี้ในชีวิตจริง เก็บหลักฐาน บอกคนที่ไว้ใจ\nและแจ้งเจ้าหน้าที่ของงานหรือตำรวจ\n\nขอบคุณนักคอสเพลย์ทุกคน|COSPLAY RESCUE: THE CREEPER HUNT\n\nDeveloped by Mercurialz Media & Game\n\nKanit typeface by Cadson Demak (SIL Open Font License 1.1)\nAll art, models, music and sound were created for this game\n\nEvents in this game are fictional.\nIf something like this happens to you, keep the evidence, tell someone you trust,\nand report it to event staff or the police.\n\nThank you to every cosplayer
 set.master|เสียงรวม|Master
@@ -269,7 +269,7 @@ rank.A|กู้ภัยมืออาชีพ|Professional Rescuer
 rank.B|กู้ภัยใจถึง|Gutsy Rescuer
 rank.C|กู้ภัยฝึกหัด|Trainee Rescuer
 rank.D|กลับไปอบรมใหม่|Back to Training
-fail.time|หมดเวลา งานคอนปิดพอดี|Out of time. The convention closed|หมดเวลาแล้วบ่าว
+fail.time|หมดเวลา งานเกมและคอสเพลย์ปิดพอดี|Out of time. The Game & Cosplay Fair closed|หมดเวลาแล้วบ่าว
 fail.accuse|ชี้ผิดหลายครั้งเกินไป|Too many wrong accusations
 fail.chasetime|ไล่ไม่ทัน เขาหนีออกจากงานไปแล้ว|Too slow. They left the building
 fail.escaped|หลุดมือไปแล้ว|They got away
@@ -340,7 +340,7 @@ sign.artist|ซอยศิลปิน|ARTIST ALLEY
 sign.food1|กะเพราไม่ใส่ถั่ว|Basil Rice
 sign.food2|ชานมหวานร้อย|Milk Tea
 sign.food3|ลูกชิ้นหมุนได้|Meatballs
-sign.stage|ประกวดคอสเพลย์|COSPLAY CONTEST
+sign.stage|งานเกมและคอสเพลย์|GAME & COSPLAY FAIR
 sign.photo1|ขอก่อนถ่าย|ASK FIRST
 sign.photo2|มุมนี้สวย|NICE SPOT
 sign.photo3|ฉากพันบาท|BACKDROP

@@ -1,6 +1,6 @@
 # หน่วยกู้ภัยใจเกเร / COSPLAY RESCUE: THE CREEPER HUNT
 
-"ใจเกเรได้ แต่อย่าเกเรกับน้องคอส" · Mercurialz Media & Game · version 0.2.1
+"ใจเกเรได้ แต่อย่าเกเรกับน้องคอส" · Mercurialz Media & Game · version 0.2.2
 
 A 2.5D comedy action game set at a Thai cosplay convention. Take a report, collect evidence, name the right person, chase them down and hand the case to the officer. Thai and English, Windows and WebGL.
 

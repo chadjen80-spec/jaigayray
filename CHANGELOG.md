@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 (2026-12-24)
+
+- The event is now called งานเกมและคอสเพลย์ (Game & Cosplay Fair) on the stage sign, in the game's text and on the web page
+
 ## 0.2.1 (2026-12-24)
 
 - Odd, hissing and crackling sounds are gone: footsteps, dashes, bumps, near misses, doors, whistle, shouts, boss tricks, placeholder voices and crowd murmur are now silent. Menu clicks, notifications, evidence, the alert, the catch, coins and results keep a softer sound, and the noisy drums are gone from the music

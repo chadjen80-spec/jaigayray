@@ -1,6 +1,6 @@
 # QA report
 
-Version 0.2.1, 24 December 2026. Tested on one laptop: Windows 11, Intel Core Ultra 9 275HX, RTX 5080 Laptop GPU plus Intel integrated graphics, 64 GB RAM. The results describe this machine and an automated player; no person has play-tested the game yet.
+Version 0.2.2, 24 December 2026. Tested on one laptop: Windows 11, Intel Core Ultra 9 275HX, RTX 5080 Laptop GPU plus Intel integrated graphics, 64 GB RAM. The results describe this machine and an automated player; no person has play-tested the game yet.
 
 ## Acceptance
 

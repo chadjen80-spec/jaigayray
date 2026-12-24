@@ -13,7 +13,7 @@ namespace Mercurialz.EditorTools
         {
             PlayerSettings.companyName = "Mercurialz Media & Game";
             PlayerSettings.productName = "Cosplay Rescue";
-            PlayerSettings.bundleVersion = "0.2.1";
+            PlayerSettings.bundleVersion = "0.2.2";
             PlayerSettings.colorSpace = ColorSpace.Linear;
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Standalone, "com.mercurialz.cosplayrescue");
             PlayerSettings.runInBackground = true;
