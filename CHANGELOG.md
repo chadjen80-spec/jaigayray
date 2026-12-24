@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.1 (2026-12-24)
+
+- Odd, hissing and crackling sounds are gone: footsteps, dashes, bumps, near misses, doors, whistle, shouts, boss tricks, placeholder voices and crowd murmur are now silent. Menu clicks, notifications, evidence, the alert, the catch, coins and results keep a softer sound, and the noisy drums are gone from the music
+- The voice and crowd volume sliders are hidden while there is nothing for them to control
+
+Fixed:
+
+- A mouse moving while fingers were on the screen left the character running in one direction and swallowed button taps
+
 ## 0.2.0 (2026-12-24)
 
 - On-screen controls for phones and tablets: a floating stick (push it all the way to sprint), large Go and Dash buttons, tappable abilities, mini-map, phone and pause

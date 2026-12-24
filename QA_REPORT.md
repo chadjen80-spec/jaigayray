@@ -1,6 +1,6 @@
 # QA report
 
-Version 0.2.0, 24 December 2026. Tested on one laptop: Windows 11, Intel Core Ultra 9 275HX, RTX 5080 Laptop GPU plus Intel integrated graphics, 64 GB RAM. The results describe this machine and an automated player; no person has play-tested the game yet.
+Version 0.2.1, 24 December 2026. Tested on one laptop: Windows 11, Intel Core Ultra 9 275HX, RTX 5080 Laptop GPU plus Intel integrated graphics, 64 GB RAM. The results describe this machine and an automated player; no person has play-tested the game yet.
 
 ## Acceptance
 
@@ -26,7 +26,7 @@ Version 0.2.0, 24 December 2026. Tested on one laptop: Windows 11, Intel Core Ul
 | Suite | Passed | Failed |
 |---|---|---|
 | Rules and content (EditMode) | 37 | 0 |
-| Whole-game flow (PlayMode) | 8 | 0 |
+| Whole-game flow (PlayMode) | 9 | 0 |
 | Incidents played to the end (PlayMode) | 8 | 0 |
 
 Flow tests also check that every evidence spot, reporter and candidate can be reached in all incidents with three layouts each.
@@ -35,8 +35,8 @@ Flow tests also check that every evidence spot, reporter and candidate can be re
 
 | Build | Folder | Zip |
 |---|---|---|
-| Windows x64 | 88.5 MB | 33.1 MB |
-| WebGL | 16.0 MB | 15.7 MB |
+| Windows x64 | 88.3 MB | 32.9 MB |
+| WebGL | 15.7 MB | 15.4 MB |
 
 The WebGL folder is the full download: mostly code. Target was under 50 MB.
 

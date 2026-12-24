@@ -18,11 +18,14 @@ namespace Mercurialz
         int _next;
 
         public MusicTrack CurrentTrack => _track;
+        public bool HasVoices => _voices.Count > 0 || _sfx.ContainsKey(Sfx.Babble);
+        public bool HasAmbience => _lib != null && _lib.ambience != null;
 
         public void Init(AudioLibrary lib, SettingsData settings)
         {
             _lib = lib;
             _settings = settings;
+            AudioListener.volume = 0.8f; // Headroom, so music, crowd, voice and an effect together do not clip.
             _musicA = Source(true); _musicB = Source(true); _ambient = Source(true); _voice = Source(false);
             for (int i = 0; i < Voices; i++) _pool.Add(Source(false));
             if (lib == null) return;
@@ -62,10 +65,10 @@ namespace Mercurialz
             AudioClip clip = null;
             if (dialogueKey != null) _voices.TryGetValue(dialogueKey, out clip);
             if (clip == null && _sfx.TryGetValue(Sfx.Babble, out var b)) clip = b.clip;
-            if (clip == null) return;
+            if (clip == null || (_voice.isPlaying && _voice.clip == clip)) return; // Restarting mid-word clicks.
             _voice.clip = clip;
             _voice.pitch = pitch;
-            _voice.volume = _settings.master * _settings.voice * 0.7f;
+            _voice.volume = _settings.master * _settings.voice * 0.5f;
             _voice.Play();
         }
 

@@ -41,7 +41,10 @@ namespace Mercurialz
             var go = new GameObject("EventSystem");
             go.transform.SetParent(parent, false);
             go.AddComponent<EventSystem>();
-            go.AddComponent<InputSystemUIInputModule>().AssignDefaultActions();
+            var module = go.AddComponent<InputSystemUIInputModule>();
+            module.AssignDefaultActions();
+            // The default drops every finger, without a release event, whenever a mouse moves: the stick jams and taps are lost.
+            module.pointerBehavior = UIPointerBehavior.AllPointersAsIs;
         }
 
         public static RectTransform Rect(Transform parent, string name)

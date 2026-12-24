@@ -4,6 +4,8 @@ using System.Linq;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
 using UnityEngine.TestTools;
 
@@ -70,6 +72,62 @@ namespace Mercurialz.Tests
 
     public sealed class FlowTests : GameTestBase
     {
+        static void Finger(int id, UnityEngine.InputSystem.TouchPhase phase, Vector2 pos) =>
+            InputSystem.QueueStateEvent(Touchscreen.current, new TouchState { touchId = id, phase = phase, position = pos });
+
+        [UnityTest] public IEnumerator TouchStick_KeepsWorkingWhenAMouseMoves()
+        {
+            yield return Mission("shadow_fan", 71);
+            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+#if UNITY_EDITOR
+            InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+#endif
+            if (Touchscreen.current == null) InputSystem.AddDevice<Touchscreen>();
+            var mouse = Mouse.current ?? InputSystem.AddDevice<Mouse>();
+            GM.Input.SetTouch(true);
+            yield return null; yield return null;
+            var t = GM.Input.Touch;
+            Finger(1, UnityEngine.InputSystem.TouchPhase.Began, t.StickStart);
+            yield return null; yield return null;
+            Finger(1, UnityEngine.InputSystem.TouchPhase.Moved, t.StickTarget(Vector2.up, true));
+            yield return null; yield return null;
+            Assert.Greater(t.Move.y, 0.9f, "the stick did not follow the finger");
+
+            // Unity's UI drops every finger, without a release, as soon as a mouse is used.
+            InputSystem.QueueStateEvent(mouse, new MouseState { position = new Vector2(300, 200) });
+            yield return null; yield return null;
+            InputSystem.QueueStateEvent(mouse, new MouseState { position = new Vector2(320, 220) }.WithButton(MouseButton.Left));
+            yield return null; yield return null;
+            InputSystem.QueueStateEvent(mouse, new MouseState { position = new Vector2(320, 220) });
+            yield return null; yield return null;
+            Finger(1, UnityEngine.InputSystem.TouchPhase.Moved, t.StickTarget(Vector2.down, true));
+            yield return null; yield return null;
+            Assert.Less(t.Move.y, 0.1f, "the stick is stuck in its old direction");
+            Finger(1, UnityEngine.InputSystem.TouchPhase.Ended, t.StickStart);
+            yield return null; yield return null;
+            Assert.AreEqual(Vector2.zero, t.Move, "the stick did not let go");
+
+            Finger(2, UnityEngine.InputSystem.TouchPhase.Began, t.StickStart);
+            yield return null; yield return null;
+            Finger(2, UnityEngine.InputSystem.TouchPhase.Moved, t.StickTarget(Vector2.right, false));
+            yield return null; yield return null;
+            Assert.Greater(t.Move.x, 0.9f, "a new finger could not take the stick");
+            Finger(2, UnityEngine.InputSystem.TouchPhase.Ended, t.StickStart);
+            yield return null; yield return null;
+
+            for (int i = 0; i < 10; i++)
+            {
+                InputSystem.QueueStateEvent(mouse, new MouseState { position = new Vector2(300 + i * 5, 200) });
+                Finger(3 + i, UnityEngine.InputSystem.TouchPhase.Began, t.ButtonAt(GameAction.Dash));
+                yield return null;
+                InputSystem.QueueStateEvent(mouse, new MouseState { position = new Vector2(302 + i * 5, 200) });
+                Finger(3 + i, UnityEngine.InputSystem.TouchPhase.Ended, t.ButtonAt(GameAction.Dash));
+                yield return null; yield return null;
+            }
+            Assert.AreEqual(10, t.Taps, "a moving mouse swallowed taps");
+            GM.Input.SetTouch(false);
+        }
+
         [UnityTest] public IEnumerator PushedWitness_KeepsTheMarkerAndPromptWithThem()
         {
             yield return Mission("shadow_fan", 71);

@@ -24,8 +24,8 @@ namespace Mercurialz
             Vol("set.master", s.master, v => s.master = v);
             Vol("set.music", s.music, v => s.music = v);
             Vol("set.sfx", s.sfx, v => s.sfx = v);
-            Vol("set.voice", s.voice, v => s.voice = v);
-            Vol("set.ambient", s.ambient, v => s.ambient = v);
+            if (GM.Audio.HasVoices) Vol("set.voice", s.voice, v => s.voice = v);
+            if (GM.Audio.HasAmbience) Vol("set.ambient", s.ambient, v => s.ambient = v);
 
             y = 0;
             void Opt(string key, string value, Action next)

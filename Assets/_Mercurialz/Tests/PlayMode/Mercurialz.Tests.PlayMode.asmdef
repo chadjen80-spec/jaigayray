@@ -1,7 +1,7 @@
 {
   "name": "Mercurialz.Tests.PlayMode",
   "rootNamespace": "Mercurialz.Tests",
-  "references": ["Mercurialz.Game", "Unity.TextMeshPro", "UnityEngine.UI", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "references": ["Mercurialz.Game", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
   "overrideReferences": true,
   "precompiledReferences": ["nunit.framework.dll"],
   "autoReferenced": false,

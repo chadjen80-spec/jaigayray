@@ -290,6 +290,7 @@ namespace Mercurialz
         GameAction _tap;
         int _tapFrames, _tapsSent, _tapsLanded;
         Vector2 _tapAt, _stickAt;
+        float _mouseAt;
 
         void StartTouch(GameManager gm)
         {
@@ -310,6 +311,12 @@ namespace Mercurialz
             var gm = GameManager.Instance;
             var t = gm.Input.Touch;
             if (t != null) _tapsLanded = Mathf.Max(_tapsLanded, t.Taps);
+            // A real mouse can move while fingers are down; the stick must survive that.
+            if (Mouse.current != null && Time.unscaledTime > _mouseAt)
+            {
+                _mouseAt = Time.unscaledTime + 1.5f;
+                InputSystem.QueueStateEvent(Mouse.current, new MouseState { position = new Vector2(Screen.width * 0.5f, Screen.height * (0.4f + 0.1f * Mathf.PingPong(_mouseAt, 1))) });
+            }
             bool usable = t != null && !gm.UI.HasModal && !gm.IsLoading;
             bool move = usable && Move.sqrMagnitude > 0.01f;
             if (move && !_stickDown) { _stickDown = true; Finger(1, UnityEngine.InputSystem.TouchPhase.Began, _stickAt = t.StickStart); }
