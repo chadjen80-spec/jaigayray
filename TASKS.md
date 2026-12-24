@@ -9,7 +9,7 @@ Statuses: **Tested** (built and checked by a test, automated playthrough or scre
 | Core | Seven scenes, loading, pause | Tested |
 | Core | Keyboard and mouse: move, sprint, dash, map, pause | Tested |
 | Core | Gamepad | Implemented |
-| Core | Touch controls | Pending (input layer is ready) |
+| Core | Touch controls | Tested on an emulated phone; not on a real one |
 | Mission | Tutorial, three pieces of evidence, under 60 s | Tested by the automated player |
 | Mission | Seven incidents in seven categories | Tested |
 | Mission | Evidence, phone, suspect portraits | Tested |

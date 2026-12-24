@@ -1,6 +1,6 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; background: #182235; font-family: Kanit, "Leelawadee UI", "Noto Sans Thai", Tahoma, sans-serif; }
-#game { position: fixed; inset: 0; }
+#game { position: fixed; inset: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left); touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
 #unity-canvas { display: block; width: 100%; height: 100%; background: #182235; outline: none; }
 #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; color: #fff; text-align: center; background: #182235; transition: opacity .4s; }
 #loading.done { opacity: 0; pointer-events: none; }
@@ -14,3 +14,9 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #182235; fon
 #fullscreen:hover, #fullscreen:focus-visible { opacity: 1; }
 #message { position: absolute; left: 50%; bottom: 12vh; transform: translateX(-50%); max-width: 90vw; padding: 12px 18px; border-radius: 10px; background: #F03E4D; color: #fff; }
 #message[hidden] { display: none; }
+#rotate { display: none; }
+@media (orientation: portrait) and (pointer: coarse) {
+  #rotate { position: fixed; inset: 0; z-index: 5; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px; background: #182235; color: #fff; font-size: 24px; font-weight: 700; line-height: 1.5; text-align: center; }
+  #rotate svg { color: #FFD600; }
+  #rotate small { font-size: 16px; font-weight: 400; color: #d5ddec; }
+}

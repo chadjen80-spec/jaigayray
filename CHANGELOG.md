@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.0 (2026-12-24)
+
+- On-screen controls for phones and tablets: a floating stick (push it all the way to sprint), large Go and Dash buttons, tappable abilities, mini-map, phone and pause
+- A larger touch layout, touch wording in the tutorial and settings, and a "turn your phone sideways" notice on the web
+- Phones start on Low quality
+
+Fixed:
+
+- **The web version crashed at the first finger tap** (also in 0.1.0). The WebAssembly 2023 build target caused it and is now off
+- A witness pushed aside by the crowd left the arrow and map pointing at an empty spot
+
 ## 0.1.0 (2026-12-24)
 
 First playable release.

@@ -23,7 +23,7 @@ namespace Mercurialz
                     .Place(UIKit.ML, 100, 130 - i * 120, 460, 96);
             }
 
-            var card = UIKit.Card(transform, Palette.White, UIKit.MR, -90, 0, 560, 470);
+            var card = UIKit.Card(transform, Palette.White, UIKit.MR, GM.Input.UsingTouch ? -170 : -90, 0, 560, 470);
             UIKit.Text(card.transform, L.T(def.NameKey), 52, Palette.Navy, TextAlignmentOptions.Top, true).Stretch(20, 380, 20, 16).Fit();
             UIKit.Text(card.transform, L.T(def.DescKey), 30, Palette.NavyLight, TextAlignmentOptions.Top).Stretch(30, 240, 30, 100).Fit(20);
             Stat(card.transform, "stat.speed", (def.speed - 0.85f) / 0.3f, 0);

@@ -45,6 +45,17 @@ namespace Mercurialz
             bar.Place(UIKit.BC, 0, 90, 520, 28);
             _fade.color = Palette.Navy.Alpha(0);
             _loading.SetActive(false);
+            GameManager.Instance.Input.SchemeChanged += ApplyScale;
+            ApplyScale();
+        }
+
+        /// <summary>Phones are small in the hand, so in-game panels are drawn larger there.</summary>
+        void ApplyScale()
+        {
+            bool touch = GameManager.Instance.Input.UsingTouch;
+            _hud.GetComponent<CanvasScaler>().referenceResolution = touch ? new Vector2(1560, 860) : new Vector2(1920, 1080);
+            _world.GetComponent<CanvasScaler>().referenceResolution = touch ? new Vector2(1500, 844) : new Vector2(1920, 1080);
+            _modal.GetComponent<CanvasScaler>().referenceResolution = touch ? new Vector2(1400, 940) : new Vector2(1920, 1080);
         }
 
         // ---- Transitions ----
@@ -170,6 +181,7 @@ namespace Mercurialz
         {
             var card = UIKit.Card(_overlay.transform, Palette.White, UIKit.BC, 0, 190, 860, 190);
             _evidenceCard = card.CardRoot();
+            if (GameManager.Instance.Input.UsingTouch) _evidenceCard.localScale = Vector3.one * 1.2f;
             var tag = UIKit.Round(card.transform, Palette.Orange).Place(UIKit.TL, 18, 18, 250, 46);
             UIKit.Text(tag.transform, L.T("evt." + type), 26, Color.white, TextAlignmentOptions.Center, true).Stretch(8, 0, 8, 0).Fit();
             UIKit.Text(card.transform, title, 34, Palette.Navy, TextAlignmentOptions.TopLeft, true).Stretch(26, 100, 26, 34).Fit();

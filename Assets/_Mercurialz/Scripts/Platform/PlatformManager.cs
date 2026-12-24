@@ -22,7 +22,7 @@ namespace Mercurialz
         public void Init(SettingsData s)
         {
             _s = s;
-            if (s.quality < 0) s.quality = IsWebGL ? (int)Quality.Medium : (int)Quality.High;
+            if (s.quality < 0) s.quality = Application.isMobilePlatform ? (int)Quality.Low : IsWebGL ? (int)Quality.Medium : (int)Quality.High;
             ApplyQuality((Quality)s.quality);
             if (!IsWebGL && !Application.isEditor && s.width > 0) ApplyResolution(s.width, s.height, s.fullscreen);
         }

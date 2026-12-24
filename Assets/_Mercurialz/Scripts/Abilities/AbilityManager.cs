@@ -49,7 +49,7 @@ namespace Mercurialz
             if (gm.State.IsPaused || _m == null) return;
             int slot = gm.Input.SlotPressed();
             if (slot == -2) Equip(_unlocked[(_unlocked.IndexOf(Equipped) + 1) % _unlocked.Count]);
-            else if (slot >= 0) Equip((AbilityType)slot);
+            else if (slot >= 0 && slot != (int)Equipped) Equip((AbilityType)slot);
             if (gm.Input.Down(GameAction.Ability) && _m.Player.ControlEnabled) Use(Equipped);
             if (Time.time > _gripUntil) Grip = 1;
             TickBackup();

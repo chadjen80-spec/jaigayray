@@ -16,6 +16,7 @@ If PowerShell blocks scripts, start them with `powershell -ExecutionPolicy Bypas
 | Photograph every screen | `Tools/qa-windows.ps1 -Scenarios tour -Lang en` |
 | Serve WebGL locally | `node Tools/serve-webgl.mjs` |
 | Play the WebGL build automatically | `node Tools/qa-webgl.mjs` (server must be running) |
+| Tap through the WebGL build on an emulated phone | `node Tools/qa-webgl-touch.mjs` (add `--auto clip_spree --cpu 4` to play a case on a slowed processor) |
 
 Batch-mode methods: `Mercurialz.EditorTools.MercurialzMenu.` + `SetupAndGenerate`, `Validate`, `BuildWindows`, `BuildWebGL`, `BuildAll`.
 

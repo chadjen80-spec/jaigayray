@@ -19,8 +19,11 @@ namespace Mercurialz
         string _promptShown;
         float _repDeltaUntil;
         int _lastSecond = -1;
+        TouchControls _touch;
 
         public PhoneScreen Phone { get; private set; }
+        /// <summary>Screen position of the equipped ability button.</summary>
+        public Vector2 AbilityAt { get { var r = _slots[_m.Abilities.Equipped].root; return r.TransformPoint(r.rect.center); } }
 
         public void Init(IncidentManager m)
         {
@@ -32,6 +35,7 @@ namespace Mercurialz
             m.Evidence.Collected += OnEvidence;
             _gm.Reputation.Changed += OnReputation;
             _gm.Localization.LanguageChanged += Rebuild;
+            _gm.Input.SchemeChanged += Rebuild;
             if (m.Incident.isTutorial) gameObject.AddComponent<TutorialDirector>().Init(m, this);
             else if (m.Request.modifier != MissionModifier.None) _gm.UI.Toast(L.F("ui.modifier", L.T("mod." + m.Request.modifier)), Palette.Yellow, Sfx.Notify);
         }
@@ -48,6 +52,7 @@ namespace Mercurialz
             {
                 _gm.Reputation.Changed -= OnReputation;
                 _gm.Localization.LanguageChanged -= Rebuild;
+                _gm.Input.SchemeChanged -= Rebuild;
             }
         }
 
@@ -56,17 +61,22 @@ namespace Mercurialz
             UIKit.Clear(transform);
             _pips.Clear(); _hearts.Clear(); _slots.Clear();
             _promptShown = null;
+            _lastSecond = -1;
             Build();
+            GetComponent<TutorialDirector>()?.Refresh();
             OnPhase(_m.Phase);
         }
 
         void Build()
         {
             var c = _gm.Content;
+            // The touch layout keeps the lower corners free for the thumbs. It is built first so panels stay above the stick area.
+            bool touch = _gm.Input.UsingTouch;
+            _touch = touch ? TouchControls.Create(transform, _m) : null;
 
             // Objective, top left
-            var obj = UIKit.Card(transform, Palette.White, UIKit.TL, 24, -20, 600, 168);
-            var tag = UIKit.Round(obj.transform, Palette.Orange).Place(UIKit.TL, 14, -12, 300, 44);
+            var obj = UIKit.Card(transform, Palette.White, UIKit.TL, touch ? 14 : 24, touch ? -10 : -20, touch ? 490 : 600, touch ? 150 : 168);
+            var tag = UIKit.Round(obj.transform, Palette.Orange).Place(UIKit.TL, 14, -12, touch ? 220 : 300, 44);
             _phase = UIKit.Text(tag.transform, "", 26, Color.white, TextAlignmentOptions.Center, true).Stretch(8, 0, 8, 0).Fit();
             _objective = UIKit.Text(obj.transform, "", 31, Palette.Navy, TextAlignmentOptions.TopLeft, true).Stretch(20, 8, 18, 62).Fit(20);
             int total = _m.Incident.RelevantCount;
@@ -78,12 +88,13 @@ namespace Mercurialz
             }
 
             // Timer, top centre
-            var timer = UIKit.Card(transform, Palette.Yellow, UIKit.TC, 0, -20, 210, 90);
+            var timer = UIKit.Card(transform, Palette.Yellow, UIKit.TC, 0, touch ? -10 : -20, 210, 90);
             _timerPanel = timer;
             _timer = UIKit.Text(timer.transform, "0:00", 54, Palette.Navy, TextAlignmentOptions.Center, true);
 
             // Chase strip under the timer
-            _chaseRoot = UIKit.Rect(transform, "Chase").Place(UIKit.TC, new Vector2(0, -126), new Vector2(660, 120));
+            _chaseRoot = UIKit.Rect(transform, "Chase").Place(UIKit.TC, new Vector2(0, touch ? -112 : -126), new Vector2(660, 120));
+            if (touch) _chaseRoot.localScale = Vector3.one * 0.78f;
             var strip = UIKit.Card(_chaseRoot, Palette.NavyLight, UIKit.TC, 0, 0, 660, 104);
             _distance = UIKit.Text(strip.transform, "", 34, Color.white, TextAlignmentOptions.Left, true).Stretch(24, 40, 250, 2).Fit();
             for (int i = 0; i < _m.Suspect.MaxComposure; i++)
@@ -92,32 +103,38 @@ namespace Mercurialz
             UIKit.Bar(strip.transform, Palette.Bad, out _escape).Place(UIKit.BL, 200, 12, 424, 22);
 
             // Mini-map and reputation, top right
-            var map = UIKit.Card(transform, new Color32(0xDD, 0xE6, 0xF2, 255), UIKit.TR, -24, -20, 290, 290);
+            var map = UIKit.Card(transform, new Color32(0xDD, 0xE6, 0xF2, 255), UIKit.TR, touch ? -14 : -24, touch ? -10 : -20, touch ? 226 : 290, touch ? 226 : 290);
+            if (touch) _touch.Bind(map.CardRoot(), () => _touch.Press(GameAction.Map));
             var mask = UIKit.Round(map.transform, Color.white, "Mask").Stretch(3, 3, 3, 3);
             mask.gameObject.AddComponent<Mask>().showMaskGraphic = false;
             mask.gameObject.AddComponent<MapView>().Init(_m, 560, false);
-            var rep = UIKit.Card(transform, Palette.White, UIKit.TR, -24, -322, 290, 66);
+            var rep = UIKit.Card(transform, Palette.White, UIKit.TR, touch ? -14 : -24, touch ? -248 : -322, touch ? 226 : 290, touch ? 58 : 66);
             _rep = UIKit.Text(rep.transform, "", 27, Palette.Navy, TextAlignmentOptions.Left, true).Stretch(18, 0, 80, 0).Fit(18);
             _repDelta = UIKit.Text(rep.transform, "", 32, Palette.Good, TextAlignmentOptions.Right, true).Stretch(0, 0, 16, 0);
 
-            // Stamina, bottom left
-            var st = UIKit.Card(transform, Palette.White, UIKit.BL, 24, 24, 430, 120);
+            // Stamina, bottom left (under the objective on touch screens)
+            var st = UIKit.Card(transform, Palette.White, touch ? UIKit.TL : UIKit.BL, touch ? 14 : 24, touch ? -174 : 24, 430, 120);
+            if (touch) st.CardRoot().localScale = Vector3.one * 0.75f;
             UIKit.Text(st.transform, L.T("hud.stamina"), 26, Palette.Navy, TextAlignmentOptions.Left, true).Place(UIKit.TL, 20, -8, 200, 40);
             _dash = null;
             UIKit.Bar(st.transform, Palette.Good, out _stamina).Place(UIKit.TL, 18, -46, 384, 30);
             UIKit.Text(st.transform, L.T("hud.dash"), 22, Palette.NavyLight, TextAlignmentOptions.Left, true).Place(UIKit.BL, 20, 2, 120, 32).Fit(14);
             UIKit.Bar(st.transform, Palette.Sky, out _dash).Place(UIKit.BL, 140, 9, 262, 16);
 
-            BuildAbilityBar(c);
+            BuildAbilityBar(c, touch);
 
             // Hints, bottom right
+            if (!touch)
+            {
             var hintBack = UIKit.Round(transform, Palette.Navy.Alpha(0.82f)).Place(UIKit.BR, -24, 24, 250, 132);
             var hints = UIKit.Text(hintBack.transform, L.F("hud.hints", _gm.Input.Label(GameAction.Report), _gm.Input.Label(GameAction.Map), _gm.Input.Label(GameAction.Pause)), 24, Color.white, TextAlignmentOptions.Center, true);
             hints.Stretch(14, 6, 14, 6).Fit(14);
+            }
 
             // Interaction prompt
-            _promptRoot = UIKit.Rect(transform, "Prompt").Place(UIKit.BC, new Vector2(0, 178), new Vector2(560, 78));
-            var pc = UIKit.Card(_promptRoot, Palette.Navy, UIKit.BC, 0, 0, 560, 78);
+            _promptRoot = UIKit.Rect(transform, "Prompt").Place(touch ? UIKit.BR : UIKit.BC, touch ? new Vector2(-20, 250) : new Vector2(0, 178), new Vector2(touch ? 400 : 560, 78));
+            var pc = UIKit.Card(_promptRoot, Palette.Navy, UIKit.BC, 0, 0, touch ? 400 : 560, 78);
+            pc.raycastTarget = false;
             _prompt = UIKit.Text(pc.transform, "", 32, Color.white, TextAlignmentOptions.Center, true).Stretch(16, 0, 16, 0).Fit();
 
             // Off-screen objective arrow
@@ -125,8 +142,9 @@ namespace Mercurialz
             UIKit.Image(_arrowRoot, c.circleSprite, Palette.Navy);
             _arrow = UIKit.Image(_arrowRoot, c.arrowSprite, Palette.Orange).Stretch(14, 14, 14, 14);
 
-            _tipRoot = UIKit.Rect(transform, "Tip").Place(UIKit.BC, new Vector2(0, 270), new Vector2(980, 96));
-            var tip = UIKit.Card(_tipRoot, Palette.Yellow, UIKit.BC, 0, 0, 980, 96);
+            _tipRoot = UIKit.Rect(transform, "Tip").Place(UIKit.BC, new Vector2(0, touch ? 168 : 270), new Vector2(touch ? 760 : 980, 96));
+            var tip = UIKit.Card(_tipRoot, Palette.Yellow, UIKit.BC, 0, 0, touch ? 760 : 980, 96);
+            tip.raycastTarget = false;
             _tip = UIKit.Text(tip.transform, "", 34, Palette.Navy, TextAlignmentOptions.Center, true).Stretch(24, 2, 24, 2).Fit();
             _tipRoot.gameObject.SetActive(false);
 
@@ -134,18 +152,20 @@ namespace Mercurialz
             OnEvidence(null);
         }
 
-        void BuildAbilityBar(ContentDatabase c)
+        void BuildAbilityBar(ContentDatabase c, bool touch)
         {
             var unlocked = _m.Abilities.Unlocked;
-            float w = unlocked.Count * 112 + 20;
-            var bar = UIKit.Card(transform, Palette.NavyLight, UIKit.BC, 0, 24, w, 128);
+            float step = touch ? 120 : 112, size = touch ? 112 : 104;
+            float w = unlocked.Count * step + 20;
+            var bar = UIKit.Card(transform, Palette.NavyLight, UIKit.BC, 0, touch ? 14 : 24, w, touch ? 138 : 128);
             for (int i = 0; i < unlocked.Count; i++)
             {
                 var def = c.FindAbility(unlocked[i]);
-                var root = UIKit.Rect(bar.transform, "Slot").Place(UIKit.ML, new Vector2(10 + i * 112, 0), new Vector2(104, 104));
+                var root = UIKit.Rect(bar.transform, "Slot").Place(UIKit.ML, new Vector2(10 + i * step, 0), new Vector2(size, size));
                 var face = UIKit.Round(root, def.color);
+                if (touch) { face.raycastTarget = true; _touch.Bind(root, () => _touch.UseSlot(def.type)); }
                 UIKit.Text(root, L.T(def.ShortKey), 23, Color.white, TextAlignmentOptions.Center, true).Stretch(4, 4, 4, 24).Fit(13);
-                UIKit.Text(root, ((int)def.type + 1).ToString(), 20, Color.white, TextAlignmentOptions.TopLeft, true).Stretch(10, 0, 0, 2);
+                if (!touch) UIKit.Text(root, ((int)def.type + 1).ToString(), 20, Color.white, TextAlignmentOptions.TopLeft, true).Stretch(10, 0, 0, 2);
                 var cool = UIKit.Block(root, Palette.Navy.Alpha(0.75f), "Cooldown");
                 _slots[def.type] = (face, cool, root);
             }
@@ -243,6 +263,7 @@ namespace Mercurialz
             {
                 UIKit.SetFill(kv.Value.cool, 1);
                 kv.Value.cool.rectTransform.anchorMax = new Vector2(1, _m.Abilities.Cooldown01(kv.Key));
+                if (_touch != null) continue;
                 float s = kv.Key == _m.Abilities.Equipped ? 1.1f : 0.88f;
                 kv.Value.root.localScale = Vector3.Lerp(kv.Value.root.localScale, Vector3.one * s, 0.3f);
             }
@@ -263,7 +284,7 @@ namespace Mercurialz
             if (key == _promptShown && _promptRoot.gameObject.activeSelf == (key != null)) return;
             _promptShown = key;
             _promptRoot.gameObject.SetActive(key != null);
-            if (key != null) _prompt.text = "[" + _gm.Input.Label(GameAction.Interact) + "]  " + L.T(key);
+            if (key != null) _prompt.text = _touch != null ? L.T(key) : "[" + _gm.Input.Label(GameAction.Interact) + "]  " + L.T(key);
         }
 
         void UpdateArrow()

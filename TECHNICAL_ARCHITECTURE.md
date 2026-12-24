@@ -35,7 +35,9 @@ To add an incident: add a row in `GameData.Incidents` with evidence for hair, to
 
 ## Input
 
-Gameplay reads `InputManager` only. A touch layer can be added by implementing `IVirtualInput`; the automated player already uses that interface.
+Gameplay reads `InputManager` only. It merges devices with two `IVirtualInput` sources: `TouchControls` (on-screen stick and buttons) and the automated player. `SchemeChanged` fires when the player moves between touch and keyboard or gamepad, and the HUD rebuilds itself in the matching layout.
+
+Keep `PlayerSettings.WebGL.wasm2023` off. In Unity 6000.7.1f1 it enables JSPI, and Unity's touch handler then crashes the page with a `SuspendError`.
 
 ## Save
 

@@ -165,6 +165,7 @@ set.quality|คุณภาพภาพ|Graphics
 set.fullscreen|เต็มจอ|Fullscreen
 set.resolution|ความละเอียด|Resolution
 set.shake|กล้องสั่น|Camera Shake
+set.controls.touch|เดิน: แตะฝั่งซ้ายแล้วลาก   วิ่ง: ดันจอยให้สุด\nโต้ตอบและคว้าตัว: ปุ่มลุย   พุ่งตัว: ปุ่มพุ่ง\nใช้ท่า: แตะปุ่มท่า   แผนที่: แตะแผนที่เล็ก|Walk: touch the left side and drag   Sprint: push the stick all the way\nInteract and catch: GO   Dash: DASH\nAbility: tap its button   Map: tap the mini-map
 set.controls|เดิน WASD / ลูกศร   วิ่ง Shift   พุ่ง Space   โต้ตอบ E\nใช้ท่า Q   เลือกท่า 1-6   โทรศัพท์ R   แผนที่ Tab   หยุด Esc\nจอย: วิ่ง RT  พุ่ง B  โต้ตอบ A  ใช้ท่า X  เปลี่ยนท่า RB  โทรศัพท์ Y|Move WASD / Arrows   Sprint Shift   Dash Space   Interact E\nAbility Q   Select 1-6   Phone R   Map Tab   Pause Esc\nGamepad: Sprint RT  Dash B  Interact A  Ability X  Cycle RB  Phone Y
 set.reset|ลบความคืบหน้า|Reset Progress
 set.reset.sure|แน่ใจ? ลบถาวร|Sure? Permanent
@@ -197,6 +198,12 @@ obj.chase|หยุด{0}ให้ได้ อย่าชนคนในงา
 obj.submit|คุยกับเจ้าหน้าที่เพื่อส่งสำนวน|Give the case file to the officer
 obj.done|เรียบร้อย|Done
 prompt.reporter|รับแจ้งเหตุ|Take the report
+touch.Dash|พุ่ง|DASH
+touch.Interact|ลุย|GO
+touch.Ability|ใช้ท่า|SKILL
+touch.Report|มือถือ|PHONE
+touch.Map|แผนที่|MAP
+touch.Pause|หยุด|PAUSE
 prompt.evidence|เก็บหลักฐาน|Collect evidence
 prompt.witness|ถามพยาน|Ask the witness
 prompt.talk|คุยด้วย|Talk
@@ -205,11 +212,13 @@ prompt.officer|ส่งสำนวน|Submit the case
 prompt.door|ใช้ทางลัดสตาฟ|Use staff shortcut
 tut.alert|แจ้งเหตุด่วน! น้องคอสได้รับข้อความไม่เหมาะสม|Alert! A cosplayer received an inappropriate message
 tut.move|เดินด้วย WASD หรืออนาล็อก ตามลูกศรสีส้มไป|Move with WASD or the stick. Follow the orange arrow
+tut.move.touch|แตะจอฝั่งซ้ายแล้วลากเพื่อเดิน ตามลูกศรสีส้มไป|Touch the left side and drag to walk. Follow the orange arrow
 tut.report|เข้าใกล้แล้วกด {0} เพื่อรับแจ้งเหตุ|Get close and press {0} to take the report
 tut.evidence|เก็บหลักฐานเรืองแสงให้ครบ 3 ชิ้น กด {0}|Collect 3 glowing pieces of evidence with {0}
 tut.identify|กด {0} แล้วเลือกคนที่ตรงกับหลักฐานทุกข้อ|Press {0} and pick the person who matches every clue
 tut.confront|เดินไปหาเขา เตรียมวิ่ง!|Walk up to them. Get ready to run!
 tut.chase|กด Shift วิ่ง และ {0} พุ่งตัว หลบคนในงานด้วย|Hold Shift to sprint, {0} to dash. Avoid bystanders
+tut.chase.touch|ดันจอยให้สุดเพื่อวิ่ง กด {0} พุ่งตัว หลบคนในงานด้วย|Push the stick all the way to sprint, {0} to dash. Avoid bystanders
 tut.intercept|ใกล้แล้ว! กด {0} คว้าตัว!|Close enough! Press {0}!
 tut.submit|คุยกับเจ้าหน้าที่ กด {0} แล้วแนบหลักฐาน|Talk to the officer with {0} and attach the evidence
 phone.title|โทรศัพท์กู้ภัย|Rescue Phone

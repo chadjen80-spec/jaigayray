@@ -63,10 +63,12 @@ namespace Mercurialz
             var card = UIKit.Card(transform, Palette.White, UIKit.MC, 0, 0, Size.x, Size.y);
             var head = UIKit.Round(card.transform, Palette.Orange, "Header").Place(UIKit.TC, 0, 0, Size.x - 10, 104);
             UIKit.Text(head.transform, L.T(TitleKey), 48, Palette.White, TextAlignmentOptions.Left, true).Stretch(40, 0, 320, 0).Fit();
-            HeaderExtras(head.rectTransform);
+            var extras = UIKit.Rect(head.transform, "Extras").Stretch(0, 0, GM.Input.UsingTouch ? 34 : 0, 0);
+            HeaderExtras(extras);
             Body = UIKit.Rect(card.transform, "Body").Stretch(34, 34, 34, 122);
             BuildBody(Body);
-            UIKit.Button(head.transform, "X", Palette.Yellow, Close, 34).Place(UIKit.MR, -20, 0, 76, 68);
+            bool touch = GM.Input.UsingTouch;
+            UIKit.Button(head.transform, "X", Palette.Yellow, Close, 34).Place(UIKit.MR, touch ? -10 : -20, 0, touch ? 116 : 76, touch ? 88 : 68);
         }
 
         protected virtual void HeaderExtras(RectTransform head) { }

@@ -13,7 +13,7 @@ namespace Mercurialz.EditorTools
         {
             PlayerSettings.companyName = "Mercurialz Media & Game";
             PlayerSettings.productName = "Cosplay Rescue";
-            PlayerSettings.bundleVersion = "0.1.0";
+            PlayerSettings.bundleVersion = "0.2.0";
             PlayerSettings.colorSpace = ColorSpace.Linear;
             PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Standalone, "com.mercurialz.cosplayrescue");
             PlayerSettings.runInBackground = true;
@@ -34,6 +34,8 @@ namespace Mercurialz.EditorTools
             PlayerSettings.WebGL.dataCaching = true;
             PlayerSettings.WebGL.nameFilesAsHashes = false;
             PlayerSettings.WebGL.threadsSupport = false;
+            // This target turns on JSPI, and with it the first finger tap crashes the page (SuspendError in Unity's touch handler).
+            PlayerSettings.WebGL.wasm2023 = false;
             PlayerSettings.WebGL.initialMemorySize = 128;
             PlayerSettings.defaultWebScreenWidth = 1280;
             PlayerSettings.defaultWebScreenHeight = 720;

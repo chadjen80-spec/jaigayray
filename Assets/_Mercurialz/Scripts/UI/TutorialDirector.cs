@@ -15,6 +15,9 @@ namespace Mercurialz
             GameManager.Instance.UI.Toast(L.T("tut.alert"), Palette.Bad, Sfx.Notify);
         }
 
+        /// <summary>Shows the current tip again after the HUD was rebuilt.</summary>
+        public void Refresh() => _shown = null;
+
         void Update()
         {
             string key = null;
@@ -34,6 +37,7 @@ namespace Mercurialz
                     break;
                 case MissionPhase.Submit: key = "tut.submit"; arg = input.Label(GameAction.Interact); break;
             }
+            if (input.UsingTouch && (key == "tut.move" || key == "tut.chase")) key += ".touch";
             if (key == _shown) return;
             _shown = key;
             _hud.ShowTip(key == null ? null : L.F(key, arg));

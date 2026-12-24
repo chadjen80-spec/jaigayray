@@ -3,6 +3,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
+using UnityEngine.InputSystem;
+using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -11,7 +13,8 @@ namespace Mercurialz
     /// <summary>
     /// Automated player for release checks. Inactive unless started with "-autopilot" (Windows) or "?autopilot=1" (WebGL).
     /// It only uses player input and on-screen buttons. On Windows it writes to a separate QA save.
-    /// Options: -incident id, -missions n, -shots dir, -wrong (accuse an innocent first), -qaseed n.
+    /// Options: -incident id, -missions n, -shots dir, -wrong (accuse an innocent first), -qaseed n,
+    /// -touch (moves and acts through simulated fingers on the on-screen controls).
     /// </summary>
     public sealed class QaAutoPilot : MonoBehaviour, IVirtualInput
     {
@@ -23,6 +26,7 @@ namespace Mercurialz
         public bool AccuseWrongFirst;
         public bool QuitWhenDone;
         public bool Tour;
+        public bool UseTouch;
         public int Seed = 12345;
         public readonly List<MissionResult> Results = new List<MissionResult>();
         public bool Finished { get; private set; }
@@ -87,6 +91,7 @@ namespace Mercurialz
             p.ShotDir = Arg(a, "-shots");
             p.AccuseWrongFirst = Array.IndexOf(a, "-wrong") >= 0;
             p.Tour = Array.IndexOf(a, "-tour") >= 0;
+            p.UseTouch = Array.IndexOf(a, "-touch") >= 0;
             p.QuitWhenDone = Application.platform != RuntimePlatform.WebGLPlayer;
             if (int.TryParse(Arg(a, "-missions"), out var n)) p.TargetMissions = n;
             if (int.TryParse(Arg(a, "-qaseed"), out var s)) p.Seed = s;
@@ -124,7 +129,7 @@ namespace Mercurialz
         IEnumerator Start()
         {
             var gm = GameManager.Instance;
-            gm.Input.Virtual = this;
+            if (UseTouch) StartTouch(gm); else gm.Input.Virtual = this;
             Log("start save=" + gm.Save.Location + " xp=" + gm.Save.Data.xp + " cases=" + gm.Save.Data.casesClosed + " tutorialDone=" + gm.Save.Data.tutorialDone +
                 " quality=" + gm.Platform.Current + " res=" + Screen.width + "x" + Screen.height + " gpu=" + SystemInfo.graphicsDeviceName + " api=" + SystemInfo.graphicsDeviceType);
             if (Tour) { yield return RunTour(gm); yield break; }
@@ -229,6 +234,7 @@ namespace Mercurialz
             MissionsDone++;
             Log(FormattableString.Invariant($"result incident={r.incident.id} resolved={r.stats.resolved} rank={r.score.rank} score={r.score.total} time={r.stats.missionSeconds:F1} chase={r.stats.chaseSeconds:F1} bumps={r.stats.collisions} near={r.stats.nearMisses} abilities={_abilities} wrong={r.stats.wrongAccusations} fail={r.failKey} coins={gm.Save.Data.coins} xp={gm.Save.Data.xp} errors={_errors}"));
             LogPerf();
+            if (UseTouch) Log("taps sent=" + _tapsSent + " landed=" + _tapsLanded);
             if (MissionsDone >= TargetMissions) { Finish(_errors > 0 ? 2 : 0); yield break; }
             Incident = null;
             yield return Click(r.stats.resolved ? "hq.next" : "res.retry");
@@ -279,6 +285,53 @@ namespace Mercurialz
             return false;
         }
 
+        // ---- Simulated fingers: device events go through the Input System and uGUI to the real controls ----
+        bool _stickDown;
+        GameAction _tap;
+        int _tapFrames, _tapsSent, _tapsLanded;
+        Vector2 _tapAt, _stickAt;
+
+        void StartTouch(GameManager gm)
+        {
+            InputSystem.settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
+#if UNITY_EDITOR
+            InputSystem.settings.editorInputBehaviorInPlayMode = InputSettings.EditorInputBehaviorInPlayMode.AllDeviceInputAlwaysGoesToGameView;
+#endif
+            if (Touchscreen.current == null) InputSystem.AddDevice<Touchscreen>();
+            gm.Input.SetTouch(true);
+        }
+
+        static void Finger(int id, UnityEngine.InputSystem.TouchPhase phase, Vector2 pos) =>
+            InputSystem.QueueStateEvent(Touchscreen.current, new TouchState { touchId = id, phase = phase, position = pos });
+
+        void Update()
+        {
+            if (!UseTouch || Touchscreen.current == null) return;
+            var gm = GameManager.Instance;
+            var t = gm.Input.Touch;
+            if (t != null) _tapsLanded = Mathf.Max(_tapsLanded, t.Taps);
+            bool usable = t != null && !gm.UI.HasModal && !gm.IsLoading;
+            bool move = usable && Move.sqrMagnitude > 0.01f;
+            if (move && !_stickDown) { _stickDown = true; Finger(1, UnityEngine.InputSystem.TouchPhase.Began, _stickAt = t.StickStart); }
+            else if (move) Finger(1, UnityEngine.InputSystem.TouchPhase.Moved, _stickAt = t.StickTarget(Move, Sprint));
+            else if (_stickDown) { _stickDown = false; Finger(1, UnityEngine.InputSystem.TouchPhase.Ended, _stickAt); }
+
+            if (_tapFrames > 0) { if (--_tapFrames == 0) Finger(2, UnityEngine.InputSystem.TouchPhase.Ended, _tapAt); }
+            else if (usable)
+                foreach (var a in _pressed)
+                {
+                    // The ability buttons sit in the bar; the pilot only uses the first one.
+                    _tap = a;
+                    _pressed.Clear();
+                    _tapAt = _tap == GameAction.Ability ? gm.UI.Hud.AbilityAt : t.ButtonAt(_tap);
+                    Finger(2, UnityEngine.InputSystem.TouchPhase.Began, _tapAt);
+                    _tapsSent++;
+                    _tapFrames = 3;
+                    break;
+                }
+            else _pressed.Clear();
+        }
+
         // ---- Mission play ----
         void Play(IncidentManager m)
         {
@@ -296,7 +349,9 @@ namespace Mercurialz
             {
                 _heartbeat = Time.unscaledTime + 10;
                 var o = m.Objective();
-                Log(FormattableString.Invariant($"at {m.Player.transform.position} objective {(o.HasValue ? o.Value.ToString() : "none")} modal={gm.UI.HasModal}"));
+                Log(FormattableString.Invariant($"at {m.Player.transform.position} objective {(o.HasValue ? o.Value.ToString() : "none")} modal={gm.UI.HasModal} touch={gm.Input.UsingTouch} taps={_tapsSent}/{_tapsLanded} prompt={m.Player.GetComponent<PlayerInteractor>().Current?.promptKey} stunned={m.Player.IsStunned}"));
+                var ev = m.Phase == MissionPhase.Investigate ? m.Evidence.Nearest(m.Player.transform.position, true) : null;
+                if (ev != null) Log(FormattableString.Invariant($"nearest {ev.entry.id} type={ev.entry.type} at {ev.position} marker={ev.view.transform.position} active={ev.view.isActiveAndEnabled} move={Move} control={m.Player.ControlEnabled}"));
             }
             if (m.Phase == MissionPhase.Chase)
             {

@@ -73,7 +73,9 @@ namespace Mercurialz
         void Place()
         {
             float aspectFix = Mathf.Max(1f, 1.6f / Mathf.Max(0.5f, _cam.aspect)); // keeps narrow windows playable
-            _cam.orthographicSize = _zoom * aspectFix - _punch;
+            // Phones get a closer view, because everything is physically smaller there.
+            float touch = GameManager.Instance != null && GameManager.Instance.Input.UsingTouch ? 0.8f : 1f;
+            _cam.orthographicSize = _zoom * aspectFix * touch - _punch;
             var shake = _shake > 0 ? transform.rotation * new Vector3(Mathf.PerlinNoise(Time.time * 32, 0) - 0.5f, Mathf.PerlinNoise(0, Time.time * 32) - 0.5f, 0) * _shake : Vector3.zero;
             transform.position = _focus + Vector3.up * 0.8f - transform.forward * Distance + shake;
         }

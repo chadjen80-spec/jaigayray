@@ -164,6 +164,7 @@ set.quality	คุณภาพ​ภาพ	Graphics
 set.fullscreen	เต็ม​จอ	Fullscreen
 set.resolution	ความ​ละเอียด	Resolution
 set.shake	กล้อง​สั่น	Camera Shake
+set.controls.touch	เดิน: แตะ​ฝั่ง​ซ้าย​แล้ว​ลาก   วิ่ง: ดัน​จอย​ให้​สุด\nโต้ตอบ​และ​คว้า​ตัว: ปุ่ม​ลุย   พุ่ง​ตัว: ปุ่ม​พุ่ง\nใช้​ท่า: แตะ​ปุ่ม​ท่า   แผนที่: แตะ​แผนที่​เล็ก	Walk: touch the left side and drag   Sprint: push the stick all the way\nInteract and catch: GO   Dash: DASH\nAbility: tap its button   Map: tap the mini-map
 set.controls	เดิน WASD / ลูก​ศร   วิ่ง Shift   พุ่ง Space   โต้ตอบ E\nใช้​ท่า Q   เลือก​ท่า 1-6   โทรศัพท์ R   แผนที่ Tab   หยุด Esc\nจอย: วิ่ง RT  พุ่ง B  โต้ตอบ A  ใช้​ท่า X  เปลี่ยน​ท่า RB  โทรศัพท์ Y	Move WASD / Arrows   Sprint Shift   Dash Space   Interact E\nAbility Q   Select 1-6   Phone R   Map Tab   Pause Esc\nGamepad: Sprint RT  Dash B  Interact A  Ability X  Cycle RB  Phone Y
 set.reset	ลบ​ความ​คืบ​หน้า	Reset Progress
 set.reset.sure	แน่ใจ? ลบ​ถาวร	Sure? Permanent
@@ -196,6 +197,12 @@ obj.chase	หยุด{0}ให้​ได้ อย่า​ชน​คนใ
 obj.submit	คุย​กับ​เจ้า​หน้าที่​เพื่อ​ส่ง​สำนวน	Give the case file to the officer
 obj.done	เรียบร้อย	Done
 prompt.reporter	รับ​แจ้ง​เหตุ	Take the report
+touch.Dash	พุ่ง	DASH
+touch.Interact	ลุย	GO
+touch.Ability	ใช้​ท่า	SKILL
+touch.Report	มือ​ถือ	PHONE
+touch.Map	แผนที่	MAP
+touch.Pause	หยุด	PAUSE
 prompt.evidence	เก็บ​หลัก​ฐาน	Collect evidence
 prompt.witness	ถาม​พยาน	Ask the witness
 prompt.talk	คุย​ด้วย	Talk
@@ -204,11 +211,13 @@ prompt.officer	ส่ง​สำนวน	Submit the case
 prompt.door	ใช้​ทาง​ลัด​ส​ตาฟ	Use staff shortcut
 tut.alert	แจ้ง​เหตุ​ด่วน! น้อง​คอส​ได้​รับ​ข้อความ​ไม่​เหมาะ​สม	Alert! A cosplayer received an inappropriate message
 tut.move	เดิน​ด้วย WASD หรือ​อนาล็อก ตาม​ลูก​ศร​สี​ส้ม​ไป	Move with WASD or the stick. Follow the orange arrow
+tut.move.touch	แตะ​จอ​ฝั่ง​ซ้าย​แล้ว​ลาก​เพื่อ​เดิน ตาม​ลูก​ศร​สี​ส้ม​ไป	Touch the left side and drag to walk. Follow the orange arrow
 tut.report	เข้า​ใกล้​แล้ว​กด {0} เพื่อ​รับ​แจ้ง​เหตุ	Get close and press {0} to take the report
 tut.evidence	เก็บ​หลัก​ฐาน​เรือง​แสง​ให้​ครบ 3 ชิ้น กด {0}	Collect 3 glowing pieces of evidence with {0}
 tut.identify	กด {0} แล้ว​เลือก​คน​ที่​ตรง​กับ​หลัก​ฐาน​ทุก​ข้อ	Press {0} and pick the person who matches every clue
 tut.confront	เดิน​ไป​หา​เขา เตรียม​วิ่ง!	Walk up to them. Get ready to run!
 tut.chase	กด Shift วิ่ง และ {0} พุ่ง​ตัว หลบ​คนใน​งาน​ด้วย	Hold Shift to sprint, {0} to dash. Avoid bystanders
+tut.chase.touch	ดัน​จอย​ให้​สุด​เพื่อ​วิ่ง กด {0} พุ่ง​ตัว หลบ​คนใน​งาน​ด้วย	Push the stick all the way to sprint, {0} to dash. Avoid bystanders
 tut.intercept	ใกล้​แล้ว! กด {0} คว้า​ตัว!	Close enough! Press {0}!
 tut.submit	คุย​กับ​เจ้า​หน้าที่ กด {0} แล้ว​แนบ​หลัก​ฐาน	Talk to the officer with {0} and attach the evidence
 phone.title	โทรศัพท์​กู้ภัย	Rescue Phone

@@ -41,7 +41,7 @@ namespace Mercurialz
             if (!PlatformManager.IsWebGL) Opt("set.resolution", Screen.width + " x " + Screen.height, NextResolution);
             Opt("set.shake", OnOff(s.cameraShake), () => s.cameraShake = !s.cameraShake);
 
-            UIKit.Text(body, L.T("set.controls"), 27, Palette.NavyLight, TextAlignmentOptions.TopLeft).Place(UIKit.BL, 0, 0, 900, 220).Fit(18);
+            UIKit.Text(body, L.T(GM.Input.UsingTouch ? "set.controls.touch" : "set.controls"), 27, Palette.NavyLight, TextAlignmentOptions.TopLeft).Place(UIKit.BL, 0, 0, 900, 220).Fit(18);
             UIKit.Button(body, L.T(_confirmReset ? "set.reset.sure" : "set.reset"), _confirmReset ? Palette.Bad : Palette.Muted, () =>
             {
                 if (!_confirmReset) { _confirmReset = true; Rebuild(); return; }

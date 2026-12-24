@@ -57,11 +57,11 @@ namespace Mercurialz.Tests
             while (GM.IsLoading || IncidentManager.Instance == null || IncidentManager.Instance.Phase == MissionPhase.Setup) yield return null;
         }
 
-        protected IEnumerator Play(string incident, bool wrongFirst, float maxSeconds, int seed = 11)
+        protected IEnumerator Play(string incident, bool wrongFirst, float maxSeconds, int seed = 11, bool touch = false)
         {
             yield return Go(GameManager.SceneMenu);
             var bot = QaAutoPilot.Launch();
-            bot.Incident = incident; bot.AccuseWrongFirst = wrongFirst; bot.Seed = seed;
+            bot.Incident = incident; bot.AccuseWrongFirst = wrongFirst; bot.Seed = seed; bot.UseTouch = touch;
             float end = Time.realtimeSinceStartup + maxSeconds;
             while (!bot.Finished && Time.realtimeSinceStartup < end) yield return null;
             Assert.IsTrue(bot.Finished, "mission did not finish in " + maxSeconds + " s, phase " + (IncidentManager.Instance != null ? IncidentManager.Instance.Phase.ToString() : "none"));
@@ -70,6 +70,32 @@ namespace Mercurialz.Tests
 
     public sealed class FlowTests : GameTestBase
     {
+        [UnityTest] public IEnumerator PushedWitness_KeepsTheMarkerAndPromptWithThem()
+        {
+            yield return Mission("shadow_fan", 71);
+            var m = IncidentManager.Instance;
+            m.Reporter.GetComponent<Interactable>().Action();
+            GM.UI.TopModal?.Close();
+            var item = m.Evidence.Items.First(i => i.entry.type == EvidenceType.WitnessStatement);
+            var witness = m.Crowd.Npcs.OrderBy(n => (n.transform.position - item.position).sqrMagnitude).First(n => m.Crowd.Exempt.Contains(n));
+            witness.Warp(item.position + new Vector3(5, 0, 0));
+            yield return null; yield return null;
+            Assert.Less(Vector3.Distance(item.position, witness.transform.position), 0.5f, "the objective stayed behind");
+            m.Player.Teleport(item.position + new Vector3(1, 0, 0));
+            yield return null; yield return null;
+            Assert.IsNotNull(m.Player.GetComponent<PlayerInteractor>().Current, "nothing to interact with at the marker");
+        }
+
+        [UnityTest, Timeout(150000)] public IEnumerator Tutorial_CanBeCompleted_WithTouchControlsOnly()
+        {
+            yield return Play(null, false, 110, 11, true);
+            Assert.IsNull(GM.Input.Virtual, "the auto player must not bypass the touch controls");
+            Assert.IsTrue(GM.Input.UsingTouch);
+            var r = QaAutoPilot.Instance.Results[0];
+            Assert.IsTrue(r.stats.resolved);
+            GM.Input.SetTouch(false);
+        }
+
         [UnityTest] public IEnumerator EveryScene_LoadsWithoutErrors()
         {
             foreach (var s in GameManager.AllScenes.Skip(1))

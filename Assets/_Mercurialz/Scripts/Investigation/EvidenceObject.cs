@@ -47,7 +47,8 @@ namespace Mercurialz
             var pos = _witness != null ? _witness.transform.position + Vector3.up * 1.75f : _item.position + Vector3.up * 0.75f;
             prop.transform.position = pos + Vector3.up * (Mathf.Sin(_t * 3) * 0.1f);
             prop.transform.rotation = Quaternion.Euler(0, _t * 90, 0);
-            if (_witness != null) transform.position = _witness.transform.position;
+            // Passers-by can push a witness aside, so the arrow and the map must follow the person.
+            if (_witness != null) transform.position = _item.position = _witness.transform.position;
             bool hl = Time.time < _highlightUntil;
             float s = (hl ? 2.6f : 1.5f) + Mathf.Sin(_t * (hl ? 9 : 4)) * 0.2f;
             halo.transform.localScale = Vector3.one * s;
